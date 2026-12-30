@@ -1,17 +1,20 @@
 // Recover from interrupted transfers of the complete catalog before asking for
 // manual intervention. The timeout includes reading and parsing the body.
-IconSite.productCatalog=async function loadProductCatalog(url,onRetry=()=>{},valid=data=>data.items?.length&&data.mockupVariants?.length){
+IconSite.productCatalog=async function loadProductCatalog(url,onRetry=()=>{},valid=data=>data.items?.length&&data.mockupVariants?.length,{signal}={}){
   for(let attempt=0;attempt<3;attempt++){
+    if(signal?.aborted)throw new DOMException('Cancelled','AbortError');
     if(attempt){onRetry(attempt+1);await new Promise(resolve=>setTimeout(resolve,attempt*300))}
     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+    const abort=()=>controller.abort();signal?.addEventListener('abort',abort,{once:true});
+    if(signal?.aborted)abort();
     try{
       const response=await fetch(url,{cache:'no-cache',signal:controller.signal});
       if(!response.ok)throw new Error('Catalog request failed');
       const data=await response.json();
       if(!valid(data))throw new Error('Incomplete screenshot catalog');
       return data;
-    }catch(error){if(attempt===2)throw error}
-    finally{clearTimeout(timer)}
+    }catch(error){if(signal?.aborted||attempt===2)throw error}
+    finally{clearTimeout(timer);signal?.removeEventListener('abort',abort)}
   }
 };
 
@@ -25,6 +28,61 @@ IconSite.expandProductCatalog=function expandProductCatalog(data){
     t.previewSrc='thumb-cache/'+t.sha256+'.webp';
   }
   delete data.compactAssets;return data;
+};
+
+// The complete interaction index is present before any image or asset-page request.
+IconSite.expandProductInteractions=function(data){
+  IconSite.expandProductCatalog(data);
+  if(!data.interactionColumns)return data;
+  const ready=new Map(data.items.map(item=>[item.id,item]));
+  const count=data.interactionColumns[0][2]?.length||data.interactionColumns[0][1].length;
+  const items=Array.from({length:count},()=>({}));
+  for(const [key,values,indices] of data.interactionColumns)
+    for(let n=0;n<count;n++)items[n][key]=values[indices?indices[n]:n];
+  const variants=new Map(data.mockupVariants.map(v=>[v.id,v])),groups=new Map();
+  for(const item of items){
+    item.id='v7-'+item.sourceNode.replace(':','-');
+    const v=variants.get(item.variantId);item.deviceId=v.deviceId;item.viewId=v.viewId;
+    if(!groups.has(item.groupId))groups.set(item.groupId,groups.size);
+    item.assetPage=Math.floor(groups.get(item.groupId)/24);
+    Object.assign(item,ready.get(item.id));
+  }
+  data.items=items;delete data.interactionColumns;return data;
+};
+
+// Shared asset-page requests have independent consumers. Leaving the viewport
+// cancels a consumer; the transfer is aborted when nobody still needs that page.
+IconSite.productAssets=function(data,url){
+  const records=new Map(data.items.map(item=>[item.id,item])),jobs=new Map();
+  return function ensureAsset(id,signal){
+    const item=records.get(id),abortError=()=>new DOMException('Cancelled','AbortError');
+    if(signal?.aborted)return Promise.reject(abortError());
+    if(item?.src)return Promise.resolve(item);
+    if(!item||!Number.isInteger(item.assetPage))return Promise.reject(new Error('截图资料缺失'));
+    const page=item.assetPage;
+    let job=jobs.get(page);
+    if(!job){
+      job={controller:new AbortController(),users:0,done:false};jobs.set(page,job);
+      job.promise=IconSite.productCatalog(new URL('catalog-pages/'+page+'.json',url),undefined,
+        d=>d.items?.length&&d.compactAssets,{signal:job.controller.signal}).then(part=>{
+          const expanded=IconSite.expandProductCatalog(part);
+          for(const row of expanded.items){const target=records.get(row.id);if(!target||target.assetPage!==page)throw new Error('截图资料不匹配')}
+          for(const row of expanded.items)Object.assign(records.get(row.id),row);
+        }).finally(()=>{job.done=true;if(jobs.get(page)===job)jobs.delete(page)});
+    }
+    job.users++;
+    return new Promise((resolve,reject)=>{
+      let done=false;
+      function finish(error){
+        if(done)return;done=true;signal?.removeEventListener('abort',abort);job.users--;
+        if(!job.users&&!job.done){job.controller.abort();if(jobs.get(page)===job)jobs.delete(page)}
+        if(error)reject(error);else if(item.src)resolve(item);else reject(new Error('截图资料缺失'));
+      }
+      const abort=()=>finish(abortError());signal?.addEventListener('abort',abort,{once:true});
+      job.promise.then(()=>finish(),finish);
+      if(signal?.aborted)abort();
+    });
+  };
 };
 
 // A bundled page can be rendered with several screens. Each imported file
@@ -147,7 +205,7 @@ IconSite.productThumbnails=function createThumbnails(source){
   async function draw(card,job){
     const {stage}=job;
     try{
-      const image=await IconSite.productImage(source(card.dataset.id),{
+      const image=await IconSite.productImage(source(card.dataset.id,job.controller.signal),{
         signal:job.controller.signal,alt:card.querySelector('h3').textContent});
       if(visible.get(card)!==job){if(image.src.startsWith('blob:'))URL.revokeObjectURL(image.src);return}
       job.image=image;if(image.src.startsWith('blob:'))job.url=image.src;

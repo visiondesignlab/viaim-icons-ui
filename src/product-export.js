@@ -1,5 +1,5 @@
 // A single renderer serves the gallery, reader, PNG downloads and ZIP entries.
-IconSite.productExporter = function createScreenshotExporter(data, catalogURL, uploads=new Map()) {
+IconSite.productExporter = function createScreenshotExporter(data, catalogURL, uploads=new Map(), ensureAsset=async()=>{}) {
   const sources = new Map(), images = new Map(), renders = new Map();
   const records = new Map(data.items.map(item=>[item.id,item]));
   // A rebuilt layout keeps its filename. Refresh only the updated assets.
@@ -37,13 +37,8 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     return result;
   }
   function image(path) {
-    return cached(images,path,10,()=>new Promise((ok,fail)=>{
-      const img=new Image();
-      // OSS images must be CORS-enabled before they enter the export canvas.
-      if(new URL(resolve(path)).origin!==location.origin)img.crossOrigin='anonymous';
-      img.onload=()=>ok(img);
-      img.onerror=()=>fail(new Error('图片载入失败，请重试。'));
-      img.src=resolve(path);
+    return cached(images,path,10,()=>IconSite.productImage(resolve(path),{
+      crossOrigin:true,timeout:15000
     }));
   }
   function geometry(mode,variantId) {
@@ -81,6 +76,7 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     if(!v||!shot||!['raw','shadow','clean'].includes(mode)||![1,2,3].includes(scale))
       throw new Error('请选择有效的截图与导出设置。');
     const custom=uploads.has(id);
+    if(!custom&&data.library&&!shot.src)await ensureAsset(id,signal);
     if(!preview&&!custom&&mode==='raw'&&(data.library?scale===shot.nativeScale:!v.simulated&&scale===3)){
       return cached(sources,shot.src,4,async()=>{
         const response=await fetch(resolve(shot.src));

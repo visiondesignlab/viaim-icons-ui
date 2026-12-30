@@ -26,6 +26,7 @@ jobs:
         run: |
           python scripts/deploy/build.py
           python scripts/deploy/check_build.py
+          node scripts/dev320/product-assets-check.cjs
           python scripts/deploy/package.py
       - uses: actions/upload-artifact@v4
         with:

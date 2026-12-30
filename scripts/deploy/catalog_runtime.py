@@ -23,6 +23,24 @@ def dump(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':'))
 
 
+# All fields needed for search, filters, counts and controls, without asset hashes.
+# Columns choose a dictionary only when it is smaller than their plain values.
+META_KEYS = ('sourceNode', 'name', 'module', 'groupId', 'language', 'region', 'purpose',
+             'variantId', 'width', 'height', 'nativeScale', 'aliases')
+
+def interaction_columns(items):
+    columns = []
+    for key in META_KEYS:
+        values = [item.get(key) for item in items]
+        unique = list(dict.fromkeys(dump(value) for value in values))
+        indices = {value: n for n, value in enumerate(unique)}
+        plain = [key, values]
+        dictionary = [key, [json.loads(value) for value in unique],
+                      [indices[dump(value)] for value in values]]
+        columns.append(min((plain, dictionary), key=lambda value: len(dump(value))))
+    return columns
+
+
 def install(catalog, directory, html_path):
     compact = encode(catalog)
     (directory / 'catalog-index.json').write_text(dump(compact) + '\n')
@@ -41,7 +59,7 @@ def install(catalog, directory, html_path):
     target.mkdir()
     for number, items in enumerate(pages):
         (target / (str(number) + '.json')).write_text(dump({'items': items, 'compactAssets': compact['compactAssets']}) + '\n')
-    boot = {**compact, 'items': pages[0], 'partial': True}
+    boot = {**compact, 'items': pages[0], 'interactionColumns': interaction_columns(catalog['items'])}
     # Inert JSON is preserved by SPA navigation; literal '<' cannot close its tag.
     embedded = dump(boot).replace('<', '\\u003c')
     html = html_path.read_text().replace('<script src="src/load-studio.js', '<script id="product-bootstrap" type="application/json">' + embedded + '</script>\n<script src="src/load-studio.js')
@@ -57,5 +75,12 @@ def install(catalog, directory, html_path):
     hints.append(['assets/product-ui/' + catalog['mockupVariants'][0]['frame']['previewSrc'], ''])
     hint_script = '''<script>(()=>{const p=new URLSearchParams(location.search);if([...p.keys()].some(k=>k==='q'||k==='group'||k==='category'||k==='browse'||k==='filters'||k.startsWith('filter-'))||p.get('shot')&&p.get('shot')!==%s)return;for(const [href,media] of %s){if(media&&!matchMedia(media).matches||href.includes('/frame-cache/')&&p.get('export')==='raw')continue;const l=document.createElement('link');l.rel='preload';l.as='image';l.href=href;l.fetchPriority='high';document.head.append(l)}})();</script>''' % (json.dumps(first[0]['id']), dump(hints))
     html = html.replace('<link rel="stylesheet" href="vendor/geist/latin.css">', hint_script + '\n<link rel="stylesheet" href="vendor/geist/latin.css">')
+    # Discover interaction scripts with the document, not after the loader RTT.
+    files = ('vendor/kubai/ui.js', 'src/site.js', 'src/product-export.js',
+             'src/product-uploads.js', 'src/product-gallery.js', 'src/product-ui.js')
+    import re
+    revision = re.search(r'src/load-studio.js(\?[^"]+)', html).group(1)
+    preloads = ''.join('<link rel="preload" as="script" href="' + name + revision + '">\n' for name in files)
+    html = html.replace('<link rel="stylesheet" href="vendor/geist/latin.css">', preloads + '<link rel="stylesheet" href="vendor/geist/latin.css">')
     html_path.write_text(html)
     return {'bootstrapRecords': len(boot['items']), 'bootstrapBytes': len(embedded.encode()), 'pages': len(pages)}

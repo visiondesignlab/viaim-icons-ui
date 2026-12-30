@@ -8,14 +8,12 @@ IconSite.pages['product-ui'] = function initProductUI(){
   const selections={builtin:new Set(),local:new Set(),savedBuiltin:new Set(),savedLocal:new Set()};
   let savedOnly=false;
   let selected, local, lastBuiltin, lastUpload, importing=false;
-  let records,groups,completeTask,intent=0;
+  let records,groups,ensureAsset;
   const embedded=body.querySelector('#product-bootstrap')?.textContent;
-  const broadURL=()=>[...new URLSearchParams(location.search).keys()].some(k=>['q','group','category','browse','filters'].includes(k)||k.startsWith('filter-'));
-  const partialGroups=()=>data?.partial&&!uploading()&&!isFiltered()&&grouped&&!savedOnly;
-  const rowCount=()=>partialGroups()?data.stats.groups:rows.length;
+  const rowCount=()=>rows.length;
   let pageNumber=0,groupId='',grouped=true,totalRecords=0;
   let data,engine,viewer,dialog,opener,menu,active=true,busy=false,loading=false;
-  let previewToken=0,previewURL,readyKey,previewTask,previewController,filterObserver,previewObserver,openIntent=0;
+  let previewToken=0,previewURL,readyKey,previewTask,pendingPreviewKey,previewController,filterObserver,previewObserver,openIntent=0;
   const defaultMode='clean';
   let query='',current,variantId,locale,mode=defaultMode,scale=3,background='checker';
   const variant=()=>engine.variant(variantId);
@@ -259,7 +257,6 @@ IconSite.pages['product-ui'] = function initProductUI(){
     return `<button data-act="${action}" aria-label="${label}" title="${label}" class="${extra}">${ui(glyph)}</button>`;
   }
   async function showCollection(on){
-    if(on&&data?.partial&&!await ensureComplete())return;
     if(!data){
       const url=new URL(location.href);
       if(on)url.searchParams.set('category','saved');else url.searchParams.delete('category');
@@ -390,7 +387,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     dialog=$('shot-dialog');
     dialog.addEventListener('cancel',e=>{e.preventDefault();closeDialog()});
     dialog.addEventListener('click',e=>{if(e.target===dialog)closeDialog()});
-    $('query').oninput=async e=>{const ticket=++intent;query=e.target.value;if(!await ensureComplete()||ticket!==intent||!active)return;filterCards();syncURL()};
+    $('query').oninput=e=>{query=e.target.value;filterCards();syncURL()};
     $('query').onkeydown=e=>{if(e.key==='Escape')clearQuery()};
     $('shot-files').onchange=e=>{
       const files=Array.from(e.target.files);
@@ -449,7 +446,6 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if(!initial){selection();thumbs.reset(cards,true)}
   }
   function clearQuery(){
-    ++intent;
     $('query').value=query='';filterCards();syncURL();$('query').focus();
   }
   function filterCards(reload=false){
@@ -492,7 +488,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     const count=selected.size;
     $('tag-language').hidden=!uploading()||!count;
     $('tag-language').setAttribute('aria-label','批量标注语言，已选 '+count+' 张');
-    $('shot-count').textContent=rowCount()+(uploading()||!grouped||groupId||savedOnly?' 张截图':' 个页面组')+(!uploading()?' · '+(partialGroups()?data.stats.records:totalRecords).toLocaleString()+' 条来源记录':'')+(count?' · 已选 '+count:'');
+    $('shot-count').textContent=rowCount()+(uploading()||!grouped||groupId||savedOnly?' 张截图':' 个页面组')+(!uploading()?' · '+totalRecords.toLocaleString()+' 条来源记录':'')+(count?' · 已选 '+count:'');
     $('shot-all').textContent=visibleRows().length&&visibleRows().every(r=>selected.has(r.id))?'取消本页选择':'选择本页';
     $('shot-all').disabled=!rows.length;
     root.querySelector('[data-act=none]').hidden=!count;
@@ -570,9 +566,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     const width=Math.max(r.width,trigger.dataset.filter==='view'?350:trigger.dataset.filter?260:205);
     IconSite.placePopover(trigger,list,width,'left');
   }
-  async function openMenu(trigger){
-    const ticket=++intent;
-    if(trigger.dataset.filter&&data.partial){if(!await ensureComplete()||ticket!==intent||!active)return;filterCards()}
+  function openMenu(trigger){
     if(!trigger.isConnected)return;
     if(menu?.trigger===trigger){closeMenu(true);return}
     closeMenu();
@@ -624,7 +618,6 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if(menu&&!menu.trigger.contains(e.target)&&!menu.list.contains(e.target))closeMenu();
   },true);
   body.addEventListener('keydown',e=>{
-    if(e.key==='Escape')++intent;
     if(menu&&e.key==='Escape'){e.preventDefault();e.stopPropagation();closeMenu(true);return}
     const field=e.target.closest('.shot-choice');
     if(field&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();openMenu(field);return}
@@ -642,12 +635,12 @@ IconSite.pages['product-ui'] = function initProductUI(){
     previewURL=null;
     thumbs?.stop();more?.disconnect();
   }
-  function libraryThumbnail(id){
-    const thumbnail=records.get(id).thumbnail;
+  async function libraryThumbnail(id,signal){
+    const thumbnail=(await ensureAsset(id,signal)).thumbnail;
     return [...new Set([thumbnail.previewSrc,thumbnail.src].filter(Boolean).map(src=>engine.resolve(src)))];
   }
-  function thumbnailSource(id){
-    if(data.library&&!local.items.has(id))return libraryThumbnail(id);
+  function thumbnailSource(id,signal){
+    if(data.library&&!local.items.has(id))return libraryThumbnail(id,signal);
     const settings={...config(id),scale:1};
     if(settings.mode==='raw'&&!local.items.has(id))return engine.resolve(engine.screenshot(id,settings.locale,settings.variantId).src);
     return engine.render(id,settings);
@@ -665,6 +658,11 @@ IconSite.pages['product-ui'] = function initProductUI(){
       else el.innerHTML='<button class="raised" data-act="retry">预览加载失败，点击重试</button>';
       return;
     }
+    if(!IconSite.productViewer){
+      el.textContent='正在加载查看器…';
+      IconSite.loadScript('src/product-viewer.js').then(()=>{if(active&&dialog.open)showReader()}).catch(()=>{if(dialog.open)el.innerHTML='<button class="raised" data-act="retry">查看器加载失败，点击重试</button>'});
+      return;
+    }
     const view=viewer=IconSite.productViewer(el,{onBackdrop:closeDialog});
     const img=new Image();img.alt=find(current).name;img.draggable=false;
     img.onload=()=>{if(viewer===view)view.setContent(img,img.naturalWidth,img.naturalHeight)};
@@ -676,6 +674,8 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if(!force&&!dialog.open&&(box.bottom<=0||box.top>=innerHeight))return Promise.resolve(false);
     const key=[current,variantId,locale,mode,scale,dialog?.open].join('|');
     if(key===readyKey)return Promise.resolve(true);
+    if(previewTask&&pendingPreviewKey===key)return previewTask;
+    pendingPreviewKey=key;
     previewController?.abort();
     const controller=previewController=new AbortController();
     const panel=$('shot-preview'),token=++previewToken;
@@ -686,7 +686,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     previewTask=(async()=>{
       let url;
       try{
-        if(data.library&&!uploading()&&mode==='raw'&&!dialog.open)url=libraryThumbnail(id);
+        if(data.library&&!uploading()&&mode==='raw'&&!dialog.open)url=await libraryThumbnail(id,controller.signal);
         else {const blob=await engine.render(id,{...settings,preview:!dialog.open,signal:controller.signal});
         if(!active||token!==previewToken)return false;
         url=URL.createObjectURL(blob);}
@@ -702,7 +702,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
         return false;
       }finally{
         if(active&&token===previewToken){
-          previewTask=null;panel.setAttribute('aria-busy','false');
+          previewTask=null;pendingPreviewKey=null;panel.setAttribute('aria-busy','false');
           if(dialog.open)showReader();
         }
       }
@@ -717,13 +717,10 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if($('shots-panel').hidden)return;
     return preview();
   }
-  async function openDialog(trigger,id){
-    const ticket=++openIntent;
+  function openDialog(trigger,id){
+    ++openIntent;
+    if(dialog.open)return;
     if(id&&current!==id){activate(id);updateControls();syncURL()}
-    if(trigger.closest('.shot-card')?.querySelector('.shot-stage[aria-busy=false]:not(:has(img))'))thumbnails();
-    const [ok]=await Promise.all([preview(true),IconSite.loadScript('src/product-viewer.js')]).catch(()=>[false]);
-    if(!active||ticket!==openIntent||dialog.open)return;
-    if(!ok){status('图片加载失败，请重试。',true);return}
     opener=trigger;closeMenu();
     dialog.showModal();readyKey=null;preview();showReader();
     dialog.querySelector('[data-act=close]').focus({preventScroll:true});
@@ -731,7 +728,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
   function closeDialog(){
     closeMenu();viewer?.destroy();viewer=null;
     if(!dialog?.open)return;
-    dialog.close();$('shot-reader').replaceChildren();
+    dialog.close();++previewToken;previewController?.abort();previewTask=null;readyKey=null;$('shot-reader').replaceChildren();preview();
     const target=opener?.getClientRects().length?opener:root.querySelector('#shots-panel [data-act=open]');
     target.focus({preventScroll:true});opener=null;
   }
@@ -761,7 +758,6 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if(!b||b.disabled)return;
     if(b.classList.contains('shot-choice')){openMenu(b);return}
     if(b.dataset.bg){background=b.dataset.bg;syncBackground();return}
-    if(['next-page','ungrouped'].includes(b.dataset.act)&&data.partial){const ticket=++intent;if(!await ensureComplete()||ticket!==intent||!active)return;filterCards()}
     const id=b.closest('[data-id]')?.dataset.id;
     switch(b.dataset.act){
       case 'upload':$('shot-files').click();break;
@@ -800,19 +796,19 @@ IconSite.pages['product-ui'] = function initProductUI(){
       case 'reload':load();break;
     }
   });
-  async function restore(){
-    if(data.partial&&broadURL()&&!await ensureComplete())return;
+  function restore(){
     closeDialog();
     savedOnly=new URLSearchParams(location.search).get('category')==='saved';
     if(!uploading())readURL();
     $('query').value=query;filterCards(true);
   }
   function installCatalog(next){
-    data=IconSite.expandProductCatalog(next);records=new Map(data.items.map(i=>[i.id,i]));groups=new Map();
+    data=IconSite.expandProductInteractions(next);records=new Map(data.items.map(i=>[i.id,i]));groups=new Map();
     root.dataset.partial=!!data.partial;
     for(const item of data.items){if(!groups.has(item.groupId))groups.set(item.groupId,[]);groups.get(item.groupId).push(item)}
     local ||= IconSite.productUploads(data);
-    engine=IconSite.productExporter(data,catalogURL,local.items);
+    ensureAsset=IconSite.productAssets(data,catalogURL);
+    engine=IconSite.productExporter(data,catalogURL,local.items,ensureAsset);
     gallery=IconSite.productGallery(data,engine);thumbs ||= IconSite.productThumbnails(thumbnailSource);
     if(!data.partial){
       for(const id of [...screens])if(!records.has(id)){
@@ -823,43 +819,12 @@ IconSite.pages['product-ui'] = function initProductUI(){
       try{localStorage.setItem('viaim:screen-bookmarks',JSON.stringify([...screens]))}catch{}
     }
   }
-  function ensureComplete(){
-    if(!data.partial||uploading())return Promise.resolve(true);
-    if(completeTask)return completeTask;
-    const bar=$('shot-count');
-    bar.textContent='正在加载完整图库…';bar.setAttribute('aria-busy','true');
-    completeTask=(async()=>{
-      try{
-        installCatalog(await IconSite.productCatalog(new URL('catalog-index.json',catalogURL)));
-        if(active&&$('shot-grid'))filterCards();
-        return true;
-      }
-      catch{bar.textContent='完整图库加载失败，请重试搜索、筛选或翻页。';return false}
-      finally{completeTask=null;bar.setAttribute('aria-busy','false')}
-    })();return completeTask;
-  }
   async function load(){
     if(loading)return;
     loading=true;
     try{
       if(location.protocol==='file:')throw new Error();
-      let next;
-      if(embedded){
-        next=IconSite.expandProductCatalog(JSON.parse(embedded));
-        if(broadURL())next=await IconSite.productCatalog(new URL('catalog-index.json',catalogURL));
-        else {
-          const shot=new URLSearchParams(location.search).get('shot');
-          if(shot&&!next.items.some(i=>i.id===shot||i.name===shot)){
-            const index=await IconSite.productCatalog(new URL('entry-index.json',catalogURL),undefined,d=>d.ids&&d.names);
-            const pages=Object.hasOwn(index.ids,shot)?[index.ids[shot]]:Array.isArray(index.names[shot])?index.names[shot]:[];
-            for(const page of pages){
-              if(!Number.isInteger(page)||page<0||page>=Math.ceil(next.stats.groups/24))continue;
-              const part=IconSite.expandProductCatalog(await IconSite.productCatalog(new URL('catalog-pages/'+page+'.json',catalogURL),undefined,d=>d.items?.length&&d.compactAssets));
-              next.items=[...new Map([...next.items,...part.items].map(i=>[i.id,i])).values()];
-            }
-          }
-        }
-      }else next=await IconSite.productCatalog(catalogURL);
+      const next=embedded?JSON.parse(embedded):await IconSite.productCatalog(catalogURL);
       installCatalog(next);
       mount();if(active)restore();
     }catch{

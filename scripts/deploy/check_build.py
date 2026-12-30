@@ -90,7 +90,19 @@ for number in range(63):
 assert sorted(page_items, key=lambda x: x['id']) == sorted(runtime['items'], key=lambda x: x['id'])
 import re
 boot = json.loads(re.search(r'<script id="product-bootstrap" type="application/json">(.*?)</script>', (OUTPUT / 'product-ui.html').read_text()).group(1))
-assert boot['partial'] and len(boot['items']) == 84
+assert 'partial' not in boot and len(boot['items']) == 84
+from catalog_runtime import interaction_columns, META_KEYS
+assert boot['interactionColumns'] == interaction_columns(catalog['items'])
+metadata = [{} for _ in catalog['items']]
+for column in boot['interactionColumns']:
+    key, values, *indices = column
+    for n, item in enumerate(metadata):
+        item[key] = values[indices[0][n] if indices else n]
+for actual, item in zip(metadata, catalog['items']):
+    assert actual == {key: item.get(key) for key in META_KEYS}
+    assert item['id'] == 'v7-' + item['sourceNode'].replace(':', '-')
+    variant = next(v for v in catalog['mockupVariants'] if v['id'] == item['variantId'])
+    assert (item['deviceId'], item['viewId']) == (variant['deviceId'], variant['viewId'])
 assert len({i['groupId'] for i in boot['items']}) == 24
 assert boot['items'] == json.loads((OUTPUT / 'assets/product-ui/catalog-pages/0.json').read_text())['items']
 for variant in catalog['mockupVariants']:

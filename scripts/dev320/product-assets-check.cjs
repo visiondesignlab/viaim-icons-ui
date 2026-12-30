@@ -1,0 +1,15 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');global.IconSite={};
+vm.runInThisContext(fs.readFileSync('src/product-gallery.js','utf8'));
+const html=fs.readFileSync('dist/product-ui.html','utf8'),boot=JSON.parse(html.match(/<script id="product-bootstrap" type="application\/json">(.*?)<\/script>/s)[1]);
+const full=JSON.parse(fs.readFileSync('dist/assets/product-ui/catalog.json'));
+const fresh=()=>IconSite.expandProductInteractions(structuredClone(boot));
+(async()=>{const d=fresh();assert.equal(d.items.length,full.items.length);
+for(let n=0;n<d.items.length;n++)for(const key of ['id','name','module','groupId','language','region','purpose','sourceNode','variantId','deviceId','viewId','width','height','nativeScale','aliases'])assert.deepEqual(d.items[n][key]??null,full.items[n][key]??null);
+const target=d.items.find(i=>i.assetPage===1),page=JSON.parse(fs.readFileSync('dist/assets/product-ui/catalog-pages/1.json'));let calls=0,release,networkSignal;
+global.fetch=(url,{signal})=>{calls++;networkSignal=signal;return new Promise((resolve,reject)=>{release=()=>resolve({ok:true,json:async()=>structuredClone(page)});signal.addEventListener('abort',()=>reject(new DOMException('cancel','AbortError')),{once:true})})};
+const load=IconSite.productAssets(d,new URL('https://example.test/tools/assets/product-ui/catalog.json')),a=new AbortController(),b=new AbortController();
+const first=load(target.id,a.signal).catch(e=>e.name),second=load(target.id,b.signal);assert.equal(calls,1);a.abort();assert(!networkSignal.aborted);release();assert.equal(await first,'AbortError');assert((await second).src);assert.equal(await load(target.id),target);assert.equal(calls,1);
+const d2=fresh(),load2=IconSite.productAssets(d2,new URL('https://example.test/tools/assets/product-ui/catalog.json')),c=new AbortController();const abandoned=load2(target.id,c.signal).catch(e=>e.name);c.abort();assert(networkSignal.aborted);assert.equal(await abandoned,'AbortError');const retry=load2(target.id);release();assert((await retry).src);assert.equal(calls,3);
+const d3=fresh();global.fetch=async()=>({ok:true,json:async()=>({compactAssets:page.compactAssets,items:[{...page.items[0],id:'unknown'}]})});await assert.rejects(IconSite.productAssets(d3,new URL('https://example.test/catalog.json'))(target.id),/不匹配/);assert(!d3.items.find(i=>i.id===target.id).src);
+console.log('Complete metadata equivalence, shared asset fetch, independent cancellation, retry and page validation passed');
+})().catch(e=>{console.error(e);process.exitCode=1});

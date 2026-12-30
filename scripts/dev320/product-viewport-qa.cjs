@@ -9,7 +9,7 @@ for(const width of [1440,390]){
  const start=Date.now();await page.goto(base+'product-ui.html');await page.waitForSelector('#shot-preview img');
  await page.waitForFunction(()=>[...document.querySelectorAll('.shot-stage')].filter(e=>{const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight}).every(e=>e.querySelector('img')?.complete));
  const ready=Date.now()-start;
- assert.equal(new URL(page.url()).searchParams.get('export'),'clean');assert.equal(await page.locator('#shots').getAttribute('data-partial'),'true');
+ assert.equal(new URL(page.url()).searchParams.get('export'),'clean');assert.equal(await page.locator('#shots').getAttribute('data-partial'),'false');
  assert((await page.locator('#shot-count').innerText()).includes('1496'));assert.equal(await page.locator('#page-count').innerText(),'1 / 63');assert.equal(await page.locator('.shot-card').count(),24);
  assert(!requests.some(u=>/catalog(?:-index)?\.json|entry-index|product-viewer|fflate|catalogue.bundle|\/originals\/|aliyuncs/.test(u)),requests.join('\n'));
  assert((await page.evaluate(()=>JSON.parse(localStorage.getItem('viaim:screen-bookmarks')))).includes('v7-853-278'));
