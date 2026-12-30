@@ -1,0 +1,74 @@
+[
+  {
+    "theme": "light",
+    "state": "normal",
+    "width": 24,
+    "height": 24,
+    "symbol": 3.57,
+    "site": 19.8,
+    "beta": 5.51
+  },
+  {
+    "theme": "light",
+    "state": "hover",
+    "width": 24,
+    "height": 24,
+    "symbol": 3.57,
+    "site": 19.8,
+    "beta": 5.51
+  },
+  {
+    "theme": "light",
+    "state": "pressed",
+    "width": 24,
+    "height": 24,
+    "symbol": 3.57,
+    "site": 19.8,
+    "beta": 5.51
+  },
+  {
+    "theme": "light",
+    "state": "keyboard",
+    "width": 24,
+    "height": 24,
+    "symbol": 3.57,
+    "site": 19.8,
+    "beta": 5.51
+  },
+  {
+    "theme": "dark",
+    "state": "normal",
+    "width": 24,
+    "height": 24,
+    "symbol": 3.57,
+    "site": 18.97,
+    "beta": 7.14
+  },
+  {
+    "theme": "dark",
+    "state": "hover",
+    "width": 24,
+    "height": 24,
+    "symbol": 3.57,
+    "site": 18.97,
+    "beta": 7.14
+  },
+  {
+    "theme": "dark",
+    "state": "pressed",
+    "width": 24,
+    "height": 24,
+    "symbol": 3.57,
+    "site": 18.97,
+    "beta": 7.14
+  },
+  {
+    "theme": "dark",
+    "state": "keyboard",
+    "width": 24,
+    "height": 24,
+    "symbol": 3.57,
+    "site": 18.97,
+    "beta": 7.14
+  }
+]

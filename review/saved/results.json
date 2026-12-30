@@ -1,0 +1,901 @@
+[
+  {
+    "width": 2005,
+    "before": [
+      {
+        "x": 390.5,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 487.296875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ],
+    "after": [
+      {
+        "x": 390.5,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 487.296875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "before": [
+      {
+        "x": 108,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 204.796875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ],
+    "after": [
+      {
+        "x": 108,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 204.796875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "before": [
+      {
+        "x": 28,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 124.796875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ],
+    "after": [
+      {
+        "x": 28,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 124.796875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "before": [
+      {
+        "x": 28,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 124.796875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ],
+    "after": [
+      {
+        "x": 28,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 124.796875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "before": [
+      {
+        "x": 20,
+        "y": 76,
+        "width": 66.796875,
+        "height": 36
+      },
+      {
+        "x": 86.796875,
+        "y": 76,
+        "width": 92.796875,
+        "height": 36
+      }
+    ],
+    "after": [
+      {
+        "x": 20,
+        "y": 76,
+        "width": 66.796875,
+        "height": 36
+      },
+      {
+        "x": 86.796875,
+        "y": 76,
+        "width": 92.796875,
+        "height": 36
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "before": [
+      {
+        "x": 20,
+        "y": 76,
+        "width": 44,
+        "height": 36
+      },
+      {
+        "x": 64,
+        "y": 76,
+        "width": 70,
+        "height": 36
+      }
+    ],
+    "after": [
+      {
+        "x": 20,
+        "y": 76,
+        "width": 44,
+        "height": 36
+      },
+      {
+        "x": 64,
+        "y": 76,
+        "width": 70,
+        "height": 36
+      }
+    ]
+  },
+  {
+    "width": 2005,
+    "before": [
+      {
+        "x": 390.5,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 487.296875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ],
+    "after": [
+      {
+        "x": 390.5,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 487.296875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "width": 2005,
+    "kind": "builtin",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1702,
+    "kind": "builtin",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "kind": "builtin",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "kind": "builtin",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 901,
+    "kind": "builtin",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -9,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "kind": "builtin",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -15,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 521,
+    "kind": "builtin",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -5,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -5,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -5,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -5,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -5,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -5,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "kind": "builtin",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 320,
+    "kind": "builtin",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "before": [
+      {
+        "x": 108,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 204.796875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ],
+    "after": [
+      {
+        "x": 108,
+        "y": 76,
+        "width": 96.796875,
+        "height": 32
+      },
+      {
+        "x": 204.796875,
+        "y": 76,
+        "width": 122.796875,
+        "height": 32
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "kind": "local",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -13,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名0.zh-Hans.png"
+        ],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -13,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名1.zh-Hans.png"
+        ],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "kind": "local",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -13,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名0.zh-Hans.png"
+        ],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -13,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名1.zh-Hans.png"
+        ],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "kind": "local",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -3,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名0.zh-Hans.png",
+          "简体中文 · iPhone Air · 竖屏 · 尺寸匹配"
+        ],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -3,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名1.zh-Hans.png",
+          "简体中文 · iPhone Air · 竖屏 · 尺寸匹配"
+        ],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 320,
+    "kind": "local",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -3,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名0.zh-Hans.png",
+          "简体中文 · iPhone Air · 竖屏 · 尺寸匹配"
+        ],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -3,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名1.zh-Hans.png",
+          "简体中文 · iPhone Air · 竖屏 · 尺寸匹配"
+        ],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 320,
+    "kind": "local-dark",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -3,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名0.zh-Hans.png",
+          "简体中文 · iPhone Air · 竖屏 · 尺寸匹配"
+        ],
+        "equal": true
+      },
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -3,
+        "truncated": [
+          "非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名非常长的截图文件名1.zh-Hans.png",
+          "简体中文 · iPhone Air · 竖屏 · 尺寸匹配"
+        ],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 320,
+    "kind": "saved-dark",
+    "foot": [
+      {
+        "dy": 0,
+        "h": 40,
+        "gap": 9,
+        "overflow": -11,
+        "truncated": [],
+        "equal": true
+      }
+    ],
+    "overflow": 0
+  }
+]

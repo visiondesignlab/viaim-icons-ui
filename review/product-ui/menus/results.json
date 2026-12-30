@@ -1,0 +1,1205 @@
+[
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=inner-landscape&color=white&scale=1&shot=P029.home&locale=zh-Hans&export=clean",
+    "scope": "1440-panel",
+    "id": "ui-device",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0.0004375000000891305,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=white&scale=1&shot=P029.home&locale=zh-Hans&export=clean",
+    "scope": "1440-panel",
+    "id": "ui-view",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0.000012499999911597115,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P029.home&locale=zh-Hans&export=clean",
+    "scope": "1440-panel",
+    "id": "ui-color",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 2
+    },
+    "measure": {
+      "optionGaps": [
+        2
+      ],
+      "offset": 0.000025000000050567905,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P029.home&locale=en&export=clean",
+    "scope": "1440-panel",
+    "id": "ui-locale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0.000012499999911597115,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P029.home&locale=en&export=clean",
+    "scope": "1440-panel",
+    "id": "ui-scale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0.000025000000050567905,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P029.home&locale=en&export=raw",
+    "scope": "1440-panel",
+    "id": "ui-export",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0.0004375000000891305,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  "1440-panel checked all selectors",
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=inner-landscape&color=white&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "1440-dialog",
+    "id": "ui-dialog-shot",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 6
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=inner-landscape&color=white&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "1440-dialog",
+    "id": "ui-dialog-device",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=white&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "1440-dialog",
+    "id": "ui-dialog-view",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "1440-dialog",
+    "id": "ui-dialog-color",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 2
+    },
+    "measure": {
+      "optionGaps": [
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P037.recording&locale=en&export=clean",
+    "scope": "1440-dialog",
+    "id": "ui-dialog-locale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P037.recording&locale=en&export=clean",
+    "scope": "1440-dialog",
+    "id": "ui-dialog-scale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P037.recording&locale=en&export=raw",
+    "scope": "1440-dialog",
+    "id": "ui-dialog-export",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  "1440-dialog checked all selectors",
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=inner-landscape&color=white&scale=1&shot=P029.home&locale=zh-Hans&export=clean",
+    "scope": "390-panel",
+    "id": "ui-device",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.4) 0px 4px 18px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=white&scale=1&shot=P029.home&locale=zh-Hans&export=clean",
+    "scope": "390-panel",
+    "id": "ui-view",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.4) 0px 4px 18px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P029.home&locale=zh-Hans&export=clean",
+    "scope": "390-panel",
+    "id": "ui-color",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 2
+    },
+    "measure": {
+      "optionGaps": [
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.4) 0px 4px 18px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P029.home&locale=en&export=clean",
+    "scope": "390-panel",
+    "id": "ui-locale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.4) 0px 4px 18px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P029.home&locale=en&export=clean",
+    "scope": "390-panel",
+    "id": "ui-scale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.4) 0px 4px 18px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P029.home&locale=en&export=raw",
+    "scope": "390-panel",
+    "id": "ui-export",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.4) 0px 4px 18px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)",
+        "1px solid rgb(40, 40, 40)"
+      ],
+      "visible": true
+    }
+  },
+  "390-panel checked all selectors",
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=inner-landscape&color=white&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "390-dialog",
+    "id": "ui-dialog-shot",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 6
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=inner-landscape&color=white&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "390-dialog",
+    "id": "ui-dialog-device",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=white&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "390-dialog",
+    "id": "ui-dialog-view",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "390-dialog",
+    "id": "ui-dialog-color",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 2
+    },
+    "measure": {
+      "optionGaps": [
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P037.recording&locale=en&export=clean",
+    "scope": "390-dialog",
+    "id": "ui-dialog-locale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P037.recording&locale=en&export=clean",
+    "scope": "390-dialog",
+    "id": "ui-dialog-scale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P037.recording&locale=en&export=raw",
+    "scope": "390-dialog",
+    "id": "ui-dialog-export",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  "390-dialog checked all selectors",
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=inner-landscape&color=white&scale=1&shot=P029.home&locale=zh-Hans&export=clean",
+    "scope": "844-panel",
+    "id": "ui-device",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=white&scale=1&shot=P029.home&locale=zh-Hans&export=clean",
+    "scope": "844-panel",
+    "id": "ui-view",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P029.home&locale=zh-Hans&export=clean",
+    "scope": "844-panel",
+    "id": "ui-color",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 2
+    },
+    "measure": {
+      "optionGaps": [
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P029.home&locale=en&export=clean",
+    "scope": "844-panel",
+    "id": "ui-locale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P029.home&locale=en&export=clean",
+    "scope": "844-panel",
+    "id": "ui-scale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P029.home&locale=en&export=raw",
+    "scope": "844-panel",
+    "id": "ui-export",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  "844-panel checked all selectors",
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=inner-landscape&color=white&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "844-dialog",
+    "id": "ui-dialog-shot",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 6
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=inner-landscape&color=white&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "844-dialog",
+    "id": "ui-dialog-device",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=white&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "844-dialog",
+    "id": "ui-dialog-view",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 5
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P037.recording&locale=zh-Hans&export=clean",
+    "scope": "844-dialog",
+    "id": "ui-dialog-color",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 2
+    },
+    "measure": {
+      "optionGaps": [
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=1&shot=P037.recording&locale=en&export=clean",
+    "scope": "844-dialog",
+    "id": "ui-dialog-locale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P037.recording&locale=en&export=clean",
+    "scope": "844-dialog",
+    "id": "ui-dialog-scale",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": true,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  {
+    "url": "http://127.0.0.1:43127/product-ui.html?device=iphone-duo&view=outer-landscape&color=night&scale=2&shot=P037.recording&locale=en&export=raw",
+    "scope": "844-dialog",
+    "id": "ui-dialog-export",
+    "audit": {
+      "ok": true,
+      "issues": [],
+      "visibleOptionCount": 3
+    },
+    "measure": {
+      "optionGaps": [
+        2,
+        2
+      ],
+      "offset": 0,
+      "shadow": "rgba(0, 0, 0, 0.063) 0px 6px 16px 0px, rgba(0, 0, 0, 0.067) 0px 2px 4px 0px",
+      "pointer": "\"\"",
+      "above": false,
+      "gap": 12,
+      "dy": 0,
+      "inside": true,
+      "borders": [
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)",
+        "1px solid rgb(229, 229, 229)"
+      ],
+      "visible": true
+    }
+  },
+  "844-dialog checked all selectors"
+]

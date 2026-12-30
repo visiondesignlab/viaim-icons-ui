@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN" data-starting>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>图标 · viaim Design</title>
+<link rel="icon" type="image/svg+xml" href="svg/viaim-symbol.svg">
+<script>
+  const route = new URLSearchParams(location.search);
+  if(route.has('compare')){
+    const group=route.get('compare');
+    route.delete('compare');
+    if(['business','new'].includes(group))route.set('category',group);
+    history.replaceState(null,'',location.pathname+(route.size?'?'+route:''));
+  }
+  const useStudio = ['legacy','business-recommended-24','business-line-24'].includes(route.get('view'));
+  if (useStudio) location.replace('studio.html'+location.search+location.hash);
+  try { document.documentElement.classList.toggle('dark',localStorage.getItem('viaim:theme')==='dark'); } catch {}
+</script>
+<link rel="stylesheet" href="vendor/geist/latin.css">
+<link rel="stylesheet" href="site.css?v=product-1">
+<link rel="stylesheet" data-view-style href="browser.css?v=product-1">
+<link rel="stylesheet" data-view-style href="icon-detail.css?v=product-1">
+</head>
+<body>
+<header class="mast"><div class="frame" id="top"></div></header>
+<main class="frame workspace-grid workbench">
+  <aside class="library-rail">
+    <nav id="sidebar" aria-label="分类"></nav>
+    <nav id="library-resources" aria-label="相关资源"></nav>
+  </aside>
+  <div class="library">
+    <div class="sticky"><div class="panel">
+      <div class="toolbox">
+        <div class="tools">
+          <div id="swatches" role="group"></div>
+          <div id="modes"></div>
+          <div class="measure" id="measures"></div>
+        </div>
+        <section id="engine"></section>
+      </div>
+    </div></div>
+    <div class="result-actions"><div id="set-name"></div><button id="select-many" type="button" class="plain" aria-controls="results" aria-pressed="false"></button></div>
+    <div id="results" aria-label="图标" aria-busy="true"></div>
+    <div id="empty" hidden></div>
+  </div>
+</main>
+<footer class="page-end" id="foot"></footer>
+<div class="frame workspace-grid" id="dock"></div>
+<div id="bubble" hidden></div>
+<div id="hint" role="tooltip" hidden></div>
+<div id="toast" role="status"></div>
+<script src="src/load-studio.js?v=product-1"></script>
+</body></html>

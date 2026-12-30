@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" width="24" height="24" role="img" aria-label="批量下载"><metadata>MIT License
+
+Copyright (c) 2026 Kubai087 and the Kubai Icons contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</metadata><defs><clipPath id="v608-cut1"><path clip-rule="evenodd" d="M-60 -60H84V84H-60ZM3 11Q3 7 7 7L17 7Q21 7 21 11L21 17Q21 21 17 21L7 21Q3 21 3 17Z"/></clipPath></defs><g><g clip-path="url(#v608-cut1)"><g><path d="M6 3H18" fill="none" stroke="#343731" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g></g><g><path d="M3 11Q3 7 7 7L17 7Q21 7 21 11L21 17Q21 21 17 21L7 21Q3 21 3 17Z" fill="none" stroke="#343731" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g><g><path d="M12 10.5V17M8.5 14L12 17.5L15.5 14" fill="none" stroke="#343731" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g></g></svg>

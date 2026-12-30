@@ -1,0 +1,253 @@
+{
+  "origin": "http://127.0.0.1:43127/",
+  "counts": {
+    "total": 434,
+    "new": 120,
+    "original": 314,
+    "business": 86,
+    "common": 348
+  },
+  "results": [
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "name": "search",
+      "recordings": 45,
+      "new": 120
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "name": "search",
+      "recordings": 45,
+      "new": 120
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "name": "search",
+      "recordings": 45,
+      "new": 120
+    },
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "id": "#language",
+      "name": "locale",
+      "asList": true
+    },
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "id": "#pack",
+      "name": "download",
+      "asList": true
+    },
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "id": "#measure-size button",
+      "name": "size",
+      "asList": true
+    },
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "id": "#measure-stroke button",
+      "name": "stroke",
+      "asList": true
+    },
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "id": "#apply",
+      "name": "apply",
+      "asList": false
+    },
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "id": "#vd-download",
+      "name": "single",
+      "asList": true
+    },
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "id": "#download-saved",
+      "name": "saved-download",
+      "asList": true
+    },
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "id": "#exit-many",
+      "name": "manage-saved",
+      "asList": false
+    },
+    {
+      "width": 1440,
+      "height": 940,
+      "touch": false,
+      "id": "#measure-size button",
+      "name": "sticky-size",
+      "asList": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "id": "#mobile-nav",
+      "name": "categories",
+      "asList": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "id": "#more",
+      "name": "more",
+      "asList": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "id": "#pack",
+      "name": "download",
+      "asList": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "id": "#measure-size button",
+      "name": "size",
+      "asList": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "id": "#measure-stroke button",
+      "name": "stroke",
+      "asList": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "id": "#apply",
+      "name": "apply",
+      "asList": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "id": "#vd-download",
+      "name": "single",
+      "asList": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "id": "#download-saved",
+      "name": "saved-download",
+      "asList": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": false,
+      "id": "#exit-many",
+      "name": "manage-saved",
+      "asList": false
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "id": "#mobile-nav",
+      "name": "categories",
+      "asList": true
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "id": "#more",
+      "name": "more",
+      "asList": false
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "id": "#pack",
+      "name": "download",
+      "asList": true
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "id": "#measure-size button",
+      "name": "size",
+      "asList": true
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "id": "#measure-stroke button",
+      "name": "stroke",
+      "asList": true
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "id": "#apply",
+      "name": "apply",
+      "asList": false
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "id": "#vd-download",
+      "name": "single",
+      "asList": true
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "id": "#download-saved",
+      "name": "saved-download",
+      "asList": true
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "touch": true,
+      "id": "#exit-many",
+      "name": "manage-saved",
+      "asList": false
+    }
+  ],
+  "issues": []
+}

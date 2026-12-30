@@ -1,0 +1,78 @@
+live-transcript+empty android_ic_detail_transfer_empty_dark-Bs60mB9l.svg android_ic_detail_transfer_empty_light-D-QD68T1.svg
+file-warning android_ic_generate_fail-qhzfKU93.svg
+mind-map recordMindmapIcon mindmap.png
+meeting-summary recordSummaryIcon summary.png
+file-text+spark smartTitleArtwork smart_title.json
+file-text+spark-selected smartTitlePressedArtwork
+cloud-x cloudFailedArtwork cloudFailedArtworkDark
+layout-template summaryTemplateArtwork summaryTemplateNumber.png
+face-translate summaryTranslateArtwork
+mark-appicon favicon.ico
+chevron-down benefit-chevron
+type markdown-style
+copy copy-icon.png
+clipboard-check copy-success.png
+thumbs-up like.png
+thumbs-up+filled like_sel.png
+thumbs-down unlike.png
+thumbs-down+filled unlike_sel.png
+shrink collapse.png
+shrink+selected collapse_sel.png
+expand expand.png
+expand+selected expand_sel.png
+badge basic.png
+messages-square chat.png
+check check.png
+export export.png
+brain modle.png
+languages multilingual.png
+badge-verified+pro pro.png
+badge-verified+ultra ultra.png
+files spaceFileNumber.png
+folders spaceNumber.png
+speaker-identify speaker.png
+star star.png
+timer time.png
+audio-lines+clock ultraAudioDuration.png
+assistant vitana.png chat_vitana_short.json output-vitana-icon.riv
+shield-check nearx_bs.jpg
+cpu+up pic_setting_ota_installing.gif firmware_upgrading.json firmware_upgrading_point.json
+device-case+star rise_case_light_mark.png
+device-case+wave rise_case_light_recording.png
+device-case+dot rise_case_light_start.png box_light_white.json box_light_yellow.json
+assistant+wait anim_chat_wait_answering.json voice_loading.json viaim_eye_waiting.pag viaim_voice_waiting.pag
+assistant+think vitana_thinking.json
+assistant+speak voice_answering.json
+assistant+listen viaim_eye_listening.pag viaim_voice_listening.pag
+assistant+dot viaim_eye_wakeup_waiting.pag viaim_voice_wakeup_waiting.pag
+assistant+off viaim_eye_exit.pag viaim_voice_waiting_exit.pag
+face-translate+off viaim_trans_exit.pag
+face-translate+listen viaim_trans_listening.pag
+face-translate+clock viaim_trans_waiting.pag
+face-translate+dot viaim_trans_wakeup_waiting.pag
+sparkles ai_generating.riv ai_generating.json realtime_summary_star.json
+file-audio+clock voice_to_text_processing.json
+toggle anim_switch.json
+bluetooth-searching bluetooth_scan.json connect_loading.json
+bluetooth-connected bluetooth_connected.pag
+cloud-upload file_uploading.json
+flash-record+dot flash_recording.json
+loader-circle global_loading.json
+circle+filled homeupdatedot.json record_dot.json record_dot_yellow.json
+more-horizontal loading_three_dot.json
+music+wave musicplaying.json
+audio-waveform+clock record_loading.json
+record record_starting.json
+sync record_sync.json
+field-record recording.json
+live recording_live.json
+rotate-cw+spark rerecognize_running.json
+device-case+search search_box_loop.json
+search searching.json viaim_searching.json
+tag+clock tag_loading.json
+languages+clock trans_loading.json
+send+speech tts_sending.json
+expand voice_expanding.json
+mark-appicon login_viaim_animation.riv logo_animation.json logo_splash.json
+assistant+selected output-vitana-ac.riv
+assistant output-vitana-de.riv

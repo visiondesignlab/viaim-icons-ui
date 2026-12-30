@@ -1,0 +1,239 @@
+[
+  {
+    "id": "bluetooth-access",
+    "name": "蓝牙使用授权",
+    "group": "business",
+    "cat": "business",
+    "keywords": "蓝牙使用授权 蓝牙权限 使用蓝牙 允许访问 授权设备 bluetooth access permission",
+    "refs": [
+      "2:bluetooth_auth"
+    ]
+  },
+  {
+    "id": "earbuds-charge",
+    "name": "耳机充电",
+    "group": "business",
+    "cat": "business",
+    "keywords": "耳机充电 耳机 充电盒 电源 电池 耳塞充电 charging earbuds power",
+    "refs": [
+      "2:earphone_charge_icon"
+    ]
+  },
+  {
+    "id": "earbuds-add",
+    "name": "添加耳机",
+    "group": "business",
+    "cat": "business",
+    "keywords": "添加耳机 配对 新设备 增加耳机 新增耳机 add pair new earbuds",
+    "refs": [
+      "2:earphone_setting_add"
+    ]
+  },
+  {
+    "id": "speaker",
+    "name": "扬声器",
+    "group": "common",
+    "cat": "devices",
+    "keywords": "扬声器 音箱 喇叭 播放 外放 音响 loudspeaker speaker sound",
+    "refs": [
+      "2:earphone_setting_speaker",
+      "2:sf_horn"
+    ]
+  },
+  {
+    "id": "device-connect",
+    "name": "连接设备",
+    "group": "business",
+    "cat": "business",
+    "keywords": "连接设备 连接耳机 配对 设备互连 蓝牙连接 终端 connect device pairing",
+    "refs": [
+      "2:earphone_settings_connect"
+    ]
+  },
+  {
+    "id": "conversation-awareness",
+    "name": "对话感知",
+    "group": "business",
+    "cat": "business",
+    "keywords": "对话感知 语音感知 检测人声 对话识别 谈话 conversation awareness speech detection",
+    "refs": [
+      "2:earphone_settings_dialog_perception"
+    ]
+  },
+  {
+    "id": "ear-tip-fit",
+    "name": "耳塞贴合检测",
+    "group": "business",
+    "cat": "business",
+    "keywords": "耳塞贴合检测 耳塞套 耳帽 硅胶套 耳塞贴合度 贴合测试 ear tip fit testing",
+    "refs": [
+      "2:earphone_settings_earplugs"
+    ]
+  },
+  {
+    "id": "head-control",
+    "name": "头部动作控制",
+    "group": "business",
+    "cat": "business",
+    "keywords": "头部动作控制 头控 头部控制 头部动作 体感控制 head motion control",
+    "refs": [
+      "2:earphone_settings_headControl",
+      "12:rise_head_motion_guide.json"
+    ]
+  },
+  {
+    "id": "noise-control",
+    "name": "噪声控制",
+    "group": "business",
+    "cat": "business",
+    "keywords": "噪声控制 噪音控制 降噪设置 降噪控制 噪声管理 noise control",
+    "refs": [
+      "2:earphone_settings_noise"
+    ]
+  },
+  {
+    "id": "spatial-audio",
+    "name": "空间音频",
+    "group": "business",
+    "cat": "business",
+    "keywords": "空间音频 空间声场 环绕声 环绕音效 全景声 spatial audio surround sound",
+    "refs": [
+      "2:earphone_settings_space_audio",
+      "12:rise_spatial_audio.json"
+    ]
+  },
+  {
+    "id": "firmware-update",
+    "name": "固件升级",
+    "group": "business",
+    "cat": "business",
+    "keywords": "固件升级 设备更新 升级固件 系统更新 OTA firmware update upgrade",
+    "refs": [
+      "2:earphone_settings_update"
+    ]
+  },
+  {
+    "id": "voice-control",
+    "name": "语音控制",
+    "group": "business",
+    "cat": "business",
+    "keywords": "语音控制 语音指令 声控 唤醒词 语音操作 voice control command",
+    "refs": [
+      "2:earphone_settings_voiceControl"
+    ]
+  },
+  {
+    "id": "stereo",
+    "name": "立体声",
+    "group": "business",
+    "cat": "business",
+    "keywords": "立体声 立体声模式 音频回放 双耳播放 stereo audio",
+    "refs": [
+      "2:earphone_spatial_audio_mode_stereo",
+      "12:rise_stereo_audio.json"
+    ]
+  },
+  {
+    "id": "noise-auto",
+    "name": "自动降噪",
+    "group": "business",
+    "cat": "business",
+    "keywords": "自动降噪 自适应降噪 智能降噪 环境噪音 adaptive automatic anc",
+    "refs": [
+      "2:setting_noise_auto"
+    ]
+  },
+  {
+    "id": "transparency-mode",
+    "name": "通透模式",
+    "group": "business",
+    "cat": "business",
+    "keywords": "通透模式 通透 环境声 环境音 听透 transparency ambient sound",
+    "refs": [
+      "2:setting_noise_transparent"
+    ]
+  },
+  {
+    "id": "noise-cancellation",
+    "name": "主动降噪",
+    "group": "business",
+    "cat": "business",
+    "keywords": "主动降噪 降噪模式 耳机降噪 消噪 降噪耳机 噪声抑制 active noise cancellation anc",
+    "refs": [
+      "2:settings_noise_reduction"
+    ]
+  },
+  {
+    "id": "wear-detection",
+    "name": "佩戴检测",
+    "group": "business",
+    "cat": "business",
+    "keywords": "佩戴检测 入耳检测 耳机佩戴感应 佩戴识别 in ear wear detection",
+    "refs": [
+      "2:earphone_settings_wear"
+    ]
+  },
+  {
+    "id": "earbuds-location",
+    "name": "查找耳机",
+    "group": "business",
+    "cat": "business",
+    "keywords": "查找耳机 耳机定位 耳机位置 地图标记 寻找耳机 查找设备 find my earbuds location",
+    "refs": [
+      "2:earphone_settings_search",
+      "2:rise_find_my",
+      "8:VIEarphoneFindMapMarkerView",
+      "8:VIEarphoneFindEarphoneMapMarker"
+    ]
+  },
+  {
+    "id": "case-location",
+    "name": "查找充电盒",
+    "group": "business",
+    "cat": "business",
+    "keywords": "查找充电盒 充电盒位置 耳机盒定位 寻找耳机盒 地图标记 find my case location",
+    "refs": [
+      "8:VIEarphoneFindCaseMapMarker"
+    ]
+  },
+  {
+    "id": "head-nod",
+    "name": "点头",
+    "group": "business",
+    "cat": "business",
+    "keywords": "点头 头部动作 点头手势 上下点头 nod head motion",
+    "refs": [
+      "12:rise_head_motion_nod.json"
+    ]
+  },
+  {
+    "id": "head-shake",
+    "name": "摇头",
+    "group": "business",
+    "cat": "business",
+    "keywords": "摇头 头部动作 摇头手势 左右摇头 shake head motion",
+    "refs": [
+      "12:rise_head_motion_shake.json"
+    ]
+  },
+  {
+    "id": "gesture-swipe",
+    "name": "滑动手势",
+    "group": "business",
+    "cat": "business",
+    "keywords": "滑动手势 滑动 手指触控 划动 滑动控制 swipe slide gesture",
+    "refs": [
+      "12:rise_gesture_swipe.json"
+    ]
+  },
+  {
+    "id": "gesture-pinch",
+    "name": "捏按手势",
+    "group": "business",
+    "cat": "business",
+    "keywords": "捏按手势 捏合 双指捏按 捏压 手势控制 pinch squeeze gesture",
+    "refs": [
+      "12:rise_gesture_pinch.json"
+    ]
+  }
+]

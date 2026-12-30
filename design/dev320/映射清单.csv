@@ -1,0 +1,833 @@
+﻿来源,原名或组件,原业务定义,目标,模块,新图标 ID（含状态）,证据,证据类型
+本地资源,icon_alert_close,关闭弹窗,主应用,提示与弹窗,x,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Alert/icon_alert_close.imageset,仅资源目录
+本地资源,rise_find_direction,查找设备时的方向提示,主应用,耳机外观与查找,navigation,iFLYBUDS/Features/Earphone/Find/View/VIEarphonePrecisionFindingView.swift:102,SwiftGen 调用
+本地资源,rise_find_my,查找设备入口,主应用,耳机外观与查找,earbuds-location,iFLYBUDS/Features/Earphone/Find/View/VIEarphoneFindDisconnectedView.swift:238,SwiftGen 调用
+本地资源,rise_find_navigation,导航到设备位置,主应用,耳机外观与查找,route,iFLYBUDS/Features/Earphone/Find/Components/VIEarphoneFindDeviceCard.swift:76,SwiftGen 调用
+本地资源,earphone_setting_terminal,已连接的终端设备,主应用,多设备管理,monitor-smartphone,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:794,SwiftGen 调用
+本地资源,earphone_settings_about,查看耳机信息,主应用,耳机设置,info,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:584,资源原名
+本地资源,earphone_settings_battery,查看电量,主应用,耳机设置,battery,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Bluetooth/settings/earphone_settings_battery.imageset,仅资源目录
+本地资源,earphone_settings_bluetooth,蓝牙设置,主应用,耳机设置,bluetooth,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:235,资源原名
+本地资源,earphone_settings_case,充电盒设置,主应用,耳机设置,device-case,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:887,资源原名
+本地资源,earphone_settings_flash,耳机闪录,主应用,耳机设置,flash-record,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:422,资源原名
+本地资源,earphone_settings_refersh,刷新设备状态,主应用,耳机设置,rotate-cw,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:1065,资源原名
+本地资源,earphone_settings_search,查找耳机,主应用,耳机设置,earbuds-location,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:460,资源原名
+本地资源,earphone_settings_set,设备设置,主应用,耳机设置,settings,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:878,资源原名
+本地资源,earphone_settings_sound,声音设置,主应用,耳机设置,equalizer,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Bluetooth/settings/earphone_settings_sound.imageset,仅资源目录
+本地资源,earphone_settings_touch,触控设置,主应用,耳机设置,hand-tap,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:517,资源原名
+本地资源,earphone_settings_voice,语音设置,主应用,耳机设置,speech,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:284,资源原名
+本地资源,earphone_settings_wear,佩戴检测,主应用,耳机设置,wear-detection,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:564,资源原名
+本地资源,earphone_voice_custom,自定义语音,主应用,耳机设置,voice-style,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneVoiceStyleView.swift:196,SwiftGen 调用
+本地资源,ic_earphone_product_manual_24,打开耳机产品手册,主应用,耳机设置,book-open-text,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:495,资源原名
+本地资源,arrow_down,向下箭头,主应用,通用操作与导航,chevron-down,iFLYBUDS/Features/Recording/RecordingSession/Main/VIRecordingCommonView.swift:641,SwiftGen 调用
+本地资源,cell_left_arrow,列表行向左箭头,主应用,通用操作与导航,chevron-left,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/cell_left_arrow.imageset,仅资源目录
+本地资源,cell_right_arrow,列表行向右箭头,主应用,通用操作与导航,chevron-right,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:227,SwiftGen 调用
+本地资源,close_fill,关闭,主应用,通用操作与导航,circle-x,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/close_fill.imageset,仅资源目录
+本地资源,common_add,添加,主应用,通用操作与导航,plus,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_add.imageset,仅资源目录
+本地资源,common_bell,通知提醒,主应用,通用操作与导航,bell,iFLYBUDS/Features/Mine/Features/Message/VIMessageCenterView.swift:170,资源原名
+本地资源,common_clean,清理,主应用,通用操作与导航,broom-sparkles,iFLYBUDS/Features/Mine/Features/Message/VIMessageCenterView.swift:74,资源原名
+本地资源,common_delete,删除,主应用,通用操作与导航,trash,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_delete.imageset,仅资源目录
+本地资源,common_down,展开或向下,主应用,通用操作与导航,chevron-down,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_down.imageset,仅资源目录
+本地资源,common_exclamation,警示,主应用,通用操作与导航,circle-alert,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_exclamation.imageset,仅资源目录
+本地资源,common_eye_open,显示密码或内容,主应用,通用操作与导航,eye,iFLYBUDS/Features/Login/Views/SetPasswordView.swift:58,资源原名
+本地资源,common_more,更多操作,主应用,通用操作与导航,more-horizontal,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_more.imageset,仅资源目录
+本地资源,common_other,其他人,主应用,通用操作与导航,more-horizontal,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_other.imageset,仅资源目录
+本地资源,common_password,密码,主应用,通用操作与导航,lock-keyhole,iFLYBUDS/Features/Login/Views/SetPasswordView.swift:53,资源原名
+本地资源,common_pause,暂停,主应用,通用操作与导航,pause,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordDetailAudioSegmentEditorView.swift:285,SwiftGen 调用
+本地资源,common_play,播放,主应用,通用操作与导航,play,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordDetailAudioSegmentEditorView.swift:285,SwiftGen 调用
+本地资源,common_refersh,刷新,主应用,通用操作与导航,rotate-cw,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_refersh.imageset,仅资源目录
+本地资源,common_remove,移除,主应用,通用操作与导航,circle-minus,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_remove.imageset,仅资源目录
+本地资源,common_search,搜索,主应用,通用操作与导航,search,iFLYBUDS/Features/ListeningMemory/View/VIListeningLocationCorrectionSheet.swift:168,资源原名
+本地资源,common_self,本人,主应用,通用操作与导航,contact-round,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_self.imageset,仅资源目录
+本地资源,common_share,分享,主应用,通用操作与导航,share,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:349,资源原名
+本地资源,common_skip,跳过,主应用,通用操作与导航,skip-forward,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/common_skip.imageset,仅资源目录
+本地资源,common_user,用户身份,主应用,通用操作与导航,user,iFLYBUDS/Features/Login/Views/SetProfileView.swift:49,资源原名
+本地资源,icon_switch_fork,开关叉号,主应用,通用操作与导航,x,iFLYBUDS/UI/Components/VISwitchView.swift:54,资源原名
+本地资源,icon_switch_mark,开关勾号,主应用,通用操作与导航,check,iFLYBUDS/UI/Components/VISwitchView.swift:53,资源原名
+本地资源,nav_back,返回上一级,主应用,通用操作与导航,chevron-left,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/nav_back.imageset,仅资源目录
+本地资源,nav_close,关闭当前页,主应用,通用操作与导航,x,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/nav_close.imageset,仅资源目录
+本地资源,nav_recycleBin,回收站入口,主应用,通用操作与导航,trash,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/nav_recycleBin.imageset,仅资源目录
+本地资源,nav_search,导航栏搜索,主应用,通用操作与导航,search,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/nav_search.imageset,仅资源目录
+本地资源,import_file_top_icon,导入文件页头标识,主应用,文件导入与上传,file-up,iFLYBUDS/Resources/Assets/Assets.xcassets/200/FileUpload/import_file_top_icon.imageset,仅资源目录
+本地资源,roleSize_arrow_up,向上箭头,主应用,文件导入与上传,chevron-up,iFLYBUDS/Resources/Assets/Assets.xcassets/200/FileUpload/roleSize_arrow_up.imageset,仅资源目录
+本地资源,space_upload_from_local,从本机上传文件,主应用,文件导入与上传,file-up,iFLYBUDS/Features/Space/Detail/State/VISpaceDetailState.swift:58,资源原名
+本地资源,upload_menu_speaker,区分发言人,主应用,文件导入与上传,speaker-identify,iFLYBUDS/Resources/Assets/Assets.xcassets/200/FileUpload/upload_menu_speaker.imageset,仅资源目录
+本地资源,upload_menu_tanscriber_lang,转写语言,主应用,文件导入与上传,languages,iFLYBUDS/Resources/Assets/Assets.xcassets/200/FileUpload/upload_menu_tanscriber_lang.imageset,仅资源目录
+本地资源,upload_menu_transfer,转写选项,主应用,文件导入与上传,voice-to-text,iFLYBUDS/Resources/Assets/Assets.xcassets/200/FileUpload/upload_menu_transfer.imageset,仅资源目录
+本地资源,icon_flash_channel_all,双声道,主应用,耳机闪录,channel-pair,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Flash/icon_flash_channel_all.imageset,仅资源目录
+本地资源,icon_flash_channel_left,左声道,主应用,耳机闪录,channel-left,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Flash/icon_flash_channel_left.imageset,仅资源目录
+本地资源,icon_flash_channel_right,右声道,主应用,耳机闪录,channel-right,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Flash/icon_flash_channel_right.imageset,仅资源目录
+本地资源,recording_flash_left,左耳闪录,主应用,耳机闪录,channel-left,iFLYBUDS/Features/Recording/Flash/VIFlashRecordingState.swift:39,资源原名
+本地资源,recording_flash_right,右耳闪录,主应用,耳机闪录,channel-right,iFLYBUDS/Features/Recording/Flash/VIFlashRecordingState.swift:105,资源原名
+本地资源,account_delete_warning,注销账号警告,主应用,账号登录,triangle-alert,iFLYBUDS/Features/Mine/Features/Account/VIAccountFlowViews.swift:99,SwiftGen 调用
+本地资源,login_check_box,登录协议勾选框,主应用,账号登录,checkbox,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Lgoin/login_check_box.imageset,仅资源目录
+本地资源,login_customer,联系客服,主应用,账号登录,headset,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Lgoin/login_customer.imageset,仅资源目录
+本地资源,login_mail,邮箱登录,主应用,账号登录,login-mail,iFLYBUDS/Features/Mine/Features/Subscription/Billing/View/VIInvoiceInfoInputAlertView.swift:87,资源原名
+本地资源,login_phone,手机号登录,主应用,账号登录,login-phone,iFLYBUDS/Features/Login/Views/LoginAccountInputView.swift:22,资源原名
+本地资源,ic_md_back,返回,主应用,Markdown编辑,arrow-left,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1282,资源原名
+本地资源,ic_md_bold,粗体,主应用,Markdown编辑,bold,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:32,资源原名
+本地资源,ic_md_code,代码,主应用,Markdown编辑,code,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:36,资源原名
+本地资源,ic_md_edit,编辑,主应用,Markdown编辑,pencil,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Markdown/ic_md_edit.imageset,仅资源目录
+本地资源,ic_md_h1,一级标题,主应用,Markdown编辑,heading-1,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:38,资源原名 / SwiftGen 调用
+本地资源,ic_md_h2,二级标题,主应用,Markdown编辑,heading-2,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:39,资源原名 / SwiftGen 调用
+本地资源,ic_md_h3,三级标题,主应用,Markdown编辑,heading-3,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:40,资源原名 / SwiftGen 调用
+本地资源,ic_md_h4,四级标题,主应用,Markdown编辑,heading-4,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:41,资源原名 / SwiftGen 调用
+本地资源,ic_md_heading,标题样式,主应用,Markdown编辑,heading,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1393,资源原名 / SwiftGen 调用
+本地资源,ic_md_indent,增加缩进,主应用,Markdown编辑,indent,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:45,资源原名
+本地资源,ic_md_italic,斜体,主应用,Markdown编辑,italic,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:33,资源原名
+本地资源,ic_md_list,列表样式,主应用,Markdown编辑,list,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1395,资源原名
+本地资源,ic_md_list_bulleted,无序列表,主应用,Markdown编辑,list,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:42,资源原名
+本地资源,ic_md_list_numbered,有序列表,主应用,Markdown编辑,list-ordered,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:43,资源原名
+本地资源,ic_md_list_task,任务列表,主应用,Markdown编辑,list-checks,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:44,资源原名
+本地资源,ic_md_outdent,减少缩进,主应用,Markdown编辑,outdent,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:46,资源原名
+本地资源,ic_md_paragraph,正文段落,主应用,Markdown编辑,pilcrow,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:37,资源原名
+本地资源,ic_md_quote,引用段落,主应用,Markdown编辑,quote,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:47,资源原名
+本地资源,ic_md_redo,重做,主应用,Markdown编辑,redo,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:31,资源原名
+本地资源,ic_md_strikethrough,删除线,主应用,Markdown编辑,strikethrough,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:35,资源原名
+本地资源,ic_md_style,文字样式,主应用,Markdown编辑,type,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1391,资源原名 / SwiftGen 调用
+本地资源,ic_md_underline,下划线,主应用,Markdown编辑,underline,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:34,资源原名
+本地资源,ic_md_undo,撤销,主应用,Markdown编辑,undo,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:30,资源原名
+本地资源,billing_channel_earphone,账单渠道或状态 · 耳机,主应用,账单与支付,earbuds,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/Biling/billing_channel_earphone.imageset,仅资源目录
+本地资源,billing_channel_redeem,账单渠道或状态 · 兑换,主应用,账单与支付,gift-card,iFLYBUDS/Features/Mine/Features/Subscription/Billing/View/VIBillingDetailView.swift:202,SwiftGen 调用
+本地资源,icon_mine_about,关于应用,主应用,我的与设置,info,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_about.imageset,仅资源目录
+本地资源,icon_mine_application_connection,应用连接,主应用,我的与设置,app-connection,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_application_connection.imageset,仅资源目录
+本地资源,icon_mine_auth,授权管理,主应用,我的与设置,shield-user,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_auth.imageset,仅资源目录
+本地资源,icon_mine_clean,清理缓存,主应用,我的与设置,broom-sparkles,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_clean.imageset,仅资源目录
+本地资源,icon_mine_contact,联系我们,主应用,我的与设置,contact-book,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_contact.imageset,仅资源目录
+本地资源,icon_mine_customer,客服,主应用,我的与设置,headset,iFLYBUDS/Features/Mine/Features/Support/VISupportStore.swift:307,SwiftGen 调用
+本地资源,icon_mine_dev,开发者选项,主应用,我的与设置,code,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_dev.imageset,仅资源目录
+本地资源,icon_mine_device,我的设备,主应用,我的与设置,earbuds,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_device.imageset,仅资源目录
+本地资源,icon_mine_feedback,意见反馈,主应用,我的与设置,message-square-text,iFLYBUDS/Features/Mine/Features/Support/VISupportStore.swift:280,SwiftGen 调用
+本地资源,icon_mine_haptic,触觉反馈,主应用,我的与设置,phone-vibrate,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_haptic.imageset,仅资源目录
+本地资源,icon_mine_help,帮助,主应用,我的与设置,circle-help,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_help.imageset,仅资源目录
+本地资源,icon_mine_help_center,帮助中心,主应用,我的与设置,circle-help,iFLYBUDS/Features/Mine/Features/Support/VISupportStore.swift:326,SwiftGen 调用
+本地资源,icon_mine_lab,实验室,主应用,我的与设置,flask,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_lab.imageset,仅资源目录
+本地资源,icon_mine_message,消息中心,主应用,我的与设置,message-center,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_message.imageset,仅资源目录
+本地资源,icon_mine_package_cloud,云服务套餐,主应用,我的与设置,cloud,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_package_cloud.imageset,仅资源目录
+本地资源,icon_mine_permissions_position,位置权限,主应用,我的与设置,map-pin,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_permissions_position.imageset,仅资源目录
+本地资源,icon_mine_redeem,兑换,主应用,我的与设置,gift-card,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_redeem.imageset,仅资源目录
+本地资源,icon_mine_set_lang,语言设置,主应用,我的与设置,languages,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_set_lang.imageset,仅资源目录
+本地资源,icon_mine_set_theme,主题设置,主应用,我的与设置,sun-moon,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_set_theme.imageset,仅资源目录
+本地资源,icon_mine_share_log,分享日志,主应用,我的与设置,file-output,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_share_log.imageset,仅资源目录
+本地资源,icon_mine_vocabulary,个人词库,主应用,我的与设置,book-a,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_vocabulary.imageset,仅资源目录
+本地资源,icon_mine_web_guide,网页版使用指南,主应用,我的与设置,web-guide,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_web_guide.imageset,仅资源目录
+本地资源,icon_redeem_gift,兑换礼品,主应用,我的与设置,gift,iFLYBUDS/Features/Mine/Features/RedeemCode/VIRedeemSuccessSheetView.swift:48,SwiftGen 调用
+本地资源,login_device_management,登录设备管理,主应用,我的与设置,login-devices,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/login_device_management.imageset,仅资源目录
+本地资源,login_device_pad,平板登录设备,主应用,我的与设置,tablet,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/login_device_pad.imageset,仅资源目录
+本地资源,login_device_pc,电脑登录设备,主应用,我的与设置,laptop,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/login_device_pc.imageset,仅资源目录
+本地资源,login_device_phone,手机登录设备,主应用,我的与设置,smartphone,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/login_device_phone.imageset,仅资源目录
+本地资源,mine_menu_color_mode,外观模式,主应用,我的与设置,sun-moon,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/mine_menu_color_mode.imageset,仅资源目录
+本地资源,mine_menu_haptic_feedback,触觉反馈,主应用,我的与设置,phone-vibrate,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/mine_menu_haptic_feedback.imageset,仅资源目录
+本地资源,mine_menu_language,应用语言,主应用,我的与设置,languages,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/mine_menu_language.imageset,仅资源目录
+本地资源,mine_menu_permission_management,权限管理,主应用,我的与设置,shield-user,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/mine_menu_permission_management.imageset,仅资源目录
+本地资源,mine_menu_tech_support,技术支持,主应用,我的与设置,headset,iFLYBUDS/Features/Mine/VIMineStore.swift:477,SwiftGen 调用
+本地资源,mine_menu_vocabulary,个人词库,主应用,我的与设置,book-a,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/mine_menu_vocabulary.imageset,仅资源目录
+本地资源,detail_share_more,更多分享方式,主应用,录音分享,more-horizontal,iFLYBUDS/Features/RecordDetail/Support/Share/Business/ShareChannelType.swift:58,资源原名
+本地资源,share_email,通过邮件分享,主应用,录音分享,mail,iFLYBUDS/Features/RecordDetail/Support/Share/Business/ShareChannelType.swift:56,资源原名
+本地资源,share_password,分享密码,主应用,录音分享,share-passkey,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/Share/share_password.imageset,仅资源目录
+本地资源,share_record_time,分享录音时间,主应用,录音分享,clock,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/Share/share_record_time.imageset,仅资源目录
+本地资源,icon_merge_confirm_drag,合并录音时拖动排序,主应用,合并录音,grip-vertical,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/merge/icon_merge_confirm_drag.imageset,仅资源目录
+本地资源,record_ai_model,选择AI模型,主应用,录音详情,brain,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_ai_model.imageset,仅资源目录
+本地资源,record_copy,复制,主应用,录音详情,copy,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:299,资源原名
+本地资源,record_copy_all,复制全部,主应用,录音详情,copy-all,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:313,资源原名 / SwiftGen 调用
+本地资源,record_copy_summary,复制摘要,主应用,录音详情,clipboard-copy,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:317,资源原名 / SwiftGen 调用
+本地资源,record_copy_text,复制正文,主应用,录音详情,copy,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:305,资源原名 / SwiftGen 调用
+本地资源,record_delete_record,删除录音,主应用,录音详情,trash,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:296,资源原名
+本地资源,record_detail_edit,编辑录音,主应用,录音详情,pencil,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_detail_edit.imageset,仅资源目录
+本地资源,record_detail_mark,录音标记,主应用,录音详情,time-marker,iFLYBUDS/Features/RecordDetail/View/Toolbar/VIRecordDetailMarkButton.swift:21,SwiftGen 调用
+本地资源,record_detail_player_collapse,收起播放器,主应用,录音详情,chevron-down,iFLYBUDS/Features/RecordDetail/View/Toolbar/VIRecordDetailPlayPanelView.swift:107,SwiftGen 调用
+本地资源,record_detail_player_edit,编辑音频,主应用,录音详情,audio-edit,iFLYBUDS/Features/RecordDetail/View/Toolbar/VIRecordDetailPlayPanelView.swift:229,SwiftGen 调用
+本地资源,record_detail_player_settings,播放器设置,主应用,录音详情,settings,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_detail_player_settings.imageset,仅资源目录
+本地资源,record_detail_progress_mark,播放进度标记,主应用,录音详情,bookmark,iFLYBUDS/Features/RecordDetail/View/Toolbar/VIRecordDetailPlayPanelView.swift:164,SwiftGen 调用
+本地资源,record_detail_waveform_mark,波形上的标记,主应用,录音详情,bookmark,iFLYBUDS/Features/RecordDetail/View/Edit/VIAudioSegmentTypeMarkerView.swift:21,SwiftGen 调用
+本地资源,record_duration,录音时长,主应用,录音详情,timer,iFLYBUDS/Features/Home/VIHomePresentationExtensions.swift:53,资源原名
+本地资源,record_edit,编辑,主应用,录音详情,pencil,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordDetailAudioSegmentEditorView.swift:188,SwiftGen 调用
+本地资源,record_edit_detial,编辑录音详情,主应用,录音详情,pencil,iFLYBUDS/Features/RecordDetail/View/Header/VIRecordDetailHeaderView.swift:507,SwiftGen 调用
+本地资源,record_export,导出,主应用,录音详情,export,iFLYBUDS/Features/RecordDetail/Bridge/VIRecordDetailExportCoordinator.swift:250,资源原名
+本地资源,record_export_docx,导出Word文档,主应用,录音详情,export-format-docx,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:331,资源原名 / SwiftGen 调用
+本地资源,record_export_jpeg,导出JPEG图片,主应用,录音详情,export-format-jpeg,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:335,资源原名 / SwiftGen 调用
+本地资源,record_export_markdown,导出Markdown,主应用,录音详情,export-format-markdown,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:337,资源原名 / SwiftGen 调用
+本地资源,record_export_pdf,导出PDF,主应用,录音详情,export-format-pdf,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:333,资源原名 / SwiftGen 调用
+本地资源,record_export_txt,导出纯文本,主应用,录音详情,export-format-txt,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:329,资源原名 / SwiftGen 调用
+本地资源,record_fileSize,文件大小,主应用,录音详情,hard-drive,iFLYBUDS/Features/Home/VIHomePresentationExtensions.swift:50,资源原名
+本地资源,record_find,查找,主应用,录音详情,search,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:303,资源原名
+本地资源,record_font_size,调整字号,主应用,录音详情,text-size,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:291,资源原名 / SwiftGen 调用
+本地资源,record_location,录音地点,主应用,录音详情,map-pin,iFLYBUDS/Features/Home/VIHomePresentationExtensions.swift:62,资源原名
+本地资源,record_mindmap,思维导图,主应用,录音详情,mind-map,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:309,资源原名 / SwiftGen 调用
+本地资源,record_mindmap_ half_full,导图半屏与全屏切换,主应用,录音详情,columns-2,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordDiagramPreviewView.swift:99,SwiftGen 调用
+本地资源,record_mindmap_collapse,折叠导图节点,主应用,录音详情,shrink,iFLYBUDS/Features/RecordDetail/View/Content/MindMap/VIRecordMindMapView.swift:199,SwiftGen 调用 / 资源原名
+本地资源,record_mindmap_expand,展开导图节点,主应用,录音详情,expand,iFLYBUDS/Features/RecordDetail/View/Content/MindMap/VIRecordMindMapView.swift:191,SwiftGen 调用 / 资源原名
+本地资源,record_mindmap_full,全屏查看导图,主应用,录音详情,expand,iFLYBUDS/Features/RecordDetail/View/Content/MindMap/VIRecordMindMapView.swift:47,SwiftGen 调用 / 资源原名
+本地资源,record_mindmap_reset,复位导图,主应用,录音详情,maximize,iFLYBUDS/Features/RecordDetail/View/Content/MindMap/VIRecordMindMapView.swift:156,SwiftGen 调用 / 资源原名
+本地资源,record_mindmap_zoomin,放大导图,主应用,录音详情,zoom-in,iFLYBUDS/Features/RecordDetail/View/Content/MindMap/VIRecordMindMapView.swift:148,SwiftGen 调用 / 资源原名
+本地资源,record_mindmap_zoomout,缩小导图,主应用,录音详情,zoom-out,iFLYBUDS/Features/RecordDetail/View/Content/MindMap/VIRecordMindMapView.swift:152,SwiftGen 调用 / 资源原名
+本地资源,record_next,下一项,主应用,录音详情,skip-forward,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordDetailAudioSegmentEditorView.swift:299,SwiftGen 调用
+本地资源,record_preview,预览,主应用,录音详情,eye,iFLYBUDS/Features/RecordDetail/View/Content/VIRecordDetailFilePreviewView.swift:211,SwiftGen 调用
+本地资源,record_previous,上一项,主应用,录音详情,skip-back,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordDetailAudioSegmentEditorView.swift:273,SwiftGen 调用
+本地资源,record_record,录音,主应用,录音详情,record,iFLYBUDS/Features/RecordDetail/View/Content/VIRecordDetailTranscriptView.swift:1299,资源原名 / SwiftGen 调用
+本地资源,record_search_down,下一个匹配项,主应用,录音详情,chevron-down,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_search_down.imageset,仅资源目录
+本地资源,record_search_replace,查找并替换,主应用,录音详情,replace,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_search_replace.imageset,仅资源目录
+本地资源,record_search_search,查找内容,主应用,录音详情,search,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_search_search.imageset,仅资源目录
+本地资源,record_search_up,上一个匹配项,主应用,录音详情,chevron-up,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_search_up.imageset,仅资源目录
+本地资源,record_sourcefile,源文件,主应用,录音详情,file-audio,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:327,资源原名
+本地资源,record_speed_normal,默认播放速度,主应用,录音详情,gauge,iFLYBUDS/Features/Recording/RecordingSession/Sheets/VIRecordingPhoneSpeedSheetView.swift:78,SwiftGen 调用
+本地资源,record_summary,录音摘要,主应用,录音详情,meeting-summary,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:307,资源原名 / SwiftGen 调用
+本地资源,record_template,摘要模板,主应用,录音详情,summary-template,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_template.imageset,仅资源目录
+本地资源,record_time,录音时间,主应用,录音详情,clock,iFLYBUDS/Features/Home/Search/Support/SearchResultItemModel.swift:250,资源原名
+本地资源,record_transfer_empty,暂无转写结果,主应用,录音详情,inbox,iFLYBUDS/Features/RecordDetail/View/Content/VIRecordDetailTranscriptView.swift:1292,资源原名 / SwiftGen 调用
+本地资源,record_translate,翻译,主应用,录音详情,face-translate,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:289,资源原名 / SwiftGen 调用
+本地资源,record_type_call,通话录音类型标记,主应用,录音详情,call-record,iFLYBUDS/Core/Database/RecordModel+Property.swift:249,资源原名
+本地资源,record_type_call_20,通话录音类型标记（20规格）,主应用,录音详情,call-record,iFLYBUDS/Features/Home/VIHomePresentationExtensions.swift:104,资源原名 / SwiftGen 调用
+本地资源,record_type_mic,现场录音类型标记,主应用,录音详情,field-record,iFLYBUDS/Core/Database/RecordModel+Property.swift:259,资源原名
+本地资源,record_type_mic_20,现场录音类型标记（20规格）,主应用,录音详情,field-record,iFLYBUDS/Features/Home/VIHomePresentationExtensions.swift:101,资源原名 / SwiftGen 调用
+本地资源,record_type_phone,翻译录音类型标记,主应用,录音详情,translation-record,iFLYBUDS/Core/Database/RecordModel+Property.swift:264,资源原名
+本地资源,record_type_phone_20,翻译录音类型标记（20规格）,主应用,录音详情,translation-record,iFLYBUDS/Features/Home/VIHomePresentationExtensions.swift:110,资源原名 / SwiftGen 调用
+本地资源,record_vitana,录音中的Vitana入口,主应用,录音详情,assistant,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_vitana.imageset,仅资源目录
+本地资源,file_type_aac,AAC 文件类型标记,主应用,录音列表,format-aac,iFLYBUDS/Core/Database/RecordModel+Property.swift:224,资源原名
+本地资源,file_type_csv,CSV 文件类型标记,主应用,录音列表,format-csv,iFLYBUDS/Core/Database/RecordModel+Property.swift:236,资源原名
+本地资源,file_type_document,DOCUMENT 文件类型标记,主应用,录音列表,format-document,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/file_type_document.imageset,仅资源目录
+本地资源,file_type_excel,EXCEL 文件类型标记,主应用,录音列表,format-excel,iFLYBUDS/Core/Database/RecordModel+Property.swift:234,资源原名
+本地资源,file_type_flac,FLAC 文件类型标记,主应用,录音列表,format-flac,iFLYBUDS/Core/Database/RecordModel+Property.swift:230,资源原名
+本地资源,file_type_m4a,M4A 文件类型标记,主应用,录音列表,format-m4a,iFLYBUDS/Core/Database/RecordModel+Property.swift:226,资源原名
+本地资源,file_type_md,MD 文件类型标记,主应用,录音列表,format-md,iFLYBUDS/Core/Database/RecordModel+Property.swift:242,资源原名
+本地资源,file_type_mp3,MP3 文件类型标记,主应用,录音列表,format-mp3,iFLYBUDS/Core/Database/RecordModel+Property.swift:220,资源原名
+本地资源,file_type_pdf,PDF 文件类型标记,主应用,录音列表,format-pdf,iFLYBUDS/Core/Database/RecordModel+Property.swift:238,资源原名
+本地资源,file_type_photo,图片 文件类型标记,主应用,录音列表,format-photo,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/file_type_photo.imageset,仅资源目录
+本地资源,file_type_ppt,PPT 文件类型标记,主应用,录音列表,format-ppt,iFLYBUDS/Core/Database/RecordModel+Property.swift:232,资源原名
+本地资源,file_type_txt,TXT 文件类型标记,主应用,录音列表,format-txt,iFLYBUDS/Core/Database/RecordModel+Property.swift:244,资源原名
+本地资源,file_type_wav,WAV 文件类型标记,主应用,录音列表,format-wav,iFLYBUDS/Core/Database/RecordModel+Property.swift:222,资源原名
+本地资源,file_type_wma,WMA 文件类型标记,主应用,录音列表,format-wma,iFLYBUDS/Core/Database/RecordModel+Property.swift:228,资源原名
+本地资源,file_type_word,WORD 文件类型标记,主应用,录音列表,format-word,iFLYBUDS/Core/Database/RecordModel+Property.swift:240,资源原名
+本地资源,icon_flashList_delete,从闪录列表删除,主应用,录音列表,trash,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/icon_flashList_delete.imageset,仅资源目录
+本地资源,icon_recordList_add,在录音列表新增,主应用,录音列表,plus-square,iFLYBUDS/Features/Home/Views/VIHomeTopStatusViews.swift:106,资源原名 / SwiftGen 调用
+本地资源,multi_delete,批量删除,主应用,录音列表,batch-delete,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/multi_delete.imageset,仅资源目录
+本地资源,multi_download,批量下载,主应用,录音列表,batch-download,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/multi_download.imageset,仅资源目录
+本地资源,multi_export,批量导出,主应用,录音列表,batch-export,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/multi_export.imageset,仅资源目录
+本地资源,multi_merge,合并选中录音,主应用,录音列表,merge,iFLYBUDS/Features/Home/VIHomeState.swift:447,SwiftGen 调用
+本地资源,multi_restore,批量恢复,主应用,录音列表,batch-restore,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/multi_restore.imageset,仅资源目录
+本地资源,record_empty_start_eecord,空列表开始录音,主应用,录音列表,record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/record_empty_start_eecord.imageset,仅资源目录
+本地资源,record_list_filter,筛选录音列表,主应用,录音列表,filter,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/record_list_filter.imageset,仅资源目录
+本地资源,record_list_sort,录音列表排序,主应用,录音列表,arrow-up-down,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/record_list_sort.imageset,仅资源目录
+本地资源,search_filter_file,搜索筛选文件,主应用,录音列表,file-search,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/search_filter_file.imageset,仅资源目录
+本地资源,trash_clear,清空回收站,主应用,录音列表,broom-sparkles,iFLYBUDS/Features/Home/Trash/Support/TrashRecordItemModel.swift:80,动态命名匹配
+本地资源,recording_call,通话录音,主应用,录音中,call-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_call.imageset,仅资源目录
+本地资源,recording_call_picker,选择通话录音,主应用,录音中,call-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_call_picker.imageset,仅资源目录
+本地资源,recording_collapse,收起录音面板,主应用,录音中,shrink,iFLYBUDS/Features/Recording/RecordingSession/Content/VIRecordingRealtimeSummaryView.swift:542,SwiftGen 调用
+本地资源,recording_down,向下收起,主应用,录音中,chevron-down,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_down.imageset,仅资源目录
+本地资源,recording_ending,结束录音,主应用,录音中,stop,iFLYBUDS/Features/Recording/Flash/VIFlashRecordingView.swift:309,SwiftGen 调用
+本地资源,recording_mic,现场录音（麦克风）,主应用,录音中,field-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_mic.imageset,仅资源目录
+本地资源,recording_mic_picker,选择现场录音,主应用,录音中,field-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_mic_picker.imageset,仅资源目录
+本地资源,recording_mode_close,关闭模式选择,主应用,录音中,x,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_mode_close.imageset,仅资源目录
+本地资源,recording_option_close,关闭录音选项,主应用,录音中,x,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_option_close.imageset,仅资源目录
+本地资源,recording_option_distinguish_speaker,区分发言人,主应用,录音中,speaker-identify,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_option_distinguish_speaker.imageset,仅资源目录
+本地资源,recording_option_live,开启录音直播分享,主应用,录音中,live,iFLYBUDS/Features/Recording/RecordingSession/Toolbar/VIRecordingOptionsView.swift:107,SwiftGen 调用
+本地资源,recording_option_next,进入下一级选项,主应用,录音中,chevron-right,iFLYBUDS/Features/Recording/RecordingSession/Toolbar/VIRecordingOptionsView.swift:216,SwiftGen 调用
+本地资源,recording_option_transcribe,转写选项,主应用,录音中,live-transcript,iFLYBUDS/Features/Recording/RecordingSession/Main/VIRecordingCommonView.swift:1810,SwiftGen 调用
+本地资源,recording_option_translate,翻译选项,主应用,录音中,face-translate,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_option_translate.imageset,仅资源目录
+本地资源,recording_pause,暂停录音,主应用,录音中,pause,iFLYBUDS/Features/Recording/RecordingSession/Toolbar/VIRecordingToolbarView.swift:189,SwiftGen 调用
+本地资源,recording_phone,实时翻译与录音模式图形,主应用,录音中,translation-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_phone.imageset,仅资源目录
+本地资源,recording_phone_picker,选择实时翻译与录音,主应用,录音中,translation-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_phone_picker.imageset,仅资源目录
+本地资源,recording_pip,开启画中画,主应用,录音中,picture-in-picture,iFLYBUDS/Features/Recording/RecordingSession/Toolbar/VIRecordingOptionsView.swift:133,SwiftGen 调用
+本地资源,recording_play,开始或继续录音,主应用,录音中,play,iFLYBUDS/Features/Recording/RecordingSession/Toolbar/VIRecordingToolbarView.swift:189,SwiftGen 调用
+本地资源,recording_recording_live,直播分享进行中,主应用,录音中,live,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_recording_live.imageset,仅资源目录
+本地资源,recording_role_other,发言人·其他人,主应用,录音中,user,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_role_other.imageset,仅资源目录
+本地资源,recording_safemode,安全模式,主应用,录音中,shield-check,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_safemode.imageset,仅资源目录
+本地资源,recording_share_link,通过链接分享直播,主应用,录音中,link,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:343,资源原名
+本地资源,recording_share_more,更多直播分享方式,主应用,录音中,more-horizontal,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:347,资源原名
+本地资源,recording_share_qr,通过二维码分享直播,主应用,录音中,qr-code,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:345,资源原名
+本地资源,recording_tag,添加标记,主应用,录音中,time-marker,iFLYBUDS/Features/Recording/RecordingSession/Toolbar/VIRecordingToolbarView.swift:287,SwiftGen 调用
+本地资源,recording_tips_icon,录音提示,主应用,录音中,info,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_tips_icon.imageset,仅资源目录
+本地资源,recording_vatana,Vitana入口,主应用,录音中,assistant,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_vatana.imageset,仅资源目录
+本地资源,recording_version_tips,版本提示,主应用,录音中,info,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_version_tips.imageset,仅资源目录
+本地资源,recording_vip,录音会员权益,主应用,录音中,membership-benefits,iFLYBUDS/Features/Recording/RecordingSession/Main/VIRecordingCommonView.swift:1809,SwiftGen 调用
+本地资源,common_add_circle,圆形添加按钮,主应用,通用与业务自定义符号,circle-plus,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:3969,资源原名
+本地资源,common_checkbox,复选框,主应用,通用与业务自定义符号,square,iFLYBUDS/Features/Home/Views/VIHomeSelectionViews.swift:94,资源原名
+本地资源,common_clear,清除,主应用,通用与业务自定义符号,circle-x,iFLYBUDS/UI/Components/VIComponentTextAndState.swift:228,资源原名
+本地资源,common_switch_on,开关开启,主应用,通用与业务自定义符号,toggle,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/common_switch_on.symbolset,仅资源目录
+本地资源,common_warning,警告,主应用,通用与业务自定义符号,triangle-alert,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneMoreSettingsView.swift:238,资源原名
+本地资源,common_warning_big,大尺寸警告,主应用,通用与业务自定义符号,triangle-alert,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneFlashRecordAlertViews.swift:31,资源原名
+本地资源,earphone_boxer_icon,充电盒,主应用,通用与业务自定义符号,device-case,iFLYBUDS/Features/DeviceCapsule/VIDeviceCapsuleBatteryOverlay.swift:175,资源原名
+本地资源,earphone_left_icon,左耳机,主应用,通用与业务自定义符号,earbud-left,iFLYBUDS/Features/DeviceCapsule/VIDeviceCapsuleBatteryOverlay.swift:171,资源原名
+本地资源,earphone_right_icon,右耳机,主应用,通用与业务自定义符号,earbud-right,iFLYBUDS/Features/DeviceCapsule/VIDeviceCapsuleBatteryOverlay.swift:173,资源原名
+本地资源,ic_warning_colored,彩色警示,主应用,通用与业务自定义符号,triangle-alert,iFLYBUDS/Features/Earphone/Connect/VIEarphoneDeviceBindView.swift:116,SwiftGen 调用
+本地资源,icon_channel_all,全部声道,主应用,通用与业务自定义符号,channel-pair,iFLYBUDS/Features/Recording/Flash/VIEarphoneFlashChannelSheetView.swift:39,资源原名
+本地资源,icon_channel_left,左声道,主应用,通用与业务自定义符号,channel-left,iFLYBUDS/Features/Recording/Flash/VIEarphoneFlashChannelSheetView.swift:35,资源原名
+本地资源,icon_channel_right,右声道,主应用,通用与业务自定义符号,channel-right,iFLYBUDS/Features/Recording/Flash/VIEarphoneFlashChannelSheetView.swift:37,资源原名
+本地资源,search_play,播放搜索结果,主应用,通用与业务自定义符号,play,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneSearchDeviceView.swift:252,资源原名
+本地资源,search_stop,停止播放搜索结果,主应用,通用与业务自定义符号,stop,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneSearchDeviceView.swift:252,资源原名
+本地资源,sf_add,添加,主应用,通用与业务自定义符号,plus,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_add.symbolset,仅资源目录
+本地资源,sf_blank_box,未勾选框,主应用,通用与业务自定义符号,square,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_blank_box.symbolset,仅资源目录
+本地资源,sf_collapse,收起,主应用,通用与业务自定义符号,shrink,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_collapse.symbolset,仅资源目录
+本地资源,sf_end,结束,主应用,通用与业务自定义符号,stop,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_end.symbolset,仅资源目录
+本地资源,sf_expand,展开,主应用,通用与业务自定义符号,expand,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_expand.symbolset,仅资源目录
+本地资源,sf_menu,操作菜单,主应用,通用与业务自定义符号,menu,iFLYBUDS/Features/Space/Detail/State/VISpaceDetailState.swift:30,资源原名
+本地资源,sf_pause,暂停,主应用,通用与业务自定义符号,pause,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_pause.symbolset,仅资源目录
+本地资源,sf_play,播放,主应用,通用与业务自定义符号,play,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_play.symbolset,仅资源目录
+本地资源,sf_share,分享,主应用,通用与业务自定义符号,share,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_share.symbolset,仅资源目录
+本地资源,sf_star,星形标记,主应用,通用与业务自定义符号,star,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_star.symbolset,仅资源目录
+本地资源,sf_sub,减号,主应用,通用与业务自定义符号,minus,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_sub.symbolset,仅资源目录
+本地资源,sf_up,向上,主应用,通用与业务自定义符号,chevron-up,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_up.symbolset,仅资源目录
+本地资源,sf_vitana,Vitana标识,主应用,通用与业务自定义符号,assistant,iFLYBUDS/Features/Space/Detail/State/VISpaceDetailState.swift:32,资源原名
+本地资源,sf_vitana_scope_all,Vitana全部范围,主应用,通用与业务自定义符号,globe,iFLYBUDS/Features/Vitana/Children/Scope/Model/VitanaScopeSectionModel.swift:104,资源原名
+本地资源,sf_warning,警告,主应用,通用与业务自定义符号,triangle-alert,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_warning.symbolset,仅资源目录
+本地资源,sf_warning_ring,圆环警告,主应用,通用与业务自定义符号,circle-alert,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneEarplugFitTestingView.swift:320,资源原名
+本地资源,sf_wave,音频波形,主应用,通用与业务自定义符号,audio-waveform,iFLYBUDS/Resources/Assets/Assets.xcassets/200/SFIcons/sf_wave.symbolset,仅资源目录
+本地资源,space_collaboration_group,协作群组,主应用,资料空间,collaboration-group,iFLYBUDS/Features/Space/Collaboration/View/VISpaceProjectContentView.swift:56,SwiftGen 调用
+本地资源,space_detail_add,空间详情添加内容,主应用,资料空间,add-to-space,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Space/space_detail_add.imageset,仅资源目录
+本地资源,space_detail_more,空间详情更多操作,主应用,资料空间,more-horizontal,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Space/space_detail_more.imageset,仅资源目录
+本地资源,space_detail_uploading,空间资料上传中,主应用,资料空间,cloud-upload,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Space/space_detail_uploading.imageset,仅资源目录
+本地资源,space_edit_icon1,编辑空间时可选的封面图标 1,主应用,资料空间,folder-bookmark,iFLYBUDS/Core/Database/SpaceModel.swift:177,资源原名
+本地资源,space_edit_icon11,编辑空间时可选的封面图标 11,主应用,资料空间,briefcase,iFLYBUDS/Core/Database/SpaceModel.swift:187,资源原名
+本地资源,space_edit_icon12,编辑空间时可选的封面图标 12,主应用,资料空间,folder,iFLYBUDS/Core/Database/SpaceModel.swift:188,资源原名
+本地资源,space_edit_icon13,编辑空间时可选的封面图标 13,主应用,资料空间,library,iFLYBUDS/Core/Database/SpaceModel.swift:189,资源原名
+本地资源,space_edit_icon14,编辑空间时可选的封面图标 14,主应用,资料空间,disc,iFLYBUDS/Core/Database/SpaceModel.swift:190,资源原名
+本地资源,space_edit_icon15,编辑空间时可选的封面图标 15,主应用,资料空间,shopping-bag,iFLYBUDS/Core/Database/SpaceModel.swift:191,资源原名
+本地资源,space_edit_icon2,编辑空间时可选的封面图标 2,主应用,资料空间,inbox,iFLYBUDS/Core/Database/SpaceModel.swift:178,资源原名
+本地资源,space_edit_icon3,编辑空间时可选的封面图标 3,主应用,资料空间,archive,iFLYBUDS/Core/Database/SpaceModel.swift:179,资源原名
+本地资源,space_edit_icon4,编辑空间时可选的封面图标 4,主应用,资料空间,notebook,iFLYBUDS/Core/Database/SpaceModel.swift:180,资源原名
+本地资源,space_edit_icon6,编辑空间时可选的封面图标 6,主应用,资料空间,save,iFLYBUDS/Core/Database/SpaceModel.swift:182,资源原名
+本地资源,space_edit_icon7,编辑空间时可选的封面图标 7,主应用,资料空间,memory-stick,iFLYBUDS/Core/Database/SpaceModel.swift:183,资源原名
+本地资源,space_edit_icon8,编辑空间时可选的封面图标 8,主应用,资料空间,server,iFLYBUDS/Core/Database/SpaceModel.swift:184,资源原名
+本地资源,space_edit_icon9,编辑空间时可选的封面图标 9,主应用,资料空间,book,iFLYBUDS/Core/Database/SpaceModel.swift:185,资源原名
+本地资源,space_resources_count,空间资料数量,主应用,资料空间,files,iFLYBUDS/Features/Space/Selection/VISpaceSelectableRow.swift:65,资源原名
+本地资源,space_tab_source,资料页签,主应用,资料空间,folder,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Space/space_tab_source.imageset,仅资源目录
+本地资源,space_tab_vitana_icon,空间Vitana页签,主应用,资料空间,assistant,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Space/space_tab_vitana_icon.imageset,仅资源目录
+本地资源,plans_ai_model,AI模型权益,主应用,订阅权益,brain,iFLYBUDS/Features/Mine/Features/Subscription/Subscribe/Models/PackageSubscribeConfig.swift:138,资源原名
+本地资源,plans_space_capacity,空间容量权益,主应用,订阅权益,space-capacity,iFLYBUDS/Features/Mine/Features/Subscription/Subscribe/Models/PackageSubscribeConfig.swift:134,资源原名
+本地资源,plans_space_count,空间数量权益,主应用,订阅权益,folders,iFLYBUDS/Features/Mine/Features/Subscription/Subscribe/Models/PackageSubscribeConfig.swift:132,资源原名
+本地资源,plans_template,模板权益,主应用,订阅权益,layout-template,iFLYBUDS/Features/Mine/Features/Subscription/Subscribe/Models/PackageSubscribeConfig.swift:140,资源原名
+本地资源,plans_transcribe,转写权益,主应用,订阅权益,live-transcript,iFLYBUDS/Features/Mine/Features/Subscription/Subscribe/Models/PackageSubscribeConfig.swift:126,资源原名
+本地资源,common_edit_20,编辑,主应用,用户与模板,pencil,iFLYBUDS/Resources/Assets/Assets.xcassets/200/User/common_edit_20.imageset,仅资源目录
+本地资源,template_add,添加模板,主应用,用户与模板,template-add,iFLYBUDS/Resources/Assets/Assets.xcassets/200/User/template_add.imageset,仅资源目录
+本地资源,template_expand,展开模板,主应用,用户与模板,chevron-down,iFLYBUDS/Resources/Assets/Assets.xcassets/200/User/template_expand.imageset,仅资源目录
+本地资源,user_industry_industry,用户所属行业,主应用,用户与模板,building,iFLYBUDS/Resources/Assets/Assets.xcassets/200/User/user_industry_industry.imageset,仅资源目录
+本地资源,user_industry_perfession,用户职业,主应用,用户与模板,briefcase,iFLYBUDS/Resources/Assets/Assets.xcassets/200/User/user_industry_perfession.imageset,仅资源目录
+本地资源,user_industry_rank,用户职级,主应用,用户与模板,chart-bar-increasing,iFLYBUDS/Resources/Assets/Assets.xcassets/200/User/user_industry_rank.imageset,仅资源目录
+本地资源,code_copy,复制代码,主应用,Vitana对话,copy-code,iFLYBUDS/Features/Vitana/Children/ChatList/Markdown/VIVitanaMarkdownTheme.swift:296,资源原名
+本地资源,enquiry_creat_new,新建问答,主应用,Vitana对话,message-square-plus,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/enquiry_creat_new.imageset,仅资源目录
+本地资源,icon_enquiry_history,问答历史,主应用,Vitana对话,history,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/icon_enquiry_history.imageset,仅资源目录
+本地资源,icon_vitana_shortcut_feedback,快捷反馈,主应用,Vitana对话,message-square-text,iFLYBUDS/Features/Vitana/Children/Shortcut/Views/VIVitanaShortcutFeedbackCard.swift:73,SwiftGen 调用
+本地资源,space_vitana_chat_history,查看空间对话历史,主应用,Vitana对话,history,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/space_vitana_chat_history.imageset,仅资源目录
+本地资源,vitana_chat_close,关闭对话,主应用,Vitana对话,x,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_chat_close.imageset,仅资源目录
+本地资源,vitana_chatlist_empty,暂无对话,主应用,Vitana对话,messages-square,iFLYBUDS/Features/Vitana/Children/History/Views/VISpaceVitanaHistorySheetView.swift:66,资源原名
+本地资源,vitana_copy,复制回答,主应用,Vitana对话,copy,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_copy.imageset,仅资源目录
+本地资源,vitana_dislike,点踩,主应用,Vitana对话,thumbs-down,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_dislike.imageset,仅资源目录
+本地资源,vitana_exit_full_input,退出全屏输入,主应用,Vitana对话,shrink,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_exit_full_input.imageset,仅资源目录
+本地资源,vitana_inter_full_input,展开全屏输入,主应用,Vitana对话,expand,iFLYBUDS/Features/Recording/RecordingSession/Content/VIRecordingRealtimeSummaryView.swift:532,SwiftGen 调用
+本地资源,vitana_landing_focus,首页聚焦标记,主应用,Vitana对话,focus,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_landing_focus.imageset,仅资源目录
+本地资源,vitana_like,点赞,主应用,Vitana对话,thumbs-up,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_like.imageset,仅资源目录
+本地资源,vitana_process_brain,思考处理中,主应用,Vitana对话,brain,iFLYBUDS/Features/Viaim/Shared/Interaction/View/VIAgentProcessStepView.swift:99,资源原名
+本地资源,vitana_process_check,处理步骤完成,主应用,Vitana对话,check,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_process_check.imageset,仅资源目录
+本地资源,vitana_process_chevron,展开处理步骤,主应用,Vitana对话,chevron-right,iFLYBUDS/Features/Viaim/Shared/Interaction/View/VIAgentProcessDisclosureStyle.swift:61,资源原名
+本地资源,vitana_quote_close,移除引用,主应用,Vitana对话,x,iFLYBUDS/Features/Home/Views/VIHomeRecordRows.swift:149,资源原名
+本地资源,vitana_quote_more,更多引用操作,主应用,Vitana对话,more-horizontal,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_quote_more.imageset,仅资源目录
+本地资源,vitana_scope_all,选择全部范围,主应用,Vitana对话,globe,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_scope_all.imageset,仅资源目录
+本地资源,vitana_scope_delete,删除范围,主应用,Vitana对话,trash,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_scope_delete.imageset,仅资源目录
+本地资源,vitana_scope_sign,范围标记,主应用,Vitana对话,tag,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_scope_sign.imageset,仅资源目录
+本地资源,vitana_shortcut_collapsed,折叠快捷操作,主应用,Vitana对话,chevron-down,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_shortcut_collapsed.imageset,仅资源目录
+本地资源,vitana_shortcut_feedback_gradient,快捷反馈渐变图标,主应用,Vitana对话,message-square-text,iFLYBUDS/Features/Vitana/Children/Shortcut/Views/VIVitanaShortcutFeedbackCard.swift:81,SwiftGen 调用
+本地资源,vitana_shortcut_new,新建快捷操作,主应用,Vitana对话,message-square-plus,iFLYBUDS/Features/Vitana/Children/Shortcut/Views/VIVitanaShortcutBarView.swift:103,SwiftGen 调用
+本地资源,vitana_undo,撤销,主应用,Vitana对话,undo,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_undo.imageset,仅资源目录
+本地资源,dark_left_sg,小组件左侧设备图形,主应用,桌面小组件,earbud-left,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Widget/dark_left_sg.imageset,仅资源目录
+本地资源,dark_right_sg,小组件右侧设备图形,主应用,桌面小组件,earbud-right,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Widget/dark_right_sg.imageset,仅资源目录
+本地资源,icon_widget_arrow,进入小组件功能,主应用,桌面小组件,chevron-right,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Widget/icon_widget_arrow.imageset,仅资源目录
+本地资源,icon_widget_call,小组件通话录音,主应用,桌面小组件,call-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Widget/icon_widget_call.imageset,仅资源目录
+本地资源,icon_widget_mic,小组件麦克风录音,主应用,桌面小组件,field-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Widget/icon_widget_mic.imageset,仅资源目录
+本地资源,icon_widget_recording,小组件正在录音,主应用,桌面小组件,record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Widget/icon_widget_recording.imageset,仅资源目录
+本地资源,icon_3dtouch_relax,主屏快捷操作·放松,主应用,主屏快捷操作,moon-star,iFLYBUDS/Resources/Assets/Assets.xcassets/3DTouch/icon_3dtouch_relax.imageset,仅资源目录
+本地资源,icon_3dtouch_scan,主屏快捷操作·扫描,主应用,主屏快捷操作,scan-qr,iFLYBUDS/Resources/Assets/Assets.xcassets/3DTouch/icon_3dtouch_scan.imageset,仅资源目录
+本地资源,icon_ms_alarmon,定时关闭已开,主应用,放松与播放,alarm-clock,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_ms_alarmon.imageset,仅资源目录
+本地资源,icon_ms_disconnect,设备断开,主应用,放松与播放,unlink,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_ms_disconnect.imageset,仅资源目录
+本地资源,icon_ms_play,播放,主应用,放松与播放,play,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_ms_play.imageset,仅资源目录
+本地资源,icon_ms_unfav,未收藏,主应用,放松与播放,heart,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_ms_unfav.imageset,仅资源目录
+本地资源,icon_ms_unfav_small,未收藏（小尺寸）,主应用,放松与播放,heart,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_ms_unfav_small.imageset,仅资源目录
+本地资源,icon_playbar_close,关闭播放栏,主应用,放松与播放,x,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_playbar_close.imageset,仅资源目录
+本地资源,icon_playbar_pause,播放栏暂停,主应用,放松与播放,pause,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_playbar_pause.imageset,仅资源目录
+本地资源,icon_playbar_play,播放栏播放,主应用,放松与播放,play,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_playbar_play.imageset,仅资源目录
+本地资源,icon_player_coll,播放器收藏,主应用,放松与播放,heart,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_player_coll.imageset,仅资源目录
+本地资源,icon_player_time,播放定时,主应用,放松与播放,timer,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_player_time.imageset,仅资源目录
+本地资源,icon_relax_play,播放放松音频,主应用,放松与播放,play,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_relax_play.imageset,仅资源目录
+本地资源,agent_operation_discover_sparkle,发现操作卡片标识,主应用,Agent操作卡片,sparkles,iFLYBUDS/Features/OperationCards/Views/VIOperationCardHost.swift:428,资源原名
+本地资源,ai_mind_exit_full_icon,退出全屏导图,主应用,AI摘要、导图与待办,shrink,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_mind_exit_full_icon.imageset,仅资源目录
+本地资源,ai_mind_full_icon,全屏导图,主应用,AI摘要、导图与待办,expand,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_mind_full_icon.imageset,仅资源目录
+本地资源,ai_mind_level_down_full_icon,全屏导图降低层级,主应用,AI摘要、导图与待办,fold-vertical,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_mind_level_down_full_icon.imageset,仅资源目录
+本地资源,ai_mind_level_down_icon,导图降低层级,主应用,AI摘要、导图与待办,fold-vertical,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_mind_level_down_icon.imageset,仅资源目录
+本地资源,ai_mind_level_reset_full_icon,复位全屏导图层级,主应用,AI摘要、导图与待办,maximize,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_mind_level_reset_full_icon.imageset,仅资源目录
+本地资源,ai_mind_level_reset_icon,复位导图层级,主应用,AI摘要、导图与待办,maximize,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_mind_level_reset_icon.imageset,仅资源目录
+本地资源,ai_mind_level_up_full_icon,全屏导图增加层级,主应用,AI摘要、导图与待办,unfold-vertical,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_mind_level_up_full_icon.imageset,仅资源目录
+本地资源,ai_mind_level_up_icon,导图增加层级,主应用,AI摘要、导图与待办,unfold-vertical,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_mind_level_up_icon.imageset,仅资源目录
+本地资源,ai_summary_copy,复制摘要,主应用,AI摘要、导图与待办,copy,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_summary_copy.imageset,仅资源目录
+本地资源,ai_summary_copy_multi,批量复制摘要,主应用,AI摘要、导图与待办,copy-all,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/ai_summary_copy_multi.imageset,仅资源目录
+本地资源,icon_ai_lengthen,扩写文本,主应用,AI摘要、导图与待办,ai-expand,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_ai_lengthen.imageset,仅资源目录
+本地资源,icon_ai_shorten,缩写文本,主应用,AI摘要、导图与待办,ai-shorten,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_ai_shorten.imageset,仅资源目录
+本地资源,icon_ai_star,AI能力星标,主应用,AI摘要、导图与待办,sparkles,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_ai_star.imageset,仅资源目录
+本地资源,icon_ai_summary,AI摘要,主应用,AI摘要、导图与待办,meeting-summary,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_ai_summary.imageset,仅资源目录
+本地资源,icon_ai_summary_normal,常规AI摘要,主应用,AI摘要、导图与待办,meeting-summary,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_ai_summary_normal.imageset,仅资源目录
+本地资源,icon_ai_todo,AI待办,主应用,AI摘要、导图与待办,action-items,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_ai_todo.imageset,仅资源目录
+本地资源,icon_bar_close,关闭工具栏,主应用,AI摘要、导图与待办,x,iFLYBUDS/UI/Theme/VIThemeImage.swift:356,资源原名
+本地资源,icon_chat_ai,AI发言标识,主应用,AI摘要、导图与待办,bot-message-square,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_chat_ai.imageset,仅资源目录
+本地资源,icon_chat_me,本人发言标识,主应用,AI摘要、导图与待办,contact-round,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_chat_me.imageset,仅资源目录
+本地资源,icon_mind_title,导图标题,主应用,AI摘要、导图与待办,mind-map,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_mind_title.imageset,仅资源目录
+本地资源,icon_release_cancel,取消发布,主应用,AI摘要、导图与待办,x,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_release_cancel.imageset,仅资源目录
+本地资源,icon_todo_board,待办看板,主应用,AI摘要、导图与待办,todo-board,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_todo_board.imageset,仅资源目录
+本地资源,icon_todo_edit,编辑待办,主应用,AI摘要、导图与待办,pencil,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_todo_edit.imageset,仅资源目录
+本地资源,icon_todo_empty,暂无待办,主应用,AI摘要、导图与待办,clipboard-list,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_todo_empty.imageset,仅资源目录
+本地资源,icon_todo_mic,语音输入待办,主应用,AI摘要、导图与待办,mic,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_todo_mic.imageset,仅资源目录
+本地资源,icon_todo_send,发送待办,主应用,AI摘要、导图与待办,send,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_todo_send.imageset,仅资源目录
+本地资源,icon_todo_sub_drag,拖动子任务,主应用,AI摘要、导图与待办,grip-vertical,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_todo_sub_drag.imageset,仅资源目录
+本地资源,vitana_continue_work_branch,继续处理对话的分支标记,主应用,品牌与应用,git-branch,iFLYBUDS/Features/Vitana/Children/ChatList/Actions/VIVitanaMessageActionBar.swift:148,资源原名
+本地资源,icon_island_stop,灵动岛停止录音,实时活动,实时活动与灵动岛,stop,Recording/RecordingLiveActivity.swift:97,资源原名
+本地资源,live_activity_earphone_left_13_1,Rise 左耳机 · 配色编号 1,实时活动,实时活动与灵动岛,earbud-left,Recording/Assets.xcassets/Image/live_activity_earphone_left_13_1.imageset,仅资源目录
+本地资源,live_activity_earphone_right_13_1,Rise 右耳机 · 配色编号 1,实时活动,实时活动与灵动岛,earbud-right,Recording/Assets.xcassets/Image/live_activity_earphone_right_13_1.imageset,仅资源目录
+本地资源,earphone_left_icon,左耳机,实时活动,通用与业务自定义符号,earbud-left,Recording/GeneratedResources/Assets.xcassets/200/SFIcons/earphone_left_icon.symbolset,仅资源目录
+本地资源,earphone_right_icon,右耳机,实时活动,通用与业务自定义符号,earbud-right,Recording/GeneratedResources/Assets.xcassets/200/SFIcons/earphone_right_icon.symbolset,仅资源目录
+本地资源,WatchBookmark,手表录音标记,Apple Watch,品牌与应用,bookmark,VIAIMWatch/WatchMeetingView.swift:744,资源原名
+本地资源,cell_right_arrow,列表行向右箭头,桌面小组件,通用操作与导航,chevron-right,toady/TodayViewController.m:216,资源原名
+本地资源,recording_call,通话录音,桌面小组件,录音中,call-record,toady/TodayViewController.m:231,资源原名
+本地资源,recording_ending,结束录音,桌面小组件,录音中,stop,toady/Base.lproj/MainInterface.storyboard:270,资源原名
+本地资源,recording_mic,现场录音（麦克风）,桌面小组件,录音中,field-record,toady/TodayViewController.m:235,资源原名
+本地资源,earphone_left_icon,左耳机,桌面小组件,通用与业务自定义符号,earbud-left,toady/GeneratedResources/Assets.xcassets/200/SFIcons/earphone_left_icon.symbolset,仅资源目录
+本地资源,earphone_right_icon,右耳机,桌面小组件,通用与业务自定义符号,earbud-right,toady/GeneratedResources/Assets.xcassets/200/SFIcons/earphone_right_icon.symbolset,仅资源目录
+本地资源,dark_left_sg,小组件左侧设备图形,桌面小组件,桌面小组件,earbud-left,toady/Base.lproj/MainInterface.storyboard:173,资源原名
+本地资源,dark_right_sg,小组件右侧设备图形,桌面小组件,桌面小组件,earbud-right,toady/Base.lproj/MainInterface.storyboard:144,资源原名
+本地资源,icon_widget_arrow,进入小组件功能,桌面小组件,桌面小组件,chevron-right,toady/Base.lproj/MainInterface.storyboard:277,资源原名
+本地资源,icon_widget_call,小组件通话录音,桌面小组件,桌面小组件,call-record,toady/Base.lproj/MainInterface.storyboard:183,资源原名
+本地资源,icon_widget_mic,小组件麦克风录音,桌面小组件,桌面小组件,field-record,toady/Base.lproj/MainInterface.storyboard:237,资源原名
+系统符号,airplane,飞机或出行,,面对面翻译 / 首页与录音列表 / 登录,plane,iFLYBUDS/Features/FaceTranslation/VIFaceTranslationView.swift:119,
+系统符号,airpodspro,耳机设备,,聆听记忆,earbuds,iFLYBUDS/Features/ListeningMemory/View/VIListeningMemoryView.swift:656,
+系统符号,antenna.radiowaves.left.and.right,无线连接,,耳机设备,antenna,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:618,
+系统符号,app,应用,,我的与设置,square,iFLYBUDS/Features/Mine/VIMineStore.swift:639,
+系统符号,applewatch,Apple Watch,,登录 / 我的与设置,watch,iFLYBUDS/Features/Login/Views/VIWelcomeHeroView.swift:48,
+系统符号,arrow.clockwise,刷新或重试,,Apple Watch / 面对面翻译 / 聆听记忆 / 登录 / 我的与设置 / 录音详情 / 行程 / Vitana对话 / Web,rotate-cw,VIAIMWatch/WatchMeetingView.swift:163,
+系统符号,arrow.counterclockwise,逆向旋转或重置,,录音详情,rotate-ccw,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordMindMapFullscreenView.swift:109,
+系统符号,arrow.down,向下,,viaim Agent,arrow-down,iFLYBUDS/Features/Viaim/VoiceAssistant/View/VIAssistantConversationContent.swift:230,
+系统符号,arrow.down.circle,向下,,面对面翻译,circle-arrow-down,iFLYBUDS/Features/FaceTranslation/VIFaceTranslationView.swift:155,
+系统符号,arrow.down.left.and.arrow.up.right,向下,,我的与设置,shrink,iFLYBUDS/Features/Mine/Features/Template/Views/VITemplateSupportViews.swift:73,
+系统符号,arrow.down.right.and.arrow.up.left,向下,,Vitana对话,expand,iFLYBUDS/Features/Vitana/Children/Input/VIVitanaExpandedInputSheet.swift:126,
+系统符号,arrow.down.to.line,下载,,viaim Agent,arrow-down-to-line,iFLYBUDS/Features/Viaim/Agent/Confirmation/VIPendingConfirmationRow.swift:27,
+系统符号,arrow.forward,前进,,Vitana对话,arrow-right,iFLYBUDS/Features/Vitana/Views/VIVitanaWorkPointsMessageView.swift:23,
+系统符号,arrow.left.arrow.right,双向切换,,面对面翻译 / 录音详情 / 录音图片 / 录音中,arrow-left-right,iFLYBUDS/Features/FaceTranslation/VIFaceTranslationView.swift:582,
+系统符号,arrow.right,向右,,我的与设置,arrow-right,iFLYBUDS/Features/Mine/Features/QuickCapture/VIQuickCaptureGuidePreview.swift:39,
+系统符号,arrow.triangle.2.circlepath,见场景定义,,首页与录音列表 / 聆听记忆 / 录音图片,sync,iFLYBUDS/Features/Home/Views/VIRecordSyncStatusIcon.swift:32,
+系统符号,arrow.triangle.merge,合并,,首页与录音列表 / viaim Agent,merge,iFLYBUDS/Features/Home/Views/VIHomeViews.swift:3458,
+系统符号,arrow.trianglehead.2.clockwise.rotate.90,见场景定义,,首页与录音列表,sync,iFLYBUDS/Features/Home/Views/VIRecordSyncStatusIcon.swift:25,
+系统符号,arrow.up,向上,,Vitana对话,arrow-up,iFLYBUDS/Features/Vitana/Children/Input/VIVitanaExpandedInputSheet.swift:167,
+系统符号,arrow.up.arrow.down,改变排序,,面对面翻译 / 首页与录音列表 / 语言选择 / 资料空间,arrow-up-down,iFLYBUDS/Features/FaceTranslation/VIFaceTranslationView.swift:544,
+系统符号,arrow.up.backward,向上,,Vitana对话,arrow-up-left,iFLYBUDS/Features/Vitana/Children/FileArtifacts/Library/VIArtifactLibraryView.swift:636,
+系统符号,arrow.up.bin,从回收站恢复,,首页与录音列表,restore-file,iFLYBUDS/Features/Home/VIHomeState.swift:443,
+系统符号,arrow.up.forward,向上,,录音详情,arrow-up-right,iFLYBUDS/Features/RecordDetail/View/Export/VIRecordDetailActionMenuSheetView.swift:80,
+系统符号,arrow.up.left.and.arrow.down.right,向上,,耳机设备 / 位置选择 / 我的与设置 / 录音中 / Vitana对话,expand,iFLYBUDS/Features/Earphone/Find/View/VIEarphoneFindDisconnectedView.swift:172,
+系统符号,arrow.up.right.square,向上,,我的与设置,square-arrow-up-right,iFLYBUDS/Features/Mine/Features/QuickCapture/VIQuickCaptureGuideView.swift:45,
+系统符号,arrow.uturn.backward,撤销,,首页与录音列表 / 录音详情 / viaim Agent / Vitana对话,undo,iFLYBUDS/Features/Home/Record/Support/Model/ListSwipeAction+SwiftUIPresentation.swift:123,
+系统符号,arrow.uturn.forward,重做,,录音详情,redo,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordDetailAudioSegmentEditorView.swift:249,
+系统符号,at,提及或地址标记,,Vitana对话,at-sign,iFLYBUDS/Features/Vitana/Children/Scope/Views/VIVitanaScopeChip.swift:54,
+系统符号,bell,通知提醒,,通知播报 / 我的与设置 / viaim Agent / Vitana对话,bell,iFLYBUDS/Features/ANCS/Views/VIANCSNotificationDetailView.swift:42,
+系统符号,binoculars,发现入口,,应用框架,binoculars,iFLYBUDS/App/MainTab/VIMainTabType.swift:40,
+系统符号,bold,粗体,,录音详情,bold,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1364,
+系统符号,bookmark,标记或书签,,表盘复杂功能 / 应用框架 / 录音详情,bookmark,VIAIMWatchComplication/WatchRecordingComplication.swift:112,
+系统符号,books.vertical,资料空间,,应用框架 / 我的与设置 / 录音模式选择 / 个人词库,book-stack,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5350,
+系统符号,brain.head.profile,AI思考,,应用框架 / 资料空间 / viaim Agent,brain,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5352,
+系统符号,briefcase,工作,,资料空间 / Vitana对话,briefcase,iFLYBUDS/Features/Space/Detail/VISpaceDetailView.swift:741,
+系统符号,bubble,对话,,Vitana对话,message-square,iFLYBUDS/Features/Vitana/Views/VIHomeDailyFocusCard.swift:97,
+系统符号,bubble.left,对话,,应用框架 / 资料空间,message-circle,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5727,
+系统符号,building,企业,,我的与设置,building,iFLYBUDS/Features/Mine/Features/AddressManagement/View/VIAddressRowView.swift:69,
+系统符号,calendar,日期与日程,,聆听记忆 / 登录 / 录音详情 / viaim Agent,calendar,iFLYBUDS/Features/ListeningMemory/View/VIListeningEventContentView.swift:284,
+系统符号,camera,拍照,,录音图片 / 录音中 / Vitana对话,camera,iFLYBUDS/Features/RecordImage/Picker/VIRecordImageCaptureView.swift:226,
+系统符号,car,车辆,,我的与设置 / 行程,car,iFLYBUDS/Features/Mine/Features/ThirdPartyService/VIThirdPartyServiceDetailView.swift:169,
+系统符号,character.book.closed,语言与文字,,我的与设置,book-a,iFLYBUDS/Features/Mine/VIMineStore.swift:528,
+系统符号,character.book.closed.ar,语言与文字,,我的与设置,book-a+ar,iFLYBUDS/Features/Mine/VIMineStore.swift:526,
+系统符号,character.book.closed.ja,语言与文字,,我的与设置,book-a+ja,iFLYBUDS/Features/Mine/VIMineStore.swift:524,
+系统符号,character.book.closed.ko,语言与文字,,我的与设置,book-a+ko,iFLYBUDS/Features/Mine/VIMineStore.swift:525,
+系统符号,character.book.closed.th,语言与文字,,我的与设置,book-a+th,iFLYBUDS/Features/Mine/VIMineStore.swift:527,
+系统符号,character.book.closed.zh,语言与文字,,我的与设置,book-a+zh,iFLYBUDS/Features/Mine/VIMineStore.swift:522,
+系统符号,character.bubble,语言与文字,,应用框架 / 面对面翻译 / 首页与录音列表 / 语言选择 / 录音详情,languages,iFLYBUDS/App/Shortcuts/VIAIMRecordingShortcuts.swift:229,
+系统符号,checklist,任务清单,,应用框架 / 首页与录音列表 / 聆听记忆 / 录音详情 / viaim Agent / Vitana对话,list-checks,iFLYBUDS/App/VIApplication.swift:277,
+系统符号,checkmark,确认或已选择,,Markdown组件 / Apple Watch / 耳机设备 / 首页与录音列表 / 聆听记忆 / 位置选择 / 登录 / 我的与设置 / 新手引导 / 录音详情 / 录音中 / 资料空间 / viaim Agent / Vitana对话 / 个人词库 / 通用界面,check,SwiftPackage/ViaimMarkdownView/Sources/ViaimMarkdownView/Components/CodeView/CodeView.swift:294,
+系统符号,checkmark.square,确认或已选择,,viaim Agent,checkbox,iFLYBUDS/Features/Viaim/Agent/View/Experience/VIAgentDemoMemoryCategory+Presentation.swift:18,
+系统符号,chevron.backward,返回,,应用框架 / 耳机设备 / 首页与录音列表 / 聆听记忆 / 登录 / 我的与设置 / 新手引导 / 录音详情 / 录音图片 / 录音中 / 资料空间 / 行程 / viaim Agent / Vitana对话 / 个人词库 / Voiceprint / Web / 通用界面,chevron-left,iFLYBUDS/App/MainTab/VINavigationDrawerDestinationPage.swift:53,
+系统符号,chevron.down,展开或收起,,Apple Watch / 应用框架 / 面对面翻译 / 聆听记忆 / 位置选择 / 登录 / 我的与设置 / 录音详情 / 录音中 / 资料空间 / viaim Agent / Vitana对话 / 通用界面,chevron-down,VIAIMWatch/WatchMeetingView.swift:332,
+系统符号,chevron.forward,进入下一级,,应用框架 / 耳机设备 / 首页与录音列表 / 聆听记忆 / 我的与设置 / 录音模式选择 / 录音详情 / 资料空间 / 行程 / viaim Agent / Vitana对话 / 个人词库 / 通用界面,chevron-right,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:6187,
+系统符号,chevron.left,返回或向左,,录音详情 / 录音中,chevron-left,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1390,
+系统符号,chevron.left.forwardslash.chevron.right,返回或向左,,录音详情 / Vitana对话 / 通用界面,code,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1372,
+系统符号,chevron.right,进入详情,,耳机设备 / 聆听记忆 / 登录 / 录音详情 / 录音中 / 资料空间 / viaim Agent / Vitana对话,chevron-right,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:924,
+系统符号,chevron.up,向上,,聆听记忆 / 位置选择 / 录音详情 / viaim Agent / Vitana对话,chevron-up,iFLYBUDS/Features/ListeningMemory/View/VIListeningMemoryView.swift:2768,
+系统符号,chevron.up.chevron.down,向上,,面对面翻译 / 资料空间,chevrons-up-down,iFLYBUDS/Features/FaceTranslation/VIFaceTranslationView.swift:732,
+系统符号,chineseyuanrenminbisign.circle,支付,,我的与设置,circle-yuan,iFLYBUDS/Features/Mine/Features/ThirdPartyService/VIThirdPartyServiceDetailView.swift:168,
+系统符号,circle,圆形状态标记,,耳机设备 / 我的与设置 / 资料空间 / 行程 / Vitana对话,circle,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneAIAssistantView.swift:434,
+系统符号,circle.dotted,圆形状态标记,,viaim Agent,circle-dashed,iFLYBUDS/Features/Viaim/Agent/View/Experience/VIAgentDemoMemoryDetailView.swift:106,
+系统符号,circle.lefthalf.filled,圆形状态标记,,我的与设置,contrast,iFLYBUDS/Features/Mine/VIMineStore.swift:629,
+系统符号,clock,时间或等待,,Apple Watch / 首页与录音列表 / 我的与设置 / 录音模式选择 / 录音详情 / 资料空间 / viaim Agent / Vitana对话,clock,VIAIMWatch/WatchMeetingView.swift:652,
+系统符号,clock.arrow.2.circlepath,时间或等待,,首页与录音列表,history,iFLYBUDS/Features/Home/Views/VIRecordSyncStatusIcon.swift:34,
+系统符号,clock.arrow.circlepath,时间或等待,,资料空间 / Vitana对话,history,iFLYBUDS/Features/Space/Collaboration/View/VISpaceProjectSettingsView.swift:179,
+系统符号,clock.arrow.trianglehead.2.counterclockwise.rotate.90,时间或等待,,首页与录音列表,history,iFLYBUDS/Features/Home/Views/VIRecordSyncStatusIcon.swift:27,
+系统符号,command,快捷操作,,首页与录音列表,command,iFLYBUDS/Features/Home/Store/VIEarphoneQuickControlsStore.swift:70,
+系统符号,crop,裁切,,录音详情,crop,iFLYBUDS/Features/RecordDetail/View/Edit/VIAudioClipTools.swift:16,
+系统符号,crown,会员权益,,我的与设置,crown,iFLYBUDS/Features/Mine/VIMineStore.swift:565,
+系统符号,decrease.indent,减少缩进,,录音详情,outdent,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1384,
+系统符号,desktopcomputer,桌面电脑,,耳机设备 / 我的与设置 / viaim Agent,desktop,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:805,
+系统符号,doc,文件,,应用框架 / 录音详情 / Vitana对话 / 通用界面,file,iFLYBUDS/App/VIAppWindowProvider.swift:439,
+系统符号,doc.on.doc,复制文档,,Markdown组件 / 聆听记忆 / 我的与设置 / 录音详情 / 录音图片 / Vitana对话,copy,SwiftPackage/ViaimMarkdownView/Sources/Litext/TextLabelView/Menu/TextLabelMenuItem.swift:42,
+系统符号,doc.plaintext,文件,,录音详情,file-text,iFLYBUDS/Features/RecordDetail/View/Export/VIRecordDetailActionMenuSheetView.swift:138,
+系统符号,doc.richtext,文件,,录音详情 / 通用界面,file-type,iFLYBUDS/Features/RecordDetail/View/Export/VIRecordDetailActionMenuSheetView.swift:134,
+系统符号,doc.text,文件,,应用框架 / 聆听记忆 / 我的与设置 / 录音详情 / 资料空间 / Vitana对话 / 通用界面,file-text,iFLYBUDS/App/MainTab/VIMainTabType.swift:47,
+系统符号,doc.text.image,文件,,通用界面,file-image,iFLYBUDS/UI/Base/VIFileTypeSymbol.swift:14,
+系统符号,dot.radiowaves.left.and.right,无线信号,,实时活动 / 首页与录音列表 / viaim Agent,radio,Recording/ListeningLiveActivity.swift:13,
+系统符号,ear,聆听,,应用框架 / Vitana对话,ear,iFLYBUDS/App/Shortcuts/VIAIMRecordingShortcuts.swift:205,
+系统符号,earbuds,耳机,,实时活动 / 耳机设备 / 聆听记忆 / 我的与设置,earbuds,Recording/EarphoneDeviceWidget.swift:506,
+系统符号,ellipsis,更多操作,,面对面翻译 / 首页与录音列表 / 聆听记忆 / 我的与设置 / 录音详情 / 录音图片 / 录音中 / 资料空间 / viaim Agent / Vitana对话 / Voiceprint / Web,more-horizontal,iFLYBUDS/Features/FaceTranslation/VIFaceTranslationView.swift:185,
+系统符号,ellipsis.circle,更多操作,,viaim Agent,circle-ellipsis,iFLYBUDS/Features/Viaim/Agent/View/Experience/VIAgentMemoryLibraryView.swift:78,
+系统符号,envelope,邮件,,首页与录音列表 / 录音详情,mail,iFLYBUDS/Features/Home/Views/VIHomeNavigationBar.swift:736,
+系统符号,eraser,擦除,,面对面翻译,eraser,iFLYBUDS/Features/FaceTranslation/VIFaceTranslationView.swift:181,
+系统符号,exclamationmark,警告或出错,,聆听记忆,exclamation-mark,iFLYBUDS/Features/ListeningMemory/View/VIListeningMemoryView.swift:652,
+系统符号,exclamationmark.circle,警告或出错,,Apple Watch / 耳机设备 / 面对面翻译 / 聆听记忆 / 登录 / 我的与设置 / 录音中 / 资料空间 / viaim Agent / Vitana对话 / Voiceprint,circle-alert,VIAIMWatch/WatchMeetingView.swift:210,
+系统符号,exclamationmark.triangle,警告或出错,,Apple Watch / 资料空间,triangle-alert,VIAIMWatch/WatchMeetingView.swift:949,
+系统符号,eye,查看,,Markdown组件,eye,SwiftPackage/ViaimMarkdownView/Sources/ViaimMarkdownView/Components/CodeView/CodeViewConfiguration.swift:117,
+系统符号,face.smiling,表情反馈,,耳机设备,smile,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:553,
+系统符号,figure.run,运动,,聆听记忆,person-running,iFLYBUDS/Features/ListeningMemory/Model/VIListeningMemoryPresentation.swift:59,
+系统符号,figure.walk,活动类型,,聆听记忆,person-walking,iFLYBUDS/Features/ListeningMemory/View/VIListeningDutyStatusView.swift:96,
+系统符号,folder,文件夹或空间,,应用框架 / 首页与录音列表 / 我的与设置 / 新手引导 / 资料空间 / Vitana对话,folder,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:3345,
+系统符号,fork.knife,用餐,,聆听记忆,utensils,iFLYBUDS/Features/ListeningMemory/Model/VIListeningMemoryPresentation.swift:56,
+系统符号,gamecontroller,游戏手柄,,耳机设备,gamepad,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:816,
+系统符号,gauge.with.needle,速度,,录音详情,gauge,iFLYBUDS/Features/RecordDetail/Bridge/VIRecordDocumentExportRenderer.swift:470,
+系统符号,gearshape,设置,,应用框架 / 耳机设备 / 聆听记忆 / viaim Agent,settings,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5355,
+系统符号,globe,语言或网络,,首页与录音列表 / 语言选择 / 我的与设置 / 录音模式选择 / Vitana对话 / Web,globe,iFLYBUDS/Features/Home/Views/VIEarphoneRecordCreatePanel.swift:173,
+系统符号,gobackward,回溯聆听,,应用框架,rewind,iFLYBUDS/App/Shortcuts/VIAIMRecordingShortcuts.swift:217,
+系统符号,hammer,工具,,我的与设置,hammer,iFLYBUDS/Features/Mine/VIMineStore.swift:691,
+系统符号,hand.raised,权限管理,,我的与设置,hand,iFLYBUDS/Features/Mine/VIMineStore.swift:676,
+系统符号,hand.tap,触控手势,,我的与设置,hand-tap,iFLYBUDS/Features/Mine/Features/QuickCapture/Model/VIQuickCaptureGuide.swift:22,
+系统符号,hand.thumbsdown,点踩,,Vitana对话,thumbs-down,iFLYBUDS/Features/Vitana/Children/ChatList/Actions/VIVitanaMessageActionBar.swift:178,
+系统符号,hand.thumbsup,点赞,,Vitana对话,thumbs-up,iFLYBUDS/Features/Vitana/Children/ChatList/Actions/VIVitanaMessageActionBar.swift:169,
+系统符号,headphones,耳机或影音活动,,应用框架 / 聆听记忆 / 登录,headphones,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5354,
+系统符号,headset,耳麦,,登录 / 我的与设置,headset,iFLYBUDS/Features/Login/Views/LoginHomeView.swift:111,
+系统符号,hourglass,等待或处理中,,资料空间,hourglass,iFLYBUDS/Features/Space/Collaboration/View/VISpaceConversationRow.swift:64,
+系统符号,house,首页,,应用框架 / 我的与设置,home,iFLYBUDS/App/MainTab/VIMainTabType.swift:38,
+系统符号,icloud.and.arrow.down,下载离线语言包,,面对面翻译,cloud-download,iFLYBUDS/Features/FaceTranslation/VIFaceTranslationOfflineLanguagesView.swift:190,
+系统符号,increase.indent,增加缩进,,录音详情,indent,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1382,
+系统符号,info.circle,信息提示,,首页与录音列表 / 我的与设置 / viaim Agent,info,iFLYBUDS/Features/Home/Views/VIEarphoneRecordCreatePanel.swift:153,
+系统符号,inset.filled.topthird.rectangle.portrait,顶部分区布局,,录音详情,panel-top,iFLYBUDS/Features/RecordDetail/View/Export/VIRecordImageExportPreviewView.swift:196,
+系统符号,internaldrive,本机存储,,设备胶囊 / 耳机设备 / 我的与设置,hard-drive,iFLYBUDS/Features/DeviceCapsule/VIDeviceCapsuleBatteryOverlay.swift:57,
+系统符号,ipad,iPad设备,,耳机设备,tablet,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:809,
+系统符号,ipad.landscape.and.iphone,iPad设备,,我的与设置,tablet-smartphone,iFLYBUDS/Features/Mine/VIMineStore.swift:602,
+系统符号,iphone,iPhone设备,,耳机设备 / 面对面翻译,smartphone,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:807,
+系统符号,iphone.gen3,iPhone设备,,我的与设置,smartphone,iFLYBUDS/Features/Mine/Features/QuickCapture/VIQuickCaptureGuidePreview.swift:38,
+系统符号,iphone.radiowaves.left.and.right,iPhone设备,,我的与设置,smartphone-nfc,iFLYBUDS/Features/Mine/Features/Feedback/VIShakeFeedbackHost.swift:259,
+系统符号,italic,斜体,,录音详情,italic,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1366,
+系统符号,laptopcomputer,笔记本电脑,,耳机设备,laptop,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:803,
+系统符号,line.3.horizontal,列表或排序,,Vitana对话,menu,iFLYBUDS/Features/Vitana/Children/Input/VIVitanaPendingQuestionPanel.swift:196,
+系统符号,line.3.horizontal.decrease,筛选,,首页与录音列表,filter,iFLYBUDS/Features/Home/Views/VIHomeNavigationBar.swift:457,
+系统符号,link,链接,,Markdown组件 / 耳机设备 / 我的与设置 / 录音详情 / 录音中,link,SwiftPackage/ViaimMarkdownView/Sources/ViaimMarkdownView/Components/ImageView/MarkdownImageView.swift:230,
+系统符号,list.bullet,无序列表,,首页与录音列表 / 录音详情,list,iFLYBUDS/Features/Home/VIHomeState.swift:393,
+系统符号,list.number,有序列表,,录音详情 / Vitana对话,list-ordered,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1378,
+系统符号,list.triangle,列表模式,,耳机设备,playlist,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:133,
+系统符号,location,定位,,我的与设置 / 新手引导 / 录音详情,navigation,iFLYBUDS/Features/Mine/Features/RecordSettings/VIRecordSettingsStore+Schema.swift:86,
+系统符号,lock,密码或锁定,,录音详情,lock,iFLYBUDS/Features/RecordDetail/View/Export/VIRecordDetailShareSheetView.swift:25,
+系统符号,macbook.and.iphone,电脑与手机,,我的与设置,monitor-smartphone,iFLYBUDS/Features/Mine/VIMineStore.swift:603,
+系统符号,magnifyingglass,搜索,,应用框架 / 首页与录音列表 / 聆听记忆 / 位置选择 / 我的与设置 / 录音详情 / 资料空间 / 行程 / Vitana对话,search,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5349,
+系统符号,map,地图,,我的与设置 / 录音详情,map,iFLYBUDS/Features/Mine/Features/AddressManagement/View/VIAddressEditorView.swift:235,
+系统符号,mappin.and.ellipse,位置标记,,我的与设置 / 新手引导 / 录音中 / 行程,map-pinned,iFLYBUDS/Features/Mine/Features/AddressManagement/View/VIAddressRowView.swift:70,
+系统符号,mic,麦克风输入或录音,,面对面翻译 / 我的与设置 / 录音模式选择 / Vitana对话,mic,iFLYBUDS/Features/FaceTranslation/VIFaceTranslationView.swift:794,
+系统符号,microphone,麦克风,,Vitana对话,mic,iFLYBUDS/Features/Vitana/Children/Input/VIVitanaNativeInputBar.swift:929,
+系统符号,minus,移除或减少,,首页与录音列表,minus,iFLYBUDS/Features/Home/Record/Support/Model/ListSwipeAction+SwiftUIPresentation.swift:115,
+系统符号,minus.circle,移除或减少,,我的与设置 / 录音详情,circle-minus,iFLYBUDS/Features/Mine/Features/RecordSettings/VITransferLanguagePickerSheetView.swift:380,
+系统符号,minus.magnifyingglass,缩小,,录音详情,zoom-out,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordDiagramPreviewView.swift:176,
+系统符号,music.note,音乐,,实时活动 / 首页与录音列表 / 登录 / 新手引导 / 录音中,music,Recording/EarphoneDeviceWidget.swift:591,
+系统符号,music.quarternote.3,音乐,,实时活动 / 首页与录音列表,music-2,Recording/EarphoneDeviceWidget.swift:601,
+系统符号,paperclip,附件,,Vitana对话,paperclip,iFLYBUDS/Features/Vitana/Children/Input/VIVitanaChatAddSheet.swift:39,
+系统符号,paragraphsign,段落格式,,录音详情,pilcrow,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1374,
+系统符号,pause,暂停,,新手引导,pause,iFLYBUDS/Features/Onboarding/Flow/VIOnboardingGuidanceView.swift:60,
+系统符号,pause.circle,暂停,,聆听记忆,circle-pause,iFLYBUDS/Features/ListeningMemory/View/VIListeningDutyStatusView.swift:27,
+系统符号,pencil,编辑,,耳机设备 / 首页与录音列表 / 我的与设置 / 新手引导 / 录音详情 / 录音图片 / 录音中 / 资料空间 / 行程 / Vitana对话,pencil,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneGestureSetSheetView.swift:319,
+系统符号,person,用户或发言人,,viaim Agent,user,iFLYBUDS/Features/Viaim/Agent/View/Experience/VIAgentDemoMemoryCategory+Presentation.swift:17,
+系统符号,person.2,用户或发言人,,首页与录音列表 / 录音模式选择 / 资料空间,users,iFLYBUDS/Features/Home/Record/Support/Model/ListSwipeAction+SwiftUIPresentation.swift:125,
+系统符号,person.badge.waveform,用户或发言人,,Voiceprint,speaker-identify,iFLYBUDS/Features/Voiceprint/VIVoiceprintLibraryView.swift:16,
+系统符号,person.crop.circle,用户或发言人,,录音详情,contact-round,iFLYBUDS/Features/RecordDetail/View/Content/Transcript/VIRecordDetailTranscriptParagraphRow.swift:171,
+系统符号,person.crop.square,用户或发言人,,我的与设置,user-square,iFLYBUDS/Features/Mine/VIMineStore.swift:594,
+系统符号,person.text.rectangle,用户或发言人,,我的与设置,contact,iFLYBUDS/Features/Mine/VIMineStore.swift:547,
+系统符号,person.wave.2,用户或发言人,,录音详情,speaker-identify,iFLYBUDS/Features/RecordDetail/View/Header/VIRecordDetailHeaderView.swift:711,
+系统符号,personalhotspot,热点与连接,,viaim Agent,link-2,iFLYBUDS/Features/Viaim/Agent/View/Conversation/VIEarphoneAgentHomeView+Header.swift:35,
+系统符号,phone,电话或通话录音,,首页与录音列表 / 我的与设置 / 录音模式选择,phone,iFLYBUDS/Features/Home/Views/VIEarphoneRecordCreateContent.swift:54,
+系统符号,phone.badge.waveform,电话或通话录音,,首页与录音列表 / viaim Agent,call-record,iFLYBUDS/Features/Home/Views/VIEarphoneRecordCreateContent.swift:162,
+系统符号,photo,照片,,首页与录音列表 / 录音详情 / 录音图片 / Vitana对话,image,iFLYBUDS/Features/Home/Views/VIHomeRecordImageThumbnail.swift:55,
+系统符号,photo.on.rectangle,照片,,录音中 / Vitana对话,images,iFLYBUDS/Features/Recording/RecordingSession/Toolbar/VIRecordingImagePopover.swift:649,
+系统符号,pin,置顶,,资料空间 / Vitana对话,pin,iFLYBUDS/Features/Space/Collaboration/View/VISpaceConversationMenu.swift:19,
+系统符号,pin.point.of.interest,置顶,,我的与设置,map-pin,iFLYBUDS/Features/Mine/VIMineStore.swift:533,
+系统符号,play,播放,,新手引导,play,iFLYBUDS/Features/Onboarding/Flow/VIOnboardingGuidanceView.swift:60,
+系统符号,plus,新增,,应用框架 / 耳机设备 / 聆听记忆 / 登录 / 我的与设置 / 新手引导 / 录音详情 / 资料空间 / 行程 / Vitana对话,plus,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:1875,
+系统符号,plus.magnifyingglass,放大,,录音详情,zoom-in,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordDiagramPreviewView.swift:178,
+系统符号,popcorn.circle,娱乐,,实时活动 / 首页与录音列表,popcorn,Recording/EarphoneDeviceWidget.swift:593,
+系统符号,poweroutlet.type.f,电源插座,,我的与设置,socket,iFLYBUDS/Features/Mine/Features/ThirdPartyService/VIThirdPartyServiceListView.swift:269,
+系统符号,qrcode,二维码,,录音详情 / 录音中,qr-code,iFLYBUDS/Features/RecordDetail/Model/VIRecordDetailExportOverlayModel.swift:685,
+系统符号,questionmark.bubble,帮助或待确认,,Vitana对话,message-circle-question,iFLYBUDS/Features/Vitana/Children/Input/VITabVitanaInputDock.swift:231,
+系统符号,questionmark.circle,帮助或待确认,,实时活动 / Apple Watch,circle-help,Recording/EarphoneDeviceWidget.swift:438,
+系统符号,quote.opening,引用,,录音详情,quote,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1386,
+系统符号,record.circle,录音,,Apple Watch / 应用框架 / 首页与录音列表 / viaim Agent,record,VIAIMWatch/WatchMeetingView.swift:861,
+系统符号,rectangle,布局或视图,,我的与设置,rectangle-horizontal,iFLYBUDS/Features/Mine/Features/Developer/VIDeveloperMembershipPreviewView.swift:120,
+系统符号,rectangle.grid.1x2,布局或视图,,我的与设置,rows,iFLYBUDS/Features/Mine/Features/QuickCapture/Model/VIQuickCaptureGuide.swift:19,
+系统符号,rectangle.grid.2x2,布局或视图,,首页与录音列表,layout-grid,iFLYBUDS/Features/Home/VIHomeState.swift:395,
+系统符号,rectangle.portrait.and.arrow.right,退出,,我的与设置 / 资料空间,log-out,iFLYBUDS/Features/Mine/VIMineStore.swift:707,
+系统符号,rectangle.portrait.topthird.inset.filled,布局或视图,,录音详情,panel-top,iFLYBUDS/Features/RecordDetail/View/Export/VIRecordImageExportPreviewView.swift:198,
+系统符号,rectangle.split.2x1,布局或视图,,录音中,columns-2,iFLYBUDS/Features/Recording/RecordingSession/Content/VIRecordingRealtimeSummaryView.swift:312,
+系统符号,rectangle.stack,任务列表,,应用框架,layers,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5351,
+系统符号,scope,定位或选取,,录音详情,crosshair,iFLYBUDS/Features/RecordDetail/View/Structure/VIRecordDetailView.swift:3909,
+系统符号,sidebar.leading,侧栏,,应用框架 / 录音中,sidebar,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5282,
+系统符号,slider.horizontal.3,调整选项,,首页与录音列表 / 我的与设置 / 录音详情 / 资料空间,sliders,iFLYBUDS/Features/Home/Views/VIHomeNavigationBar.swift:654,
+系统符号,smartphone,手机,,耳机设备,smartphone,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:822,
+系统符号,sparkles,AI能力,,首页与录音列表 / 聆听记忆 / 我的与设置 / 录音模式选择 / viaim Agent,sparkles,iFLYBUDS/Features/Home/VIHomeMergeConfirmSheet.swift:172,
+系统符号,square,方框标记,,Markdown组件 / 我的与设置 / 录音详情 / 录音中,square,SwiftPackage/ViaimMarkdownView/Sources/ViaimMarkdownView/MarkdownTextBuilder/TextBuilder+Do.swift:25,
+系统符号,square.and.arrow.down,导入或下载,,Markdown组件 / 录音模式选择 / 录音详情,download,SwiftPackage/ViaimMarkdownView/Sources/ViaimMarkdownView/Components/ImageView/MarkdownImageView.swift:240,
+系统符号,square.and.arrow.up,分享或导出,,Markdown组件 / 应用框架 / 面对面翻译 / 首页与录音列表 / 聆听记忆 / 我的与设置 / 录音详情 / 录音图片 / Vitana对话 / Web,share,SwiftPackage/ViaimMarkdownView/Sources/Litext/TextLabelView/Menu/TextLabelMenuItem.swift:46,
+系统符号,square.and.pencil,新建或编辑,,应用框架 / 首页与录音列表 / 录音详情 / 资料空间 / viaim Agent / Vitana对话,square-pen,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5833,
+系统符号,square.grid.2x2,网格视图,,viaim Agent,layout-grid,iFLYBUDS/Features/Viaim/Agent/View/Experience/VIAgentDemoMemoryCategory+Presentation.swift:16,
+系统符号,stop.circle,停止,,应用框架,circle-stop,iFLYBUDS/App/Shortcuts/VIAIMRecordingShortcuts.swift:193,
+系统符号,strikethrough,删除线,,录音详情,strikethrough,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1370,
+系统符号,switch.2,控制项,,我的与设置,toggle,iFLYBUDS/Features/Mine/Features/QuickCapture/Model/VIQuickCaptureGuide.swift:20,
+系统符号,tablecells,表格,,录音详情 / Vitana对话 / 通用界面,table,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1398,
+系统符号,text.alignleft,文本,,首页与录音列表 / 录音详情,align-left,iFLYBUDS/Features/Home/Views/VIHomeViews.swift:3433,
+系统符号,text.book.closed,文本,,个人词库,book-text,iFLYBUDS/Features/Vocabulary/View/VIVocabularyRouteDestination.swift:132,
+系统符号,text.bubble,文本,,首页与录音列表 / 聆听记忆 / Vitana对话,message-square-text,iFLYBUDS/Features/Home/Views/VIHomeViews.swift:3437,
+系统符号,text.page,文本,,应用框架,file-text,iFLYBUDS/App/MainTab/VIMainTabType.swift:45,
+系统符号,textformat.size,调整字号,,聆听记忆 / 录音详情,text-size,iFLYBUDS/Features/ListeningMemory/View/VIListeningEventTextToolsView.swift:25,
+系统符号,translate,翻译,,录音详情,languages,iFLYBUDS/Features/RecordDetail/Model/VIRecordDetailExportOverlayModel.swift:620,
+系统符号,trash,删除或回收站,,耳机设备 / 首页与录音列表 / 聆听记忆 / 我的与设置 / 录音详情 / 录音图片 / 资料空间 / 行程 / viaim Agent / Vitana对话,trash,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneBluetoothManagerView.swift:561,
+系统符号,tray,收集或收件,,viaim Agent,inbox,iFLYBUDS/Features/Viaim/Agent/View/Conversation/VIEarphoneAgentConfirmationCenterView.swift:26,
+系统符号,tray.and.arrow.down,收集或收件,,录音图片 / Vitana对话,inbox-arrow-down,iFLYBUDS/Features/RecordImage/View/RecordImagePreview.swift:439,
+系统符号,tv,电视,,耳机设备,tv,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:814,
+系统符号,underline,下划线,,录音详情,underline,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1368,
+系统符号,visionpro,空间计算设备,,耳机设备,glasses,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:812,
+系统符号,wand.and.stars,智能处理,,录音详情,wand-sparkles,iFLYBUDS/Features/RecordDetail/View/Edit/VIAudioClipTools.swift:13,
+系统符号,waveform,声音波形,,实时活动 / 面对面翻译 / 首页与录音列表 / 聆听记忆 / 登录 / 我的与设置 / 录音模式选择 / 新手引导 / 录音详情 / Vitana对话 / Voiceprint / 通用界面,audio-waveform,Recording/EarphoneDeviceWidget.swift:448,
+系统符号,xmark,关闭或取消,,应用框架 / 耳机设备 / 面对面翻译 / 首页与录音列表 / 语言选择 / 聆听记忆 / 位置选择 / 登录 / 我的与设置 / 录音模式选择 / 新手引导 / 操作卡片 / 录音详情 / 录音图片 / 录音中 / 资料空间 / viaim Agent / Vitana对话 / 个人词库 / Web / 通用界面,x,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5823,
+系统符号,xmark.circle,关闭或取消,,行程 / viaim Agent / Vitana对话,circle-x,iFLYBUDS/Features/Travel/View/VITravelOrdersView.swift:313,
+代码组件,VIMainTabRootView.createActionIcon,应用框架 · 创建入口,,应用框架,circle-plus,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:3955,静态片段与组件状态设计
+代码组件,VIMainTabSidebarBadgeView,主导航侧栏的数量徽标,,应用框架,number-1 | number-2 | number-3,iFLYBUDS/App/MainTab/VIMainTabRootView.swift:5136,静态片段与组件状态设计
+代码组件,VIEarphoneFindDeviceCard.actionIcon,耳机设备 · 操作按钮,,耳机设备,navigation,iFLYBUDS/Features/Earphone/Find/Components/VIEarphoneFindDeviceCard.swift:287,静态片段与组件状态设计
+代码组件,VIEarphoneFindConnectionBadge,查找设备的连接状态,,耳机设备,earbud-left | earbud-right | device-case,iFLYBUDS/Features/Earphone/Find/Components/VIEarphoneFindDeviceCard.swift:311,静态片段与组件状态设计
+代码组件,VIEarphoneSettingsRows.actionIcon,耳机设备 · 操作按钮,,耳机设备,settings | smile,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:1006,静态片段与组件状态设计
+代码组件,VIEarphoneBluetoothManagerView.terminalIcon,耳机设备 · 终端设备,,耳机设备,laptop | smartphone | tablet,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneBluetoothManagerView.swift:569,静态片段与组件状态设计
+代码组件,VIEarphoneEarplugFitTestingView.directionIcon,耳机设备 · 方向指示,,耳机设备,channel-left | channel-right,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneEarplugFitTestingView.swift:292,静态片段与组件状态设计
+代码组件,VIEarphoneNoiseControlSheetView.radioIcon,耳机设备 · 单选状态,,耳机设备,circle,iFLYBUDS/Features/Earphone/Subpages/VIEarphoneNoiseControlSheetView.swift:119,静态片段与组件状态设计
+代码组件,VIListSwipeActionIcon,录音列表侧滑操作,,首页与录音列表,trash | export,iFLYBUDS/Features/Home/Record/Support/Model/ListSwipeAction+SwiftUIPresentation.swift:52,静态片段与组件状态设计
+代码组件,VIHomeNavigationMessageIcon,首页消息入口及未读状态,,首页与录音列表,message-center,iFLYBUDS/Features/Home/Views/VIHomeNavigationBar.swift:723,静态片段与组件状态设计
+代码组件,VIHomeRecordImageThumbnail.failureIcon,首页与录音列表 · 失败状态,,首页与录音列表,image,iFLYBUDS/Features/Home/Views/VIHomeRecordImageThumbnail.swift:124,静态片段与组件状态设计
+代码组件,VIHomeRecordRows.statusIcon,首页与录音列表 · 状态标记,,首页与录音列表,sync | history,iFLYBUDS/Features/Home/Views/VIHomeRecordRows.swift:361,静态片段与组件状态设计
+代码组件,VIHomeRecordRows.syncIcon,首页与录音列表 · 同步状态,,首页与录音列表,sync | history,iFLYBUDS/Features/Home/Views/VIHomeRecordRows.swift:372,静态片段与组件状态设计
+代码组件,VIHomeRecordSlideSelectionIndicator,录音滑动选择标记,,首页与录音列表,circle,iFLYBUDS/Features/Home/Views/VIHomeRecordSlideSelection.swift:289,静态片段与组件状态设计
+代码组件,VIHomeSelectionIndicator,首页录音选择状态,,首页与录音列表,square | checkbox,iFLYBUDS/Features/Home/Views/VIHomeSelectionViews.swift:299,静态片段与组件状态设计
+代码组件,VIHomeModeCountBadge,首页录音模式的计数标记,,首页与录音列表,number-1 | number-2 | number-3,iFLYBUDS/Features/Home/Views/VIHomeTopStatusViews.swift:393,静态片段与组件状态设计
+代码组件,VIHomeWaterfallRecordCard.statusIcon,首页与录音列表 · 状态标记,,首页与录音列表,sync | history,iFLYBUDS/Features/Home/Views/VIHomeWaterfallRecordCard.swift:107,静态片段与组件状态设计
+代码组件,VIHomeWaterfallRecordCard.syncIcon,首页与录音列表 · 同步状态,,首页与录音列表,sync | history,iFLYBUDS/Features/Home/Views/VIHomeWaterfallRecordCard.swift:118,静态片段与组件状态设计
+代码组件,VIRecordSyncStatusIcon,随录音同步状态和系统版本切换符号,,首页与录音列表,sync | history,iFLYBUDS/Features/Home/Views/VIRecordSyncStatusIcon.swift:4,静态片段与组件状态设计
+代码组件,LoginHomeView.icon,登录 · 图标视图,,登录,smartphone | mail,iFLYBUDS/Features/Login/Views/LoginHomeView.swift:172,静态片段与组件状态设计
+代码组件,LoginCheckboxIcon,登录协议勾选状态,,登录,square | checkbox,iFLYBUDS/Features/Login/Views/LoginHomeView.swift:322,静态片段与组件状态设计
+代码组件,VIAddressRowView.icon,我的与设置 · 图标视图,,我的与设置,map-pin,iFLYBUDS/Features/Mine/Features/AddressManagement/View/VIAddressRowView.swift:74,静态片段与组件状态设计
+代码组件,VIMessageCenterView.notificationIcon,我的与设置 · 通知类型,,我的与设置,bell,iFLYBUDS/Features/Mine/Features/Message/VIMessageCenterView.swift:169,静态片段与组件状态设计
+代码组件,VIBillingDetailView.channelIcon,我的与设置 · 渠道标识,,我的与设置,gift-card,iFLYBUDS/Features/Mine/Features/Subscription/Billing/View/VIBillingDetailView.swift:191,静态片段与组件状态设计
+代码组件,VIBillingPaymentRecordCardView.channelIcon,我的与设置 · 渠道标识,,我的与设置,gift-card,iFLYBUDS/Features/Mine/Features/Subscription/Billing/View/VIBillingPaymentRecordCardView.swift:80,静态片段与组件状态设计
+代码组件,VITemplateSupportViews.iconView-L127,我的与设置 · 图标视图,,我的与设置,file-text,iFLYBUDS/Features/Mine/Features/Template/Views/VITemplateSupportViews.swift:127,静态片段与组件状态设计
+代码组件,VITemplateSupportViews.iconView-L486,我的与设置 · 图标视图,,我的与设置,file-text,iFLYBUDS/Features/Mine/Features/Template/Views/VITemplateSupportViews.swift:486,静态片段与组件状态设计
+代码组件,VIOnboardingMusicControl.musicIcon,新手引导 · 音乐状态,,新手引导,music,iFLYBUDS/Features/Onboarding/Flow/VIOnboardingMusicControl.swift:53,静态片段与组件状态设计
+代码组件,VIWelcomeAssistantOutline,欢迎页助手轮廓,,新手引导,assistant,iFLYBUDS/Features/Onboarding/Flow/VIOnboardingWelcomeIntroductionView.swift:276,静态片段与组件状态设计
+代码组件,VIAudioSegmentTypeMarkerView,录音片段的来源类型,,录音详情,time-marker | call-record | field-record | bookmark | face-translate,iFLYBUDS/Features/RecordDetail/View/Edit/VIAudioSegmentTypeMarkerView.swift:4,静态片段与组件状态设计
+代码组件,VIRecordDetailHeaderView.speakerIcon,录音详情 · 发言人或音频,,录音详情,speaker-identify,iFLYBUDS/Features/RecordDetail/View/Header/VIRecordDetailHeaderView.swift:710,静态片段与组件状态设计
+代码组件,VIRecordDetailMarkButton,录音详情添加标记,,录音详情,time-marker,iFLYBUDS/Features/RecordDetail/View/Toolbar/VIRecordDetailMarkButton.swift:4,静态片段与组件状态设计
+代码组件,VISpaceProjectContentView.projectIcon,资料空间 · 项目标识,,资料空间,record-space,iFLYBUDS/Features/Space/Collaboration/View/VISpaceProjectContentView.swift:86,静态片段与组件状态设计
+代码组件,VISpaceDetailUploadSheet.uploadIcon,资料空间 · 上传状态,,资料空间,cloud-upload,iFLYBUDS/Features/Space/Detail/Sheets/VISpaceDetailUploadSheet.swift:34,静态片段与组件状态设计
+代码组件,VISpaceIconOption,选择空间封面图标,,资料空间,space-cover | folder-bookmark | inbox | archive | notebook | save | memory-stick | server | book | briefcase | folder | library | disc | shopping-bag,iFLYBUDS/Features/Space/Editor/VISpaceEditorSheet.swift:235,静态片段与组件状态设计
+代码组件,VISpaceSelectableRow.selectionIcon,资料空间 · 选择状态,,资料空间,circle,iFLYBUDS/Features/Space/Selection/VISpaceSelectableRow.swift:38,静态片段与组件状态设计
+代码组件,VIVitanaGatewayChannelTitle.inputAgentIcon,viaim Agent · 当前输入的Agent,,viaim Agent,assistant,iFLYBUDS/Features/Viaim/Agent/Adapter/Vitana/VIVitanaGatewayChannelTitle.swift:137,静态片段与组件状态设计
+代码组件,VIEarphoneAgentDeviceSettingsPullIndicator,Agent设备设置的拖动指示,,viaim Agent,link-2,iFLYBUDS/Features/Viaim/Agent/View/Conversation/VIEarphoneAgentHomeView+Header.swift:22,静态片段与组件状态设计
+代码组件,VICallRecordingActiveIcon,通话录音已开启,,viaim Agent,call-record,iFLYBUDS/Features/Viaim/Agent/View/Conversation/VIEarphoneAgentHomeView+QuickControls.swift:541,静态片段与组件状态设计
+代码组件,VIAgentProcessIndicatorView,Agent任务处理状态,,viaim Agent,terminal | circle-x,iFLYBUDS/Features/Viaim/Shared/Interaction/View/VIAgentProcessIndicatorView.swift:4,静态片段与组件状态设计
+代码组件,VIVitanaContinuationBranch,对话继续处理的分支线形,,Vitana对话,git-branch,iFLYBUDS/Features/Vitana/Children/ChatList/Actions/VIVitanaMessageActionBar.swift:553,静态片段与组件状态设计
+代码组件,VIVitanaReferencedRecordCard.sourceIcon,Vitana对话 · 来源类型,,Vitana对话,call-record | messages-square | ear | audio-waveform,iFLYBUDS/Features/Vitana/Children/ChatList/Rows/VIVitanaReferencedRecordCard.swift:139,静态片段与组件状态设计
+代码组件,VIVitanaRecordReferenceIcon,对话引用的录音类型,,Vitana对话,call-record | messages-square | ear | audio-waveform | file-text,iFLYBUDS/Features/Vitana/Children/ChatList/Rows/VIVitanaReferencedRecordCard.swift:260,静态片段与组件状态设计
+代码组件,VIVitanaTextFeedbackDialogView.checkboxIcon,Vitana对话 · 复选状态,,Vitana对话,square | checkbox,iFLYBUDS/Features/Vitana/Children/Feedback/VIVitanaTextFeedbackDialogView.swift:293,静态片段与组件状态设计
+代码组件,VIVitanaArtifactTypeIcon,对话产物的文件类型,,Vitana对话,file-audio | file-text | file-image | file-spreadsheet,iFLYBUDS/Features/Vitana/Children/FileArtifacts/View/VIVitanaFileArtifactRow.swift:116,静态片段与组件状态设计
+代码组件,VIVitanaScopePickerRow.iconView,Vitana对话 · 图标视图,,Vitana对话,globe | record-space | tag,iFLYBUDS/Features/Vitana/Children/Scope/Views/VIVitanaScopePickerRow.swift:84,静态片段与组件状态设计
+代码组件,VIVitanaScopePickerRow.selectionIcon,Vitana对话 · 选择状态,,Vitana对话,circle,iFLYBUDS/Features/Vitana/Children/Scope/Views/VIVitanaScopePickerRow.swift:101,静态片段与组件状态设计
+代码组件,VICommonAlertView.topIcon,通用界面 · 页头标识,,通用界面,triangle-alert | info,iFLYBUDS/UI/Alert/Feature/CommonAlert/Presentation/VICommonAlertView.swift:114,静态片段与组件状态设计
+代码组件,VIFileTypeSymbol,文件类型到符号及颜色的映射,,通用界面,file | file-audio | file-text | file-image | file-type | file-spreadsheet | code | table | audio-waveform,iFLYBUDS/UI/Base/VIFileTypeSymbol.swift:4,静态片段与组件状态设计
+代码组件,VIEmptyView.iconView,通用界面 · 图标视图,,通用界面,inbox,iFLYBUDS/UI/Components/VIEmptyView.swift:297,静态片段与组件状态设计
+H5 图形,recordMindmapIcon,录音思维导图,,网页与扩展,mind-map,iFLYBUDS/Features/Function/js/HtmlResource.bundle/documenttools/assets/insights-legacy-C6HxqEhD.js:1（字符偏移 332071）,
+H5 图形,recordSummaryIcon,录音摘要,,网页与扩展,meeting-summary,iFLYBUDS/Features/Function/js/HtmlResource.bundle/documenttools/assets/insights-legacy-C6HxqEhD.js:1（字符偏移 333370）,
+H5 图形,summaryTemplateArtwork,摘要模板,,网页与扩展,summary-template,iFLYBUDS/Features/Function/js/HtmlResource.bundle/documenttools/assets/insights-legacy-C6HxqEhD.js:1（字符偏移 444598）,
+H5 图形,summaryTranslateArtwork,摘要翻译,,网页与扩展,summary-translate,iFLYBUDS/Features/Function/js/HtmlResource.bundle/documenttools/assets/insights-legacy-C6HxqEhD.js:1（字符偏移 445532）,
+H5 图形,summaryTranslateArtwork,摘要翻译,,网页与扩展,summary-translate,iFLYBUDS/Features/Function/js/HtmlResource.bundle/documenttools/assets/releases/v3.0.0/20261213120007/assets/content/insights-legacy-Byif2Jek.js:9（字符偏移 537652）,
+H5 图形,benefit-chevron,会员权益行展开箭头,,网页与扩展,chevron-down,iFLYBUDS/Features/Function/js/HtmlResource.bundle/documenttools/assets/subscription-legacy-BHneMAS5.js（benefit-chevron）,
+H5 图形,markdown-style,Markdown样式内嵌图形,,网页与扩展,type,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/css/markdown.css:210（字符偏移 8471）,
+H5 图形,markdown-style,Markdown样式内嵌图形,,网页与扩展,type,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/css/markdown.css:211（字符偏移 9001）,
+H5 图形,copy-icon.png,复制,,网页与扩展,copy,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/markdown/copy-icon.png,
+H5 图形,copy-success.png,复制成功,,网页与扩展,clipboard-check,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/markdown/copy-success.png,
+H5 图形,like.png,点赞,,网页与扩展,thumbs-up,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/markdown/like.png,
+H5 图形,unlike.png,点踩,,网页与扩展,thumbs-down,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/markdown/unlike.png,
+H5 图形,collapse.png,折叠导图,,网页与扩展,shrink,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/mindmap/collapse.png,
+H5 图形,expand.png,展开导图,,网页与扩展,expand,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/mindmap/expand.png,
+H5 图形,basic.png,Basic套餐,,网页与扩展,badge,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/basic.png,
+H5 图形,chat.png,对话权益,,网页与扩展,messages-square,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/chat.png,
+H5 图形,check.png,勾选,,网页与扩展,check,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/check.png,
+H5 图形,export.png,导出权益,,网页与扩展,export,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/export.png,
+H5 图形,mindmap.png,思维导图权益,,网页与扩展,mind-map,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/mindmap.png,
+H5 图形,modle.png,模型权益,,网页与扩展,brain,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/modle.png,
+H5 图形,multilingual.png,多语言权益,,网页与扩展,multi-language,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/multilingual.png,
+H5 图形,spaceFileNumber.png,空间文件数量,,网页与扩展,files,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/spaceFileNumber.png,
+H5 图形,spaceNumber.png,空间数量,,网页与扩展,folders,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/spaceNumber.png,
+H5 图形,speaker.png,发言人权益,,网页与扩展,speaker-identify,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/speaker.png,
+H5 图形,star.png,星形权益标记,,网页与扩展,star,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/star.png,
+H5 图形,summary.png,摘要权益,,网页与扩展,meeting-summary,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/summary.png,
+H5 图形,summaryTemplateNumber.png,摘要模板数量,,网页与扩展,summary-template,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/summaryTemplateNumber.png,
+H5 图形,time.png,时长权益,,网页与扩展,timer,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/time.png,
+H5 图形,vitana.png,Vitana权益,,网页与扩展,assistant,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/vitana.png,
+补充原生图标,nearx_bs.jpg,支付宝绑定SDK的蓝盾标识,,界面状态,shield-check,iFLYBUDS/Features/Viaim/Integrations/Alipay/Resources/nearx_bs.jpg,
+动效标记,realtime_summary_star_dark.json,实时 · 摘要 · 星标 · 深色,,界面状态,sparkles,iFLYBUDS/Resources/Json/Amimation/Skeleton/realtime_summary_star_dark.json,
+动效标记,realtime_summary_star_light.json,实时 · 摘要 · 星标 · 浅色,,界面状态,sparkles,iFLYBUDS/Resources/Json/Amimation/Skeleton/realtime_summary_star_light.json,
+动效标记,chat_vitana_short.json,对话 · Vitana · 短版,,界面状态,assistant,iFLYBUDS/Resources/Json/Amimation/Vitana/chat_vitana_short.json,
+动效标记,ai_generating.json,AI · 生成中,,界面状态,sparkles,iFLYBUDS/Resources/Json/Amimation/ai_generating.json,
+动效标记,ai_generating_dark.json,AI · 生成中 · 深色,,界面状态,sparkles,iFLYBUDS/Resources/Json/Amimation/ai_generating_dark.json,
+动效标记,ai_generating_light.json,AI · 生成中 · 浅色,,界面状态,sparkles,iFLYBUDS/Resources/Json/Amimation/ai_generating_light.json,
+动效标记,anim_switch.json,动画 · 切换,,界面状态,toggle,iFLYBUDS/Resources/Json/Amimation/anim_switch.json,
+动效标记,file_uploading_dark.json,文件 · 上传中 · 深色,,界面状态,cloud-upload,iFLYBUDS/Resources/Json/Amimation/file_uploading_dark.json,
+动效标记,file_uploading_light.json,文件 · 上传中 · 浅色,,界面状态,cloud-upload,iFLYBUDS/Resources/Json/Amimation/file_uploading_light.json,
+动效标记,loading_three_dot_dark.json,加载 · three · 指示点 · 深色,,界面状态,more-horizontal,iFLYBUDS/Resources/Json/Amimation/loading_three_dot_dark.json,
+动效标记,loading_three_dot_light.json,加载 · three · 指示点 · 浅色,,界面状态,more-horizontal,iFLYBUDS/Resources/Json/Amimation/loading_three_dot_light.json,
+动效标记,record_starting.json,录音 · 启动中,,界面状态,record,iFLYBUDS/Resources/Json/Amimation/record_starting.json,
+动效标记,record_sync_dark.json,录音 · 同步 · 深色,,界面状态,sync,iFLYBUDS/Resources/Json/Amimation/record_sync_dark.json,
+动效标记,record_sync_light.json,录音 · 同步 · 浅色,,界面状态,sync,iFLYBUDS/Resources/Json/Amimation/record_sync_light.json,
+动效标记,recording_dark.json,录音 · 深色,,界面状态,field-record,iFLYBUDS/Resources/Json/Amimation/recording_dark.json,
+动效标记,recording_light.json,录音 · 浅色,,界面状态,field-record,iFLYBUDS/Resources/Json/Amimation/recording_light.json,
+动效标记,recording_live_dark.json,录音 · 直播 · 深色,,界面状态,live,iFLYBUDS/Resources/Json/Amimation/recording_live_dark.json,
+动效标记,recording_live_light.json,录音 · 直播 · 浅色,,界面状态,live,iFLYBUDS/Resources/Json/Amimation/recording_live_light.json,
+动效标记,searching_dark.json,搜索中 · 深色,,界面状态,search,iFLYBUDS/Resources/Json/Amimation/searching_dark.json,
+动效标记,searching_light.json,搜索中 · 浅色,,界面状态,search,iFLYBUDS/Resources/Json/Amimation/searching_light.json,
+动效标记,viaim_searching.json,viaim · 搜索中,,界面状态,search,iFLYBUDS/Resources/Json/Amimation/viaim_searching.json,
+动效标记,voice_expanding.json,语音 · 展开,,界面状态,expand,iFLYBUDS/Resources/Json/Amimation/voice_expanding.json,
+动效标记,ai_generating.riv,AI · 生成中,,界面状态,sparkles,iFLYBUDS/Resources/Rive/ai_generating.riv,
+动效标记,output-vitana-de.riv,Vitana输入区默认态,,界面状态,assistant,iFLYBUDS/Resources/Rive/output-vitana-de.riv,
+动效标记,output-vitana-icon.riv,Vitana动态标识,,界面状态,assistant,iFLYBUDS/Resources/Rive/output-vitana-icon.riv,
+基础功能,cpu,芯片,,基础操作,cpu,,状态家族的基础功能
+基础功能,wifi,无线网络,,基础操作,wifi,,状态家族的基础功能
+基础功能,zap,电源,,基础操作,zap,,状态家族的基础功能
+基础功能,voicemail,语音信箱,,基础操作,voicemail,,状态家族的基础功能
+基础功能,volume,音量,,基础操作,volume,,状态家族的基础功能
+基础功能,playback-speed,播放速度,,基础操作,playback-speed,,状态家族的基础功能
+基础功能,speech-rate,翻译播报速度,,基础操作,speech-rate,,状态家族的基础功能
+本地资源,bluetooth_auth,蓝牙使用授权,主应用,蓝牙扫描与配对,bluetooth-access,iFLYBUDS/Features/Hardware/EarphoneAccessory/Core/Model/BluetoothAlertType.swift:29,资源原名
+本地资源,earphone_charge_icon,耳机充电,主应用,通用与业务自定义符号,earbuds-charge,iFLYBUDS/Features/DeviceCapsule/VIDeviceCapsuleBatteryOverlay.swift:144,资源原名
+本地资源,earphone_setting_add,添加耳机,主应用,设备连接,earbuds-add,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Bluetooth/Connect/earphone_setting_add.imageset,仅资源目录
+本地资源,earphone_setting_speaker,扬声器,主应用,多设备管理,speaker,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Bluetooth/Manager/earphone_setting_speaker.imageset,仅资源目录
+本地资源,sf_horn,扬声器,主应用,通用与业务自定义符号,speaker,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:690,资源原名
+本地资源,earphone_settings_connect,连接设备,主应用,耳机设置,device-connect,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Bluetooth/settings/earphone_settings_connect.imageset,仅资源目录
+本地资源,earphone_settings_dialog_perception,对话感知,主应用,耳机设置,conversation-awareness,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:297,资源原名
+本地资源,earphone_settings_earplugs,耳塞套与贴合度,主应用,耳机设置,ear-tip-fit,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:569,资源原名
+本地资源,earphone_settings_headControl,头部动作控制,主应用,耳机设置,head-control,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Bluetooth/settings/earphone_settings_headControl.imageset,仅资源目录
+动效标记,rise_head_motion_guide.json,Rise · 头部 · 动作 · 引导,,设备交互,head-control,iFLYBUDS/Resources/Json/Amimation/Rise/rise_head_motion_guide.json,功能定义
+本地资源,earphone_settings_noise,噪声控制,主应用,耳机设置,noise-control,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:1267,SwiftGen 调用
+本地资源,earphone_settings_space_audio,空间音频,主应用,耳机设置,spatial-audio,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:178,资源原名 / SwiftGen 调用
+动效标记,rise_spatial_audio.json,Rise · 空间 · 音频,,设备交互,spatial-audio,iFLYBUDS/Resources/Json/Amimation/Rise/rise_spatial_audio.json,功能定义
+本地资源,earphone_settings_update,固件升级,主应用,耳机设置,firmware-update,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:579,资源原名
+本地资源,earphone_settings_voiceControl,语音控制,主应用,耳机设置,voice-control,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsView.swift:525,资源原名
+本地资源,earphone_spatial_audio_mode_stereo,立体声模式,主应用,空间音频,stereo,iFLYBUDS/UI/Theme/VIThemeImage.swift:286,资源原名
+动效标记,rise_stereo_audio.json,Rise · 立体声 · 音频,,设备交互,stereo,iFLYBUDS/Resources/Json/Amimation/Rise/rise_stereo_audio.json,功能定义
+本地资源,setting_noise_auto,自动降噪,实时活动,耳机设置,noise-auto,Recording/EarphoneDeviceWidget.swift:549,资源原名
+本地资源,setting_noise_transparent,通透模式,实时活动,耳机设置,transparency-mode,Recording/EarphoneDeviceWidget.swift:547,资源原名
+本地资源,settings_noise_reduction,降噪模式,实时活动,耳机设置,noise-cancellation,Recording/EarphoneDeviceWidget.swift:553,资源原名
+代码组件,VIEarphoneFindMapMarkerView,查找耳机地图标记,,耳机设备,earbuds-location,iFLYBUDS/Features/Earphone/Find/Components/VIEarphoneFindMapBackground.swift:85,组件功能
+代码组件,VIEarphoneFindEarphoneMapMarker,地图上的耳机位置,,耳机设备,earbuds-location,iFLYBUDS/Features/Earphone/Find/Components/VIEarphoneFindMapBackground.swift:110,组件功能
+代码组件,VIEarphoneFindCaseMapMarker,地图上的充电盒位置,,耳机设备,case-location,iFLYBUDS/Features/Earphone/Find/Components/VIEarphoneFindMapBackground.swift:136,组件功能
+动效标记,rise_head_motion_nod.json,Rise点头动作,,设备交互,head-nod,iFLYBUDS/Resources/Json/Amimation/Rise/rise_head_motion_nod.json,功能定义
+动效标记,rise_head_motion_shake.json,Rise摇头动作,,设备交互,head-shake,iFLYBUDS/Resources/Json/Amimation/Rise/rise_head_motion_shake.json,功能定义
+动效标记,rise_gesture_swipe.json,Rise · 手势 · 滑动,,设备交互,gesture-swipe,iFLYBUDS/Resources/Json/Amimation/Rise/rise_gesture_swipe.json,功能定义
+动效标记,rise_gesture_pinch.json,Rise · 手势 · 捏按,,设备交互,gesture-pinch,iFLYBUDS/Resources/Json/Amimation/Rise/rise_gesture_pinch.json,功能定义
+本地资源,common_captcha,验证码,主应用,通用操作与导航,verification-code,iFLYBUDS/Features/Login/Views/CaptchaVerificationView.swift:81,资源原名
+本地资源,icon_app_upgrade,应用版本更新,主应用,提示与弹窗,app-upgrade,iFLYBUDS/App/AppUpgrade/VIAppUpgradeAlertPresenter.swift:171,资源原名
+本地资源,icon_mine_feedback_history,反馈历史,主应用,我的与设置,feedback-history,iFLYBUDS/Features/Mine/Features/Support/VISupportStore.swift:288,SwiftGen 调用
+本地资源,icon_mine_migration,数据迁移,主应用,我的与设置,data-migration,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_migration.imageset,仅资源目录
+本地资源,recording_import_audio_picker,选择导入音频,主应用,录音模式选择,audio-import,iFLYBUDS/Features/RecordDetail/View/Edit/VIAudioSegmentTypeMarkerView.swift:39,SwiftGen 调用
+本地资源,record_export_audio,导出音频,主应用,录音详情,audio-export,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:319,资源原名 / SwiftGen 调用
+本地资源,record_export_transscript,导出转写稿,主应用,录音详情,transcript-export,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:321,资源原名 / SwiftGen 调用
+本地资源,import_space_file_top,导入空间文件页头标识,主应用,文件导入与上传,import-from-space,iFLYBUDS/Features/Space/Detail/Sheets/VISpaceDetailImportFileSheet.swift:54,SwiftGen 调用
+本地资源,upload_menu_add_space,添加至空间,主应用,文件导入与上传,add-to-space,iFLYBUDS/Resources/Assets/Assets.xcassets/200/FileUpload/upload_menu_add_space.imageset,仅资源目录
+本地资源,record_addTo,添加到,主应用,录音列表,add-to-space,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/record_addTo.imageset,仅资源目录
+本地资源,space_upload_from_record,从录音列表导入,主应用,文件导入与上传,import-from-recordings,iFLYBUDS/Features/Space/Detail/State/VISpaceDetailState.swift:56,资源原名 / SwiftGen 调用
+本地资源,space_shared_uploader,共享资料上传者,主应用,资料空间,shared-uploader,iFLYBUDS/Features/Home/Views/VIHomeRecordRows.swift:403,SwiftGen 调用
+本地资源,nav_message_center,消息中心入口,主应用,通用操作与导航,message-center,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Common/nav_message_center.imageset,仅资源目录
+本地资源,ic_md_keyboard_dismiss,收起键盘,主应用,Markdown编辑,keyboard-dismiss,iFLYBUDS/Features/RecordDetail/Model/Legacy/RecordSummaryEditCommand.swift:48,资源原名
+系统符号,keyboard.chevron.compact.down,键盘,,录音详情,keyboard-dismiss,iFLYBUDS/Features/RecordDetail/View/Edit/VIRecordSummaryEditView.swift:1388,系统符号的独立语义
+本地资源,icon_favor_delete,删除收藏,主应用,放松与播放,remove-favorite,iFLYBUDS/Resources/Assets/Assets.xcassets/Music/icon_favor_delete.imageset,仅资源目录
+本地资源,limit_free_card,免费用量限制,主应用,用户与模板,usage-quota,iFLYBUDS/Resources/Assets/Assets.xcassets/200/User/limit_free_card.imageset,仅资源目录
+本地资源,premium_limit,会员权益限制,主应用,通用操作与导航,usage-quota,iFLYBUDS/Features/Mine/Features/AISettings/VIAISettingsSelectionSheetView.swift:76,SwiftGen 调用
+本地资源,multi_addTo,批量添加到,主应用,录音列表,batch-add,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/multi_addTo.imageset,仅资源目录
+本地资源,recording_a2dp,媒体录音,主应用,录音中,media-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_a2dp.imageset,仅资源目录
+本地资源,recording_a2dp_picker,选择媒体录音,主应用,录音中,media-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Recording/recording_a2dp_picker.imageset,仅资源目录
+本地资源,record_type_a2dp,媒体录音类型标记,主应用,录音详情,media-record,iFLYBUDS/Core/Database/RecordModel+Property.swift:254,资源原名
+本地资源,record_type_a2dp_20,媒体录音类型标记（20规格）,主应用,录音详情,media-record,iFLYBUDS/Features/Home/VIHomePresentationExtensions.swift:106,资源原名 / SwiftGen 调用
+本地资源,icon_widget_a2dp,小组件媒体录音,主应用,桌面小组件,media-record,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Widget/icon_widget_a2dp.imageset,仅资源目录
+本地资源,recording_flash_call,闪录通话,主应用,录音中,flash-call,iFLYBUDS/Features/Recording/Flash/VIFlashRecordingState.swift:47,资源原名
+本地资源,recording_flash_mic,闪录麦克风,主应用,录音中,flash-mic,iFLYBUDS/Features/Recording/Flash/VIFlashRecordingState.swift:116,资源原名
+本地资源,icon_vitana_record,Vitana录音入口,主应用,Vitana对话,assistant-record,iFLYBUDS/Features/Vitana/Children/Scope/State/VIVitanaScopePickerAdapter.swift:317,资源原名
+本地资源,recording_option_optimization,转写优化,主应用,录音中,transcript-optimize,iFLYBUDS/Features/Recording/RecordingSession/Toolbar/VIRecordingOptionsView.swift:93,SwiftGen 调用
+本地资源,recording_phone_auth,麦克风权限弹窗图标,主应用,录音中,microphone-access,iFLYBUDS/Features/RecordDetail/View/Toolbar/VIRecordDetailToolView.swift:408,资源原名
+本地资源,icon_mine_set_record,录音设置,主应用,我的与设置,record-settings,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_set_record.imageset,仅资源目录
+本地资源,icon_mine_set_ai,AI设置,主应用,我的与设置,ai-settings,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Mine/icon_mine_set_ai.imageset,仅资源目录
+本地资源,ic_smart_title,智能标题,主应用,录音详情,smart-title,iFLYBUDS/Features/RecordDetail/View/Header/VIRecordDetailHeaderView.swift:469,SwiftGen 调用
+本地资源,upload_menu_smart_title,智能标题,主应用,文件导入与上传,smart-title,iFLYBUDS/Features/Space/Detail/Sheets/VISpaceDetailImportFileSheet.swift:75,资源原名
+H5 图形,smartTitleArtwork,智能标题,,网页与扩展,smart-title,iFLYBUDS/Features/Function/js/HtmlResource.bundle/documenttools/assets/insights-legacy-C6HxqEhD.js:1（字符偏移 389169）,功能定义
+动效标记,smart_title_dark.json,智能 · 标题 · 深色,,设备交互,smart-title,iFLYBUDS/Resources/Json/Amimation/smart_title_dark.json,功能定义
+动效标记,smart_title_light.json,智能 · 标题 · 浅色,,设备交互,smart-title,iFLYBUDS/Resources/Json/Amimation/smart_title_light.json,功能定义
+本地资源,record_aiplay,AI播放,主应用,录音详情,ai-play,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_aiplay.imageset,仅资源目录
+本地资源,record_low_quality_covert,低音质录音转换,主应用,录音详情,audio-convert,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_low_quality_covert.imageset,仅资源目录
+本地资源,record_low_quality_group,低音质录音分组,主应用,录音详情,audio-group,iFLYBUDS/Features/Home/Views/VIHomeRecordRows.swift:155,SwiftGen 调用
+本地资源,record_split_speaker,区分发言人,主应用,录音详情,split-speaker,iFLYBUDS/Features/RecordDetail/View/Content/Transcript/VIRecordDetailRoleSplitTag.swift:68,SwiftGen 调用
+代码组件,VIRecordDetailRoleSplitTag.icon,录音详情 · 图标视图,,录音详情,split-speaker,iFLYBUDS/Features/RecordDetail/View/Content/Transcript/VIRecordDetailRoleSplitTag.swift:65,组件功能
+本地资源,record_split_speaker_retry,重新区分发言人,主应用,录音详情,retry-speaker,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_split_speaker_retry.imageset,仅资源目录
+本地资源,record_language_auto_detect,自动识别语言,主应用,录音详情,language-detect,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_language_auto_detect.imageset,仅资源目录
+本地资源,icon_ai_rextract,重新提取,主应用,AI摘要、导图与待办,ai-extract,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_ai_rextract.imageset,仅资源目录
+本地资源,record_regenerate,重新生成,主应用,录音详情,regenerate,iFLYBUDS/Features/RecordDetail/Model/Legacy/DetailActionModel.swift:301,资源原名
+本地资源,vitana_regenerate,重新生成回答,主应用,Vitana对话,regenerate-reply,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_regenerate.imageset,仅资源目录
+本地资源,plans_long_audio,长音频权益,主应用,订阅权益,long-audio,iFLYBUDS/Features/Mine/Features/Subscription/Subscribe/Models/PackageSubscribeConfig.swift:128,资源原名
+H5 图形,ultraAudioDuration.png,Ultra音频时长,,网页与扩展,long-audio,iFLYBUDS/Features/Function/js/HtmlResource.bundle/offline-app-h5/img/package/ultraAudioDuration.png,功能定义
+本地资源,plans_multi_language,多语言权益,主应用,订阅权益,multi-language,iFLYBUDS/Features/Mine/Features/Subscription/Subscribe/Models/PackageSubscribeConfig.swift:130,资源原名
+本地资源,search_filter_audio,搜索筛选音频,主应用,录音列表,audio-search,iFLYBUDS/Resources/Assets/Assets.xcassets/200/RecordHome/search_filter_audio.imageset,仅资源目录
+本地资源,icon_todo_follow,跟进待办,主应用,AI摘要、导图与待办,todo-follow,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_todo_follow.imageset,仅资源目录
+本地资源,icon_follow_bar,跟进工具栏,主应用,AI摘要、导图与待办,todo-follow,iFLYBUDS/Resources/Assets/Assets.xcassets/VIAIMAI/icon_follow_bar.imageset,仅资源目录
+本地资源,vitana_voice_transfer,语音转文字,主应用,Vitana对话,voice-to-text,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Vitana/vitana_voice_transfer.imageset,仅资源目录
+本地资源,record_transfer_into,转写入口,主应用,录音详情,voice-to-text,iFLYBUDS/Resources/Assets/Assets.xcassets/200/Record/record_transfer_into.imageset,仅资源目录
+动效标记,recording_realtime_qa.json,录音实时问答,,设备交互,realtime-qa,iFLYBUDS/Resources/Json/Amimation/Vitana/recording_realtime_qa.json,功能定义
+系统符号,waveform.badge.magnifyingglass,智能采集,,聆听记忆,smart-capture,iFLYBUDS/Features/ListeningMemory/Model/VIListeningMemoryPresentation.swift:299,系统符号的独立语义
+系统符号,calendar.badge.clock,日期与日程,,聆听记忆,schedule-pause,iFLYBUDS/Features/ListeningMemory/View/VIListeningMemoryView.swift:655,系统符号的独立语义
+系统符号,ear.badge.waveform,实时翻译耳听标记,,首页与录音列表,listening-translate,iFLYBUDS/Features/Home/Store/VIEarphoneQuickControlsStore.swift:69,系统符号的独立语义
+系统符号,sparkles.tv,桌面Agent连接,,我的与设置,desktop-agent,iFLYBUDS/Features/Mine/Scene/VIMineExploreContent.swift:113,系统符号的独立语义
+系统符号,puzzlepiece.extension.fill,MCP连接,,我的与设置,mcp-connector,iFLYBUDS/Features/Mine/Scene/VIMineExploreContent.swift:115,系统符号的独立语义
+系统符号,display.and.arrow.down,显示设备或桌面端,,viaim Agent,desktop-download,iFLYBUDS/Features/Viaim/Agent/Adapter/Vitana/VIVitanaChannelTargetPicker.swift:75,系统符号的独立语义
+系统符号,button.vertical.left.press,设备按键,,我的与设置,side-button,iFLYBUDS/Features/Mine/Features/QuickCapture/Model/VIQuickCaptureGuide.swift:21,系统符号的独立语义
+系统符号,gobackward.15,后退15秒,,Vitana对话,replay-15,iFLYBUDS/Features/Vitana/Children/ChatList/Actions/VIVitanaSpeechPlaybackBar.swift:141,系统符号的独立语义
+系统符号,goforward.15,前进15秒,,Vitana对话,forward-15,iFLYBUDS/Features/Vitana/Children/ChatList/Actions/VIVitanaSpeechPlaybackBar.swift:162,系统符号的独立语义
+系统符号,play.rectangle.fill,播放,,聆听记忆 / 登录,video-player,iFLYBUDS/Features/ListeningMemory/Model/VIListeningMemoryPresentation.swift:301,系统符号的独立语义
+系统符号,music.mic,音乐,,实时活动 / 首页与录音列表,vocal-mic,Recording/EarphoneDeviceWidget.swift:599,系统符号的独立语义
+系统符号,music.microphone,音乐,,实时活动 / 首页与录音列表,vocal-mic,Recording/EarphoneDeviceWidget.swift:597,系统符号的独立语义
+系统符号,message.badge.waveform,语音消息,,实时活动 / 应用框架,voice-message,Recording/QuickCaptureWidgets.swift:94,系统符号的独立语义
+系统符号,quote.bubble.fill,引用,,登录,quote-message,iFLYBUDS/Features/Login/Views/VIWelcomeHeroView.swift:46,系统符号的独立语义
+系统符号,bell.and.waves.left.and.right,通知提醒,,耳机设备,notification-broadcast,iFLYBUDS/Features/Earphone/Settings/VIEarphoneSettingsRows.swift:515,系统符号的独立语义
+系统符号,person.3.fill,多人会议,,聆听记忆,meeting-group,iFLYBUDS/Features/ListeningMemory/Model/VIListeningMemoryPresentation.swift:53,系统符号的独立语义
+系统符号,person.crop.circle.badge.plus,用户或发言人,,录音详情,invite-member,iFLYBUDS/Features/RecordDetail/View/Content/VIRecordDetailTranscriptView.swift:866,系统符号的独立语义
+系统符号,person.crop.circle.badge.minus,用户或发言人,,首页与录音列表,remove-member,iFLYBUDS/Features/Home/Record/Support/Model/ListSwipeAction+SwiftUIPresentation.swift:111,系统符号的独立语义
+系统符号,hands.clap,鼓掌,,Voiceprint,applause,iFLYBUDS/Features/Voiceprint/VIVoiceprintEnrollmentView.swift:269,系统符号的独立语义
+系统符号,lightbulb.fill,想法或灵感,,聆听记忆 / 登录,idea,iFLYBUDS/Features/ListeningMemory/View/VIListeningMemoryView.swift:647,系统符号的独立语义
+系统符号,link.badge.plus,链接,,应用框架,insert-link,iFLYBUDS/App/VIApplication.swift:279,系统符号的独立语义
+系统符号,selection.pin.in.out,选取,,Markdown组件 / Vitana对话,text-selection,SwiftPackage/ViaimMarkdownView/Sources/Litext/TextLabelView/Menu/TextLabelMenuItem.swift:44,系统符号的独立语义
+系统符号,rectangle.on.rectangle,演示文稿,,通用界面,presentation,iFLYBUDS/UI/Base/VIFileTypeSymbol.swift:11,系统符号的独立语义
+系统符号,folder.badge.plus,文件夹或空间,,首页与录音列表 / 录音模式选择 / 资料空间 / viaim Agent,folder-create,iFLYBUDS/Features/Home/Record/Support/Model/ListSwipeAction+SwiftUIPresentation.swift:117,系统符号的独立语义
+系统符号,photo.badge.plus,照片,,录音中,image-add,iFLYBUDS/Features/Recording/RecordingSession/Toolbar/VIRecordingImageMenu.swift:45,系统符号的独立语义
+系统符号,photo.badge.arrow.down.fill,照片,,录音详情,image-download,iFLYBUDS/Features/RecordDetail/View/Export/VIRecordImageExportPreviewView.swift:82,系统符号的独立语义
+系统符号,location.magnifyingglass,定位,,viaim Agent,place-search,iFLYBUDS/Features/Viaim/Agent/View/Conversation/VIEarphoneAgentHomeView+QuickControls.swift:208,系统符号的独立语义
+系统符号,wallet.pass.fill,生活服务,,我的与设置,wallet,iFLYBUDS/Features/Mine/Scene/VIMineExploreContent.swift:116,系统符号的独立语义
+系统符号,square.stack.3d.up,快捷操作,,我的与设置,quick-actions,iFLYBUDS/Features/Mine/Features/QuickCapture/Model/VIQuickCaptureGuide.swift:23,系统符号的独立语义
+动效标记,pair_phone_black_dual.json,配对 · 手机 · 黑色 · 双设备,,设备交互,dual-pairing,iFLYBUDS/Resources/Json/Amimation/pair_phone_black_dual.json,功能定义
+动效标记,pair_right_phone_black_dual.json,配对 · 右 · 手机 · 黑色 · 双设备,,设备交互,dual-pairing,iFLYBUDS/Resources/Json/Amimation/pair_right_phone_black_dual.json,功能定义
+动效标记,rise_gesture_long_press.json,Rise · 手势 · 长 · 按压,,设备交互,gesture-long-press,iFLYBUDS/Resources/Json/Amimation/Rise/rise_gesture_long_press.json,功能定义
+动效标记,rise_case_gesture_long_press.json,Rise · 充电盒 · 手势 · 长 · 按压,,设备交互,gesture-long-press,iFLYBUDS/Resources/Json/Amimation/Rise/rise_case_gesture_long_press.json,功能定义
+动效标记,rise_case_gesture_double_press.json,Rise · 充电盒 · 手势 · 双击 · 按压,,设备交互,gesture-double-press,iFLYBUDS/Resources/Json/Amimation/Rise/rise_case_gesture_double_press.json,功能定义
+基础功能,a-arrow-down,减小字号,,通用操作,a-arrow-down,,从具体业务功能中保留的通用图形
+基础功能,a-arrow-up,增大字号,,通用操作,a-arrow-up,,从具体业务功能中保留的通用图形
+基础功能,database,数据库,,通用操作,database,,从具体业务功能中保留的通用图形
+基础功能,radar,雷达,,通用操作,radar,,从具体业务功能中保留的通用图形
+基础功能,upload,上传,,通用操作,upload,,从具体业务功能中保留的通用图形
+基础功能,users-round,成员,,通用操作,users-round,,从具体业务功能中保留的通用图形

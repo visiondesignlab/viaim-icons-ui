@@ -1,0 +1,538 @@
+{
+  "proof": [
+    {
+      "id": "light-index",
+      "q": "#query",
+      "info": {
+        "size": [
+          104,
+          70,
+          1051,
+          44
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-index",
+      "q": "#size",
+      "info": {
+        "size": [
+          1119,
+          149,
+          96,
+          32
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-index",
+      "q": "#stroke",
+      "info": {
+        "size": [
+          1223,
+          149,
+          96,
+          32
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-index",
+      "q": ".hex",
+      "info": {
+        "size": [
+          642,
+          383,
+          198,
+          32
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-index",
+      "q": "#axes input[type=text]",
+      "info": {
+        "size": [
+          786,
+          254,
+          44,
+          28
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-index",
+      "q": "#vd-color",
+      "info": {
+        "size": [
+          776.4375,
+          338,
+          127.28125,
+          32
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-studio",
+      "q": "#query",
+      "info": {
+        "size": [
+          104,
+          70,
+          1051,
+          44
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-studio",
+      "q": "#color",
+      "info": {
+        "size": [
+          1243,
+          669,
+          76,
+          30
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-studio",
+      "q": "#galleryStroke input[type=text]",
+      "info": {
+        "size": [
+          802.171875,
+          248,
+          56,
+          30
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-product-ui",
+      "q": "#query",
+      "info": {
+        "size": [
+          121,
+          176,
+          785.203125,
+          44
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-docs",
+      "q": "#guide-search",
+      "info": {
+        "size": [
+          108,
+          84,
+          210,
+          38
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-corner-lab",
+      "q": "#base-val",
+      "info": {
+        "size": [
+          764,
+          146,
+          44,
+          28
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-corner-lab",
+      "q": "#line-width-value",
+      "info": {
+        "size": [
+          1253,
+          146,
+          44,
+          28
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "light-corner-lab",
+      "q": "#angle-val",
+      "info": {
+        "size": [
+          800,
+          700,
+          44,
+          28
+        ],
+        "border": "1px",
+        "color": "rgb(105, 105, 105)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-index",
+      "q": "#query",
+      "info": {
+        "size": [
+          104,
+          70,
+          1051,
+          44
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-index",
+      "q": "#size",
+      "info": {
+        "size": [
+          1119,
+          149,
+          96,
+          32
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-index",
+      "q": "#stroke",
+      "info": {
+        "size": [
+          1223,
+          149,
+          96,
+          32
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-index",
+      "q": ".hex",
+      "info": {
+        "size": [
+          642,
+          383,
+          198,
+          32
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-index",
+      "q": "#axes input[type=text]",
+      "info": {
+        "size": [
+          786,
+          254,
+          44,
+          28
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-index",
+      "q": "#vd-color",
+      "info": {
+        "size": [
+          776.4375,
+          338,
+          127.28125,
+          32
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-studio",
+      "q": "#query",
+      "info": {
+        "size": [
+          104,
+          70,
+          1051,
+          44
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-studio",
+      "q": "#color",
+      "info": {
+        "size": [
+          1243,
+          669,
+          76,
+          30
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-studio",
+      "q": "#galleryStroke input[type=text]",
+      "info": {
+        "size": [
+          802.171875,
+          248,
+          56,
+          30
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-product-ui",
+      "q": "#query",
+      "info": {
+        "size": [
+          121,
+          176,
+          785.203125,
+          44
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-docs",
+      "q": "#guide-search",
+      "info": {
+        "size": [
+          108,
+          84,
+          210,
+          38
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-corner-lab",
+      "q": "#base-val",
+      "info": {
+        "size": [
+          764,
+          146,
+          44,
+          28
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-corner-lab",
+      "q": "#line-width-value",
+      "info": {
+        "size": [
+          1253,
+          146,
+          44,
+          28
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    },
+    {
+      "id": "dark-corner-lab",
+      "q": "#angle-val",
+      "info": {
+        "size": [
+          800,
+          700,
+          44,
+          28
+        ],
+        "border": "1px",
+        "color": "rgb(173, 173, 173)",
+        "outline": "none",
+        "outer": "none",
+        "shadow": "none",
+        "neutral": true,
+        "uniform": true
+      }
+    }
+  ],
+  "bad": [],
+  "errors": []
+}

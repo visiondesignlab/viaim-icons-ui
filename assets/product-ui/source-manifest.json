@@ -1,0 +1,949 @@
+{
+  "snapshotAt": "2026-12-29T19:02:18+08:00",
+  "repository": "visiondesignlab/vision-lib",
+  "branch": "codex/product-ui-device-variants",
+  "head": "bce9f59a9f9944285fbe40fb717f9a2ce8fa53d7",
+  "workingTreeUncommitted": true,
+  "figmaUrl": "https://www.figma.com/design/gIHJx0UvWxZKts73RNaZ9Q?node-id=333-307",
+  "sourceCommit": "bbd2b3a16dd0aa621bdaa0292571b26df01bd576",
+  "defaultVariantId": "air-portrait",
+  "coordinateSystem": "bounds are logical [x,y,width,height] relative to screen origin; not PNG pixel dimensions",
+  "mockupVariants": [
+    {
+      "id": "air-portrait",
+      "deviceId": "iphone-air",
+      "deviceLabel": "iPhone Air",
+      "colorId": "space-black",
+      "colorLabel": "Space Black",
+      "viewId": "portrait",
+      "viewLabel": "竖屏",
+      "screen": {
+        "width": 420,
+        "height": 912,
+        "radii": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "figmaNode": "206:20"
+      },
+      "frame": {
+        "src": "assets/mockup/iphone-air.png",
+        "bounds": [
+          -20,
+          -24,
+          460,
+          960
+        ],
+        "figmaNode": "206:26",
+        "sha256": "ead07eae45490fd6ab268cb9d831bd21eb532668323660be94eda26ef5896044"
+      },
+      "shadow": {
+        "src": "assets/mockup/shadow.svg",
+        "bounds": [
+          -2,
+          900,
+          424,
+          47
+        ],
+        "figmaNode": "333:17",
+        "sha256": "d6726b0a08550bcd4593453d4c20ae4a93a3d0a0012cdb07371a07b0e3c0e467"
+      },
+      "layoutId": "native-air-portrait",
+      "simulated": false,
+      "figmaNode": "206:35"
+    },
+    {
+      "id": "air-landscape",
+      "deviceId": "iphone-air",
+      "deviceLabel": "iPhone Air",
+      "colorId": "space-black",
+      "colorLabel": "Space Black",
+      "viewId": "landscape",
+      "viewLabel": "横屏",
+      "screen": {
+        "width": 912,
+        "height": 420,
+        "radii": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "figmaNode": "333:25"
+      },
+      "frame": {
+        "src": "assets/devices/air-landscape.png",
+        "bounds": [
+          -24,
+          -20,
+          960,
+          460
+        ],
+        "figmaNode": "333:4",
+        "sha256": "e6f602d8da987dcb2c14423f92db886017660731f61c3f892b590cbc196705c4"
+      },
+      "shadow": null,
+      "layoutId": "phone-landscape",
+      "simulated": true,
+      "figmaNode": "333:3"
+    },
+    {
+      "id": "ipad-landscape",
+      "deviceId": "ipad-air-13",
+      "deviceLabel": "iPad Air 13″ (M4)",
+      "colorId": "space-gray",
+      "colorLabel": "Space Gray",
+      "viewId": "landscape",
+      "viewLabel": "横屏",
+      "screen": {
+        "width": 1366,
+        "height": 1024,
+        "radii": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "figmaNode": "333:98"
+      },
+      "frame": {
+        "src": "assets/devices/ipad-landscape.png",
+        "bounds": [
+          -62,
+          -63,
+          1490,
+          1150
+        ],
+        "figmaNode": "333:62",
+        "sha256": "c16132ba4f57bbbbd7aec5909d76cfa38e80e3b647eb9a6accd3eda257ee9674"
+      },
+      "shadow": {
+        "src": "assets/devices/ipad-landscape-shadow-isolated.png",
+        "bounds": [
+          -64,
+          1046,
+          1504,
+          49
+        ],
+        "figmaNode": "333:102",
+        "sha256": "5a6c47092130995225da50615161e621bb7b424cd1bbf9be0c0873d171b2d218",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "ipad-landscape",
+      "simulated": true,
+      "figmaNode": "333:60"
+    },
+    {
+      "id": "ipad-portrait",
+      "deviceId": "ipad-air-13",
+      "deviceLabel": "iPad Air 13″ (M4)",
+      "colorId": "space-gray",
+      "colorLabel": "Space Gray",
+      "viewId": "portrait",
+      "viewLabel": "竖屏",
+      "screen": {
+        "width": 1024,
+        "height": 1366,
+        "radii": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "figmaNode": "333:99"
+      },
+      "frame": {
+        "src": "assets/devices/ipad-portrait.png",
+        "bounds": [
+          -63,
+          -62,
+          1150,
+          1490
+        ],
+        "figmaNode": "333:65",
+        "sha256": "cd36878e04510bd31074e28fe4a3647797360622e220d85380fc6275e7b3e37f"
+      },
+      "shadow": {
+        "src": "assets/devices/ipad-portrait-shadow-isolated.png",
+        "bounds": [
+          -62,
+          1386,
+          1149,
+          49
+        ],
+        "figmaNode": "333:105",
+        "sha256": "519ebd280f18dafb62349410f90514488b6751791053cbaef8e3b1be52978ea9",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "ipad-portrait",
+      "simulated": true,
+      "figmaNode": "333:63"
+    },
+    {
+      "id": "duo-white-inner-landscape",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "white",
+      "colorLabel": "Star White",
+      "viewId": "inner-landscape",
+      "viewLabel": "内屏展开 · 横屏",
+      "screen": {
+        "width": 951,
+        "height": 678,
+        "radii": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "figmaNode": "333:165"
+      },
+      "frame": {
+        "src": "assets/devices/duo-white-inner-landscape.png",
+        "bounds": [
+          -39.99609375,
+          -40,
+          1031,
+          749
+        ],
+        "figmaNode": "333:138",
+        "sha256": "7a5eb3f52238b68d53d887bd77667a21374cf781b7d18baebb3f69436fca65c0"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-inner-landscape-shadow-isolated.png",
+        "bounds": [
+          -28,
+          663,
+          1007,
+          47
+        ],
+        "figmaNode": "333:178",
+        "sha256": "c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-inner-landscape",
+      "simulated": true,
+      "figmaNode": "333:137"
+    },
+    {
+      "id": "duo-white-outer-landscape",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "white",
+      "colorLabel": "Star White",
+      "viewId": "outer-landscape",
+      "viewLabel": "外屏合起 · 横屏",
+      "screen": {
+        "width": 678,
+        "height": 466,
+        "radii": [
+          32,
+          32,
+          0,
+          0
+        ],
+        "figmaNode": "333:169"
+      },
+      "frame": {
+        "src": "assets/devices/duo-white-outer-landscape.png",
+        "bounds": [
+          -26.66796875,
+          -29.333251953125,
+          731.3333129882812,
+          524.666748046875
+        ],
+        "figmaNode": "333:140",
+        "sha256": "6ba70263a6675810f196722a1f878695f1ca651b6e35e55549bb9736d8eaddda"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-outer-landscape-shadow-isolated.png",
+        "bounds": [
+          -43,
+          465,
+          764,
+          47
+        ],
+        "figmaNode": "333:186",
+        "sha256": "2af80095c9957bc159261fd00c9c3b222c021e15200121c1272a1f0ed3645f2e",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-outer-landscape",
+      "simulated": true,
+      "figmaNode": "333:139"
+    },
+    {
+      "id": "duo-white-outer-portrait",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "white",
+      "colorLabel": "Star White",
+      "viewId": "outer-portrait",
+      "viewLabel": "外屏合起 · 竖屏",
+      "screen": {
+        "width": 466,
+        "height": 678,
+        "radii": [
+          0,
+          32,
+          32,
+          0
+        ],
+        "figmaNode": "333:163"
+      },
+      "frame": {
+        "src": "assets/devices/duo-white-outer-portrait.png",
+        "bounds": [
+          -29.335914611816406,
+          -26.666698455810547,
+          524.6666259765625,
+          731.3333129882812
+        ],
+        "figmaNode": "333:142",
+        "sha256": "1129243087c318fdb993ee64fe1e0df6db27b33d1d8176cd9f4be59a88925145"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-outer-portrait-shadow-isolated.png",
+        "bounds": [
+          -42,
+          666,
+          521,
+          47
+        ],
+        "figmaNode": "333:194",
+        "sha256": "bd068c3b17fd4babdf139eaf7a790dc46d56dd7f401a14489bc0ff0602dff64a",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-outer-portrait",
+      "simulated": true,
+      "figmaNode": "333:141"
+    },
+    {
+      "id": "duo-white-inner-portrait",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "white",
+      "colorLabel": "Star White",
+      "viewId": "inner-portrait",
+      "viewLabel": "内屏展开 · 竖屏",
+      "screen": {
+        "width": 669,
+        "height": 951,
+        "radii": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "figmaNode": "333:167"
+      },
+      "frame": {
+        "src": "assets/devices/duo-white-inner-portrait.png",
+        "bounds": [
+          -40,
+          -40,
+          749,
+          1031
+        ],
+        "figmaNode": "333:144",
+        "sha256": "fb37b8002e055fd10b397bc3b0cd96ab79ad75cf643f50e1839e3c59d8f33714"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-inner-portrait-shadow-isolated.png",
+        "bounds": [
+          -29,
+          945,
+          728,
+          47
+        ],
+        "figmaNode": "333:182",
+        "sha256": "91af35a123e3deaa1e54300cffe83d8c9a09af306a35a98f2683bc8c46b1de9c",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-inner-portrait",
+      "simulated": true,
+      "figmaNode": "333:143"
+    },
+    {
+      "id": "duo-white-outer-open",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "white",
+      "colorLabel": "Star White",
+      "viewId": "outer-open",
+      "viewLabel": "外屏展开",
+      "screen": {
+        "width": 466,
+        "height": 678,
+        "radii": [
+          0,
+          32,
+          32,
+          0
+        ],
+        "figmaNode": "333:160"
+      },
+      "frame": {
+        "src": "assets/devices/duo-white-outer-open.png",
+        "bounds": [
+          -523.33203125,
+          -26.666616439819336,
+          1018.6666259765625,
+          731.33349609375
+        ],
+        "figmaNode": "333:146",
+        "sha256": "cbf14a704d7356d398390127e4b3c8081f22b5306640f980bd25b24c6629c5ff"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-outer-open-shadow-isolated.png",
+        "bounds": [
+          -520,
+          667,
+          1007,
+          47
+        ],
+        "figmaNode": "333:175",
+        "sha256": "c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-outer-portrait",
+      "simulated": true,
+      "figmaNode": "333:145"
+    },
+    {
+      "id": "duo-night-inner-landscape",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "night",
+      "colorLabel": "Night Sky",
+      "viewId": "inner-landscape",
+      "viewLabel": "内屏展开 · 横屏",
+      "screen": {
+        "width": 951,
+        "height": 678,
+        "radii": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "figmaNode": "333:269"
+      },
+      "frame": {
+        "src": "assets/devices/duo-night-inner-landscape.png",
+        "bounds": [
+          -39.99609375,
+          -40,
+          1031,
+          749
+        ],
+        "figmaNode": "333:270",
+        "sha256": "bd684d4cd2b68756ca008c158b9c0cbfeeb134bf3b5e481b3d0dd02d783211f1"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-inner-landscape-shadow-isolated.png",
+        "bounds": [
+          -28,
+          663,
+          1007,
+          47
+        ],
+        "figmaNode": "333:268",
+        "sha256": "c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-inner-landscape",
+      "simulated": true,
+      "figmaNode": "333:267"
+    },
+    {
+      "id": "duo-night-outer-landscape",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "night",
+      "colorLabel": "Night Sky",
+      "viewId": "outer-landscape",
+      "viewLabel": "外屏合起 · 横屏",
+      "screen": {
+        "width": 678,
+        "height": 466,
+        "radii": [
+          32,
+          32,
+          0,
+          0
+        ],
+        "figmaNode": "333:273"
+      },
+      "frame": {
+        "src": "assets/devices/duo-night-outer-landscape.png",
+        "bounds": [
+          -26.66796875,
+          -29.333251953125,
+          731.3333129882812,
+          524.666748046875
+        ],
+        "figmaNode": "333:274",
+        "sha256": "6b6072d9076ccd2e8c66835b1a92d8b2e72293caf4b3d18b81db868557f10eb2"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-outer-landscape-shadow-isolated.png",
+        "bounds": [
+          -43,
+          465,
+          764,
+          47
+        ],
+        "figmaNode": "333:272",
+        "sha256": "2af80095c9957bc159261fd00c9c3b222c021e15200121c1272a1f0ed3645f2e",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-outer-landscape",
+      "simulated": true,
+      "figmaNode": "333:271"
+    },
+    {
+      "id": "duo-night-outer-portrait",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "night",
+      "colorLabel": "Night Sky",
+      "viewId": "outer-portrait",
+      "viewLabel": "外屏合起 · 竖屏",
+      "screen": {
+        "width": 466,
+        "height": 678,
+        "radii": [
+          0,
+          32,
+          32,
+          0
+        ],
+        "figmaNode": "333:277"
+      },
+      "frame": {
+        "src": "assets/devices/duo-night-outer-portrait.png",
+        "bounds": [
+          -29.335914611816406,
+          -26.666698455810547,
+          524.6666259765625,
+          731.3333129882812
+        ],
+        "figmaNode": "333:278",
+        "sha256": "f972a6062a0ca2bef2186d61366beaf746a7725a34a4bfa1dabc4410d7c0dbdf"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-outer-portrait-shadow-isolated.png",
+        "bounds": [
+          -42,
+          666,
+          521,
+          47
+        ],
+        "figmaNode": "333:276",
+        "sha256": "bd068c3b17fd4babdf139eaf7a790dc46d56dd7f401a14489bc0ff0602dff64a",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-outer-portrait",
+      "simulated": true,
+      "figmaNode": "333:275"
+    },
+    {
+      "id": "duo-night-inner-portrait",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "night",
+      "colorLabel": "Night Sky",
+      "viewId": "inner-portrait",
+      "viewLabel": "内屏展开 · 竖屏",
+      "screen": {
+        "width": 669,
+        "height": 951,
+        "radii": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "figmaNode": "333:281"
+      },
+      "frame": {
+        "src": "assets/devices/duo-night-inner-portrait.png",
+        "bounds": [
+          -40,
+          -40,
+          749,
+          1031
+        ],
+        "figmaNode": "333:282",
+        "sha256": "1c7d543f4eb14730580a0321476d3cfed7b28d5f1b4f46507e3867f70537cb5e"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-inner-portrait-shadow-isolated.png",
+        "bounds": [
+          -29,
+          945,
+          728,
+          47
+        ],
+        "figmaNode": "333:280",
+        "sha256": "91af35a123e3deaa1e54300cffe83d8c9a09af306a35a98f2683bc8c46b1de9c",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-inner-portrait",
+      "simulated": true,
+      "figmaNode": "333:279"
+    },
+    {
+      "id": "duo-night-outer-open",
+      "deviceId": "iphone-duo",
+      "deviceLabel": "iPhone Duo",
+      "colorId": "night",
+      "colorLabel": "Night Sky",
+      "viewId": "outer-open",
+      "viewLabel": "外屏展开",
+      "screen": {
+        "width": 466,
+        "height": 678,
+        "radii": [
+          0,
+          32,
+          32,
+          0
+        ],
+        "figmaNode": "333:285"
+      },
+      "frame": {
+        "src": "assets/devices/duo-night-outer-open.png",
+        "bounds": [
+          -523.33203125,
+          -26.666616439819336,
+          1018.6666259765625,
+          731.33349609375
+        ],
+        "figmaNode": "333:286",
+        "sha256": "a0ef51e2402154e73b154ee2c99e7d02528a6034d949a28c7be11c4fcc09b538"
+      },
+      "shadow": {
+        "src": "assets/devices/duo-outer-open-shadow-isolated.png",
+        "bounds": [
+          -520,
+          667,
+          1007,
+          47
+        ],
+        "figmaNode": "333:284",
+        "sha256": "c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "duo-outer-portrait",
+      "simulated": true,
+      "figmaNode": "333:283"
+    },
+    {
+      "id": "macbook",
+      "deviceId": "macbook-pro",
+      "deviceLabel": "MacBook Pro 14″ (M5)",
+      "colorId": "space-black",
+      "colorLabel": "Space Black",
+      "viewId": "landscape",
+      "viewLabel": "横屏",
+      "screen": {
+        "width": 1512,
+        "height": 983,
+        "radii": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "figmaNode": "333:171"
+      },
+      "frame": {
+        "src": "assets/devices/macbook.png",
+        "bounds": [
+          -209,
+          -143.75,
+          1930,
+          1270
+        ],
+        "figmaNode": "333:148",
+        "sha256": "1863c54dd9464f198ca5b83ff8c3d7b0168cebf8d7028d92b5e6d7d2298c6d57"
+      },
+      "shadow": {
+        "src": "assets/devices/macbook-shadow-isolated.png",
+        "bounds": [
+          -231,
+          1095,
+          1974,
+          47
+        ],
+        "figmaNode": "333:215",
+        "sha256": "ecc5f91c5d0bbe959dff82a1e1ff59d6551ab297c971519d20522dca89f06749",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "macbook",
+      "simulated": true,
+      "figmaNode": "333:147"
+    },
+    {
+      "id": "pixel-10-portrait",
+      "deviceId": "google-pixel-10",
+      "deviceLabel": "Google Pixel 10",
+      "platform": "android",
+      "colorId": "figma-original",
+      "colorLabel": "源文件配色",
+      "viewId": "portrait",
+      "viewLabel": "竖屏",
+      "screen": {
+        "width": 434,
+        "height": 976,
+        "radii": [
+          48,
+          48,
+          48,
+          48
+        ],
+        "figmaNode": "333:1586"
+      },
+      "frame": {
+        "src": "assets/devices/pixel-10.png",
+        "bounds": [
+          -24,
+          -24.97161865234375,
+          485,
+          1025
+        ],
+        "figmaNode": "333:2182",
+        "sha256": "e98430cbea19b366f3700c3fd4ae8d68f8c5c144fb4b17dbfa06e049b7e9c0e0"
+      },
+      "shadow": {
+        "src": "assets/devices/pixel-10-shadow-isolated.png",
+        "bounds": [
+          -29,
+          970,
+          492,
+          47
+        ],
+        "figmaNode": "333:2191",
+        "sha256": "31aacdd2265c0c7beee56371dc70440f67fa69681adaf95c6f3cc3cbf1793f5b",
+        "export": {
+          "contentsOnly": true,
+          "scale": 1
+        }
+      },
+      "layoutId": "pixel-10-portrait",
+      "simulated": true,
+      "figmaNode": "333:1584"
+    },
+    {
+      "id": "pixel-10-landscape",
+      "deviceId": "google-pixel-10",
+      "deviceLabel": "Google Pixel 10",
+      "platform": "android",
+      "colorId": "figma-original",
+      "colorLabel": "源文件配色",
+      "viewId": "landscape",
+      "viewLabel": "横屏",
+      "screen": {
+        "width": 976,
+        "height": 434,
+        "radii": [
+          48,
+          48,
+          48,
+          48
+        ],
+        "figmaNode": "333:1674"
+      },
+      "frame": {
+        "src": "assets/devices/pixel-10.png",
+        "bounds": [
+          -25,
+          -27,
+          1025,
+          485
+        ],
+        "figmaNode": "333:2187",
+        "sha256": "e98430cbea19b366f3700c3fd4ae8d68f8c5c144fb4b17dbfa06e049b7e9c0e0",
+        "rotation": -90
+      },
+      "shadow": null,
+      "layoutId": "pixel-10-landscape",
+      "simulated": true,
+      "figmaNode": "333:1673"
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/mockup/iphone-air.png",
+      "bytes": 317838,
+      "sha256": "ead07eae45490fd6ab268cb9d831bd21eb532668323660be94eda26ef5896044"
+    },
+    {
+      "path": "assets/mockup/shadow.svg",
+      "bytes": 1663,
+      "sha256": "d6726b0a08550bcd4593453d4c20ae4a93a3d0a0012cdb07371a07b0e3c0e467"
+    },
+    {
+      "path": "assets/devices/air-landscape.png",
+      "bytes": 283645,
+      "sha256": "e6f602d8da987dcb2c14423f92db886017660731f61c3f892b590cbc196705c4"
+    },
+    {
+      "path": "assets/devices/ipad-landscape.png",
+      "bytes": 247837,
+      "sha256": "c16132ba4f57bbbbd7aec5909d76cfa38e80e3b647eb9a6accd3eda257ee9674"
+    },
+    {
+      "path": "assets/devices/ipad-landscape-shadow-isolated.png",
+      "bytes": 10067,
+      "sha256": "5a6c47092130995225da50615161e621bb7b424cd1bbf9be0c0873d171b2d218"
+    },
+    {
+      "path": "assets/devices/ipad-portrait.png",
+      "bytes": 266198,
+      "sha256": "cd36878e04510bd31074e28fe4a3647797360622e220d85380fc6275e7b3e37f"
+    },
+    {
+      "path": "assets/devices/ipad-portrait-shadow-isolated.png",
+      "bytes": 9612,
+      "sha256": "519ebd280f18dafb62349410f90514488b6751791053cbaef8e3b1be52978ea9"
+    },
+    {
+      "path": "assets/devices/duo-white-inner-landscape.png",
+      "bytes": 793171,
+      "sha256": "7a5eb3f52238b68d53d887bd77667a21374cf781b7d18baebb3f69436fca65c0"
+    },
+    {
+      "path": "assets/devices/duo-inner-landscape-shadow-isolated.png",
+      "bytes": 8166,
+      "sha256": "c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601"
+    },
+    {
+      "path": "assets/devices/duo-white-outer-landscape.png",
+      "bytes": 393100,
+      "sha256": "6ba70263a6675810f196722a1f878695f1ca651b6e35e55549bb9736d8eaddda"
+    },
+    {
+      "path": "assets/devices/duo-outer-landscape-shadow-isolated.png",
+      "bytes": 7600,
+      "sha256": "2af80095c9957bc159261fd00c9c3b222c021e15200121c1272a1f0ed3645f2e"
+    },
+    {
+      "path": "assets/devices/duo-white-outer-portrait.png",
+      "bytes": 474016,
+      "sha256": "1129243087c318fdb993ee64fe1e0df6db27b33d1d8176cd9f4be59a88925145"
+    },
+    {
+      "path": "assets/devices/duo-outer-portrait-shadow-isolated.png",
+      "bytes": 6770,
+      "sha256": "bd068c3b17fd4babdf139eaf7a790dc46d56dd7f401a14489bc0ff0602dff64a"
+    },
+    {
+      "path": "assets/devices/duo-white-inner-portrait.png",
+      "bytes": 821716,
+      "sha256": "fb37b8002e055fd10b397bc3b0cd96ab79ad75cf643f50e1839e3c59d8f33714"
+    },
+    {
+      "path": "assets/devices/duo-inner-portrait-shadow-isolated.png",
+      "bytes": 7419,
+      "sha256": "91af35a123e3deaa1e54300cffe83d8c9a09af306a35a98f2683bc8c46b1de9c"
+    },
+    {
+      "path": "assets/devices/duo-white-outer-open.png",
+      "bytes": 4155226,
+      "sha256": "cbf14a704d7356d398390127e4b3c8081f22b5306640f980bd25b24c6629c5ff"
+    },
+    {
+      "path": "assets/devices/duo-outer-open-shadow-isolated.png",
+      "bytes": 8166,
+      "sha256": "c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601"
+    },
+    {
+      "path": "assets/devices/duo-night-inner-landscape.png",
+      "bytes": 795922,
+      "sha256": "bd684d4cd2b68756ca008c158b9c0cbfeeb134bf3b5e481b3d0dd02d783211f1"
+    },
+    {
+      "path": "assets/devices/duo-night-outer-landscape.png",
+      "bytes": 380872,
+      "sha256": "6b6072d9076ccd2e8c66835b1a92d8b2e72293caf4b3d18b81db868557f10eb2"
+    },
+    {
+      "path": "assets/devices/duo-night-outer-portrait.png",
+      "bytes": 457010,
+      "sha256": "f972a6062a0ca2bef2186d61366beaf746a7725a34a4bfa1dabc4410d7c0dbdf"
+    },
+    {
+      "path": "assets/devices/duo-night-inner-portrait.png",
+      "bytes": 821757,
+      "sha256": "1c7d543f4eb14730580a0321476d3cfed7b28d5f1b4f46507e3867f70537cb5e"
+    },
+    {
+      "path": "assets/devices/duo-night-outer-open.png",
+      "bytes": 4582713,
+      "sha256": "a0ef51e2402154e73b154ee2c99e7d02528a6034d949a28c7be11c4fcc09b538"
+    },
+    {
+      "path": "assets/devices/macbook.png",
+      "bytes": 843916,
+      "sha256": "1863c54dd9464f198ca5b83ff8c3d7b0168cebf8d7028d92b5e6d7d2298c6d57"
+    },
+    {
+      "path": "assets/devices/macbook-shadow-isolated.png",
+      "bytes": 11285,
+      "sha256": "ecc5f91c5d0bbe959dff82a1e1ff59d6551ab297c971519d20522dca89f06749"
+    },
+    {
+      "path": "assets/devices/pixel-10.png",
+      "bytes": 818274,
+      "sha256": "e98430cbea19b366f3700c3fd4ae8d68f8c5c144fb4b17dbfa06e049b7e9c0e0"
+    },
+    {
+      "path": "assets/devices/pixel-10-shadow-isolated.png",
+      "bytes": 6404,
+      "sha256": "31aacdd2265c0c7beee56371dc70440f67fa69681adaf95c6f3cc3cbf1793f5b"
+    }
+  ]
+}

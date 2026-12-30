@@ -1,0 +1,67 @@
+# 组件及其预览图形；资源和系统符号引用在构建时从同提交 Swift 片段补入。
+WatchRecordingComplication.statusIcon record+filled pause+filled mic+filled
+VIMainTabRootView.createActionIcon circle-plus
+VIMainTabSidebarBadgeView number-1 number-2 number-3
+VIFlashRecordingIndicator flash-record+dot
+VIEarphoneFindDeviceCard.actionIcon navigation volume-2
+VIEarphoneFindConnectionBadge earbud-left earbud-right device-case earbud-left+off earbud-right+off device-case+off
+VIEarphoneFindMapMarkerView earbuds+pin device-case+pin
+VIEarphoneFindEarphoneMapMarker earbuds+pin
+VIEarphoneFindCaseMapMarker device-case+pin
+VIEarphoneSettingsRows.actionIcon settings
+VIEarphoneSettingsRows.statusIcon bluetooth-searching bluetooth-connected bluetooth-off
+VIEarphoneSettingsScanningIcon rotate-cw+ring
+VIEarphoneBluetoothManagerView.terminalIcon laptop smartphone tablet
+VIEarphoneEarplugFitTestingView.directionIcon channel-left channel-right
+VIEarphoneNoiseControlSheetView.radioIcon circle circle-dot
+VIListSwipeActionIcon trash folder-plus export
+VIHomeNavigationMessageIcon mail mail-unread
+VIHomeRecordImageThumbnail.failureIcon image-off
+VIHomeRecordRows.statusIcon sync sync+alert history
+VIHomeRecordRows.syncIcon sync sync+alert history
+VIHomeBadge timer+low audio-waveform+off audio-lines+low
+VIHomeRecordSlideSelectionIndicator circle circle-check
+VIHomeSelectionIndicator square checkbox
+VIHomeModeCountBadge number-1 number-2 number-3
+VIHomeWaterfallRecordCard.statusIcon sync sync+alert history
+VIHomeWaterfallRecordCard.syncIcon sync sync+alert history
+VIRecordSyncStatusIcon sync sync+alert history
+VIListeningStatusPixels listen-pixels
+LoginHomeView.icon smartphone mail
+LoginCheckboxIcon square checkbox
+VIAddressEmptyIllustration map-pin+empty
+VIAddressRowView.icon map-pin
+VIMessageCenterView.notificationIcon bell
+VIBillingDetailView.channelIcon gift-card
+VIBillingPaymentRecordCardView.channelIcon gift-card
+VITemplateSupportViews.iconView-L127 file-text
+VITemplateSupportViews.iconView-L486 file-text
+VITemplateSelectionIcon file-text file-check
+VIOnboardingMusicControl.musicIcon music music-off
+VIWelcomeAssistantOutline assistant
+VIWelcomeFolderLight folder-open
+VIRecordDetailRoleSplitTag.icon speaker-identify+split loader-circle circle-check
+VITranscriptMarkBadge bookmark+filled
+VIAudioSegmentTypeMarkerView time-marker call-record field-record
+VIRecordDetailHeaderView.speakerIcon speaker-identify
+VIRecordDetailMarkButton time-marker
+VISpaceProjectContentView.projectIcon record-space
+VISpaceDetailUploadSheet.uploadIcon cloud-upload cloud-x
+VISpaceIconOption folder-bookmark inbox archive notebook folders+star save memory-stick server book folder-open briefcase folder library disc shopping-bag
+VISpaceSelectableRow.selectionIcon circle circle-check+filled
+VIVitanaGatewayChannelTitle.inputAgentIcon assistant
+VIEarphoneAgentDutyBadge assistant+dot assistant+clock
+VIEarphoneAgentDeviceSettingsPullIndicator link-2
+VICallRecordingActiveIcon call-record
+VIAgentProcessIndicatorView terminal circle-x circle-check
+VIAssistantActivityOrb orb orb+listen orb+think orb+speak orb+wait
+VIVitanaContinuationBranch git-branch
+VIVitanaReferencedRecordCard.sourceIcon call-record volume-2 messages-square ear audio-waveform
+VIVitanaRecordReferenceIcon call-record volume-2 messages-square ear audio-waveform
+VIVitanaTextFeedbackDialogView.checkboxIcon square checkbox
+VIVitanaArtifactTypeIcon file-audio file-text file-image file-spreadsheet
+VIVitanaScopePickerRow.iconView globe record-space tag
+VIVitanaScopePickerRow.selectionIcon circle user-check
+VICommonAlertView.topIcon triangle-alert info
+VIFileTypeSymbol file file-audio file-text file-image file-type file-spreadsheet code
+VIEmptyView.iconView inbox file+empty

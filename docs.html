@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN" data-starting>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>文档 · viaim Design</title>
+<link rel="icon" type="image/svg+xml" href="svg/viaim-symbol.svg">
+<script>try{document.documentElement.classList.toggle('dark',localStorage.getItem('viaim:theme')==='dark')}catch{}</script>
+<link rel="stylesheet" href="vendor/geist/latin.css">
+<link rel="stylesheet" href="site.css?v=product-1">
+<link rel="stylesheet" data-view-style href="docs.css?v=product-1">
+</head>
+<body data-page="docs">
+<header class="mast"><div class="frame" id="top"></div></header>
+<div id="bubble" hidden></div><div id="toast" role="status"></div>
+<main class="frame" id="guide">
+  <aside class="guide-index">
+    <div class="guide-tools">
+      <button class="plain" id="guide-toggle" aria-controls="chapters" aria-expanded="false">目录</button>
+      <label class="query-box"><input type="text" id="guide-search" autocomplete="off" placeholder="搜索文档" aria-label="搜索文档"><kbd>/</kbd><button id="guide-reset" aria-label="清空搜索" hidden></button></label>
+    </div>
+    <nav id="chapters" aria-label="文档章节"></nav>
+    <p id="guide-empty" role="status" hidden>没有匹配的章节</p>
+  </aside>
+  <article class="guide-article">
+    <div class="guide-crumb"><span>文档</span><span id="guide-group"></span></div>
+    <section data-group="入门" id="start">
+      <h1>快速开始</h1>
+      <p>在 viaim Design 里，你可以查找和导出图标、调整圆角，也可以给产品截图套上机模。先用「耳机闪录」试一次。</p>
+      <div class="guide-sample">
+        <div class="sample-preview" id="sample-icons" aria-label="耳机闪录尺寸预览"></div>
+        <div class="sample-tools">
+          <div class="segment" role="group" aria-label="示例样式"><button data-look="line">线性</button><button data-look="bulk">双色</button><button data-look="layered">分层</button></div>
+          <button class="plain" id="copy-sample">复制 SVG</button>
+        </div>
+      </div>
+      <h2 id="find">找到图标</h2>
+      <p>打开<a href="index.html">图标库</a>，按 <kbd>/</kbd> 聚焦搜索框。输入「闪录」或 <code>flash-record</code>，点击图标打开详情。在左侧按场景浏览时，可以先展开「图标合集」。</p>
+      <h2 id="adjust">调整样式和尺寸</h2>
+      <p>工具栏提供线性、双色和分层三种样式。做移动端工具栏时，可以先设为 <strong>24 px</strong>，将线性描边调至 <strong>2 px</strong>，再按真实显示尺寸检查留白和细节。</p>
+      <h2 id="use">放进项目</h2>
+      <p>点击示例的「复制 SVG」会得到当前样式的 24 px 图标。在图标详情里也可以单独下载文件，或复制 React、Vue 等框架的用法。</p>
+      <p>如果使用本地 SVG 文件，把它放在项目的 <code>icons</code> 目录中，用图片标签引入。</p>
+      <div class="guide-code"><pre><code>&lt;img src="./icons/flash-record.svg"
+     width="24" height="24" alt="耳机闪录"&gt;</code></pre></div>
+      <a class="guide-action" href="svg/business-line/flash-record.svg" download>下载示例 SVG</a>
+    </section>
+    <section data-group="图标" id="browse" hidden>
+      <h1>搜索与收藏</h1>
+      <p>用关键词找一个图标，或从合集里挑出同一组操作。收藏可以跨分类保留。</p>
+      <h2 id="queries">搜索全库</h2>
+      <p>在<a href="index.html">图标</a>中按 <kbd>/</kbd>，输入中文名、英文 ID、用途或原资源名。例如「通话录音」和 <code>call-record</code> 会找到同一个图标。搜索会覆盖所有分类，清空搜索词后回到原分类。</p>
+      <h2 id="sets">按场景浏览</h2>
+      <p>「viaim 业务」包含耳机、会议、翻译等产品功能。选择「图标合集」可以按任务找出搭配使用的业务图标和通用图标。手机端从底部打开分类。</p>
+      <h2 id="bookmarks">收藏与多选</h2>
+      <p>点击图标角上的书签即可收藏，黄色表示已收藏。要连续挑选多个图标，在结果区点「多选」，选完点「完成」。从顶部「收藏」可在「图标」和「产品界面」两类之间切换。</p>
+      <p>右上角下载当前搜索或筛选结果，底部下载栏打包已收藏的图标。收藏保存在当前浏览器中。</p>
+    </section>
+    <section data-group="图标" id="styles" hidden>
+      <h1>样式与参数</h1>
+      <p>同一枚基础图标提供三种样式。切换后，分类导航中的图标也会同步更新。</p>
+      <h2 id="families">选择样式</h2>
+      <div class="guide-examples"></div>
+      <dl><dt>线性</dt><dd>轮廓清晰、内部留空。可以使用单色或双色线，适合工具栏和列表。</dd>
+      <dt>双色</dt><dd>通过深浅色面区分主体与内部结构，适合需要加强识别的入口。</dd>
+      <dt>分层</dt><dd>主体与细节分层绘制。按 24 px 基准保留 2 px 外描边，可以预览动效。</dd></dl>
+      <h2 id="metrics">尺寸、颜色与线宽</h2>
+      <p>首页预览尺寸从 16 到 64 px，线宽步进为 0.25 px。色板的加号可以输入六位十六进制颜色。详情里的临时调整只影响当前图标。</p>
+      <h2 id="engine">风格引擎</h2>
+      <p>从「圆润」向「锐利」拖动滑杆，或打开参数面板分别调整圆角、曲率、间距与端点。点「应用风格」可复制参数或恢复预设。</p>
+    </section>
+    <section data-group="图标" id="export" hidden>
+      <h1>导出与代码</h1>
+      <p>单枚图标在详情里导出，批量文件从图库下载。先确认样式和实际使用尺寸。</p>
+      <h2 id="formats">选择交付格式</h2>
+      <dl><dt>SVG</dt><dd>静态矢量图。适合导入设计工具，也可以作为网页图片。</dd>
+      <dt>动态 SVG</dt><dd>将动效写入 SVG。请在实际使用的浏览器或应用中验证播放效果。</dd>
+      <dt>PNG</dt><dd>按选定像素尺寸生成透明位图。需要 2× 的 24 px 图标时，导出 48 px。</dd>
+      <dt>React / Vue</dt><dd>下载组件文件，按项目目录引入。组件接受 <code>size</code> 和 <code>alt</code>。</dd></dl>
+      <h2 id="code">使用组件</h2>
+      <p>例如，把下载的 React 文件重命名为 <code>FlashRecord.jsx</code>，和使用它的页面放在同一目录。</p>
+      <div class="guide-code"><pre><code>import FlashRecord from "./FlashRecord.jsx"
+
+export default function RecordButton() {
+  return (
+    &lt;button type="button" aria-label="耳机闪录"&gt;
+      &lt;FlashRecord size={24} alt="" /&gt;
+    &lt;/button&gt;
+  )
+}</code></pre></div>
+      <h2 id="batch">批量下载</h2>
+      <p>只需当前列表时，使用图标页右上角的下载菜单。跨分类挑选时，使用底部收藏下载栏。下方提供完整的 24 px 三种样式原稿。</p>
+      <a class="guide-action" download href="review/viaim-dev320-24px.zip">下载全部 SVG</a>
+    </section>
+    <section data-group="设计工具" id="studio" hidden>
+      <h1>图标工作台</h1>
+      <p>在「图标」页搜索框旁切换「浏览」和「工作台」。浏览适合快速挑选，工作台可以同时查看图库和单枚图标的参数。</p>
+      <h2 id="pick">选择图标</h2>
+      <p>进入<a href="studio.html">工作台</a>，按名称或用途搜索。点击结果后，编辑区会显示图标名称、ID 和用途。手机端可点「返回图库」继续选图。</p>
+      <h2 id="inspect">调整预览与导出</h2>
+      <p>图库预览尺寸控制列表的显示密度。编辑区「尺寸」决定导出大小，可在 16 至 128 px 之间调整。切换样式后再设置颜色及可用线宽。</p>
+      <h2 id="motion">检查动效</h2>
+      <p>点预览区右下角的播放按钮。动效时长可在 400 至 1800 ms 之间调整，默认 900 ms。选择「动态 SVG」后下载，在浏览器中打开文件复查。</p>
+    </section>
+    <section data-group="设计工具" id="corners" hidden>
+      <h1>圆角实验室</h1>
+      <p>用同一个形状比较不同圆角处理的结果。放大图用于观察相切位置，24 px 小图用于判断实际观感。</p>
+      <h2 id="radius">基准半径与补偿</h2>
+      <p>打开<a href="corner-lab.html">圆角实验室</a>，选择闭合图形或开放路径，再切换线性或填充。先定基准半径，再调整凸角补偿和凹角圆润度。短边限制圆角时，页面会提示半径已缩小。</p>
+      <h2 id="ends">开放路径的线帽</h2>
+      <p>选择开放路径后，比较圆头、平头和方头。检查端点与相邻线段的最小间距，特别留意缩小到 24 px 后是否粘连。</p>
+      <h2 id="measure">角度测量</h2>
+      <p>将目标内角设为 45°，打开辅助线。切换等切距、等弧长和等弦长，观察相切点与轮廓的变化。确定后点击「复制参数」。</p>
+    </section>
+    <section data-group="设计工具" id="screens" hidden>
+      <h1>产品界面</h1>
+      <p>在<a href="product-ui.html">产品界面</a>里浏览内置页面，或导入自己的截图。默认使用「机模 · 无阴影」。</p>
+      <h2 id="upload">上传与自动匹配</h2>
+      <p>点击「上传截图」、拖入或粘贴 PNG、JPG、WebP。建议像素尺寸随机型、视角和倍率更新，仅计算屏幕区域。每张图先匹配 1×、2×、3× 的屏幕尺寸，再比较宽高比。</p>
+      <p>若几个机模的屏幕尺寸相同，会优先沿用当前选择。比如 Duo 的外屏合起和展开可手动调整。比例不同时图片等比居中，空白处透明。机框圆角和摄像头仍会遮住相应区域。</p>
+      <h2 id="filter">筛选与标注</h2>
+      <p>按语言、机型、视角组合筛选，也可以同时输入关键词。「全部」清除这些条件。内置页面按页面合并展示，切换条件会同步显示对应版本。我的截图按文件逐张归类。</p>
+      <p>文件名包含 <code>zh-Hans</code>、<code>en</code> 或 <code>ja</code> 等明确标记时，会自动标注语言。其他文件显示「未标注」。在预览中修改语言，或勾选多张后点击「批量标注语言」。标注只改变分类，不会翻译图片内容。</p>
+      <p>大批截图随滚动分批加载。全选当前结果包含还未滚动到的截图，清空选择则会取消所有勾选。</p>
+      <h2 id="mockup">放大和导出</h2>
+      <p>点击图片放大。滚轮或双指缩放，拖动平移，按 <kbd>0</kbd> 复位。下载 PNG 时预览底色不会写入文件。勾选多张后可打包 ZIP，每张上传图沿用自己的机型与倍率。</p>
+      <h2 id="local">文件与隐私</h2>
+      <p>点击卡片、右侧预览或大图上的书签收藏界面。书签变黄表示已收藏，旁边的勾选框用于批量操作。内置界面按页面收藏，可在收藏中切换机型和语言。</p>
+      <p>上传的截图及其收藏仅保留在当前标签页。站内切换导航会保留图片，刷新或关闭标签页会清除。分享链接只适用于内置页面。</p>
+      <p>内置 iPhone Air 竖屏为原生截图，其余视角为模拟排版。查看<a href="review/product-ui/views/index.html" target="_blank" rel="noopener">机模校样</a>了解各视角效果。</p>
+    </section>
+    <section data-group="参考" id="sources" hidden>
+      <h1>来源与许可</h1>
+      <p>这里列出图标原稿、设计参考和工作台使用的第三方资源。</p>
+      <h2 id="catalog">图标来源</h2>
+      <p>产品图标按业务名称与功能定义整理，同义条目合并为基础图标。导出时选择样式。可下载<a href="design/dev320/映射清单.csv" download>来源映射表</a>核对原始命名。</p>
+      <h2 id="thanks">鸣谢 Kubai Icons</h2>
+      <p>感谢 <a href="https://icons.kubai.design/zh/icons/?style=line" target="_blank" rel="noopener noreferrer">Kubai Icons</a> 和 <a href="https://icons.kubai.design/zh/skill/" target="_blank" rel="noopener noreferrer">Kubai Skill</a>。图标库左栏底部也可以直接访问这两个入口。</p>
+      <h2 id="licenses">第三方许可</h2>
+      <p>随附许可文件可在本地查看。分发时请保留适用的版权声明和许可文本。</p>
+      <ul><li><a href="vendor/kubai/LICENSE">Kubai Skill</a> · <a href="vendor/kubai/LICENSE-ICONS">Kubai Icons</a></li>
+      <li><a href="vendor/geist/LICENSE">Geist</a> · <a href="vendor/inter/LICENSE.txt">Inter</a></li>
+      <li><a href="vendor/fflate/LICENSE">fflate</a></li></ul>
+    </section>
+    <nav id="guide-pages" aria-label="相邻章节"></nav>
+  </article>
+  <aside class="guide-outline"><h2>本页目录</h2><nav id="outline" aria-label="本页目录"></nav><button class="plain" id="copy-page">复制页面链接</button></aside>
+</main>
+<script src="src/load-studio.js?v=product-1"></script>
+</body></html>

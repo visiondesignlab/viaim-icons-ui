@@ -1,0 +1,335 @@
+# 可共享的语义用同一母形。设备动作、状态和文件格式的限定符参与绘制。
+bookmark WatchBookmark record_detail_progress_mark record_detail_waveform_mark
+battery-charging icon_island_charging icon_widget_powering earphone_charge_icon
+stop icon_island_stop recording_ending sf_end search_stop
+navigation rise_find_direction
+radar rise_find_my
+route rise_find_navigation
+ear+auto setting_noise_auto
+ear+through setting_noise_transparent
+ear-off settings_noise_close
+ear+anc settings_noise_reduction
+volume-2 earphone_setting_volume earphone_setting_speaker sf_horn recording_voice_on
+info earphone_settings_about icon_mine_about recording_tips_icon recording_version_tips
+battery earphone_settings_battery
+bluetooth earphone_settings_bluetooth
+device-case earphone_settings_case earphone_boxer_icon
+bluetooth-searching earphone_settings_connect
+bluetooth-connected earphone_settings_connected
+ear+speech earphone_settings_dialog_perception
+ear+check earphone_settings_earplugs
+flash-record earphone_settings_flash
+ear+tilt earphone_settings_headControl
+ear+wave earphone_settings_noise
+rotate-cw earphone_settings_refersh common_refersh
+search earphone_settings_search common_search nav_search record_find record_search_search
+settings earphone_settings_set record_detail_player_settings
+equalizer earphone_settings_sound
+ear+orbit earphone_settings_space_audio
+hand-tap earphone_settings_touch
+cpu+up earphone_settings_update
+speech earphone_settings_voice
+mic+spark earphone_settings_voiceControl
+ear earphone_settings_wear
+sliders earphone_voice_custom
+book-open-text ic_earphone_product_manual_24
+volume-2+wave recording_a2dp recording_a2dp_picker record_type_a2dp record_type_a2dp_20 icon_widget_a2dp
+volume-2 recording_audio_open
+call-record recording_call recording_call_picker record_type_call record_type_call_20 icon_widget_call
+shrink recording_collapse record_mindmap_collapse vitana_exit_full_input ai_mind_exit_full_icon sf_collapse
+chevron-down recording_down arrow_down common_down vitana_shortcut_collapsed
+picture-in-picture recording_pip recording_pip_sy
+picture-in-picture+off recording_empty_pip
+phone+flash recording_flash_call
+mic+flash recording_flash_mic
+field-record recording_mic recording_mic_picker icon_widget_mic record_type_mic record_type_mic_20
+x recording_mode_close recording_option_close icon_alert_close nav_close vitana_chat_close icon_playbar_close icon_bar_close vitana_quote_close icon_release_cancel ic_md_back
+speaker-identify recording_option_distinguish_speaker recording_option_distinguish_speaker_sy upload_menu_speaker
+live recording_option_live recording_option_live_sy recording_recording_live
+chevron-right recording_option_next cell_right_arrow icon_widget_arrow vitana_process_chevron
+audio-lines+spark recording_option_optimization
+live-transcript recording_option_transcribe
+face-translate recording_option_translate record_translate record_type_phone record_type_phone_20
+wifi+alert recording_packageLoss_icon
+pause recording_pause sf_pause common_pause icon_playbar_pause
+smartphone+wave recording_phone recording_phone_picker
+mic+lock recording_phone_auth
+play recording_play sf_play search_play common_play icon_ms_play icon_playbar_play icon_relax_play
+user recording_role_other common_user
+shield-check recording_safemode
+link recording_share_link
+more-horizontal recording_share_more detail_share_more common_more common_other vitana_quote_more space_detail_more
+qr-code recording_share_qr
+time-marker recording_tag record_detail_mark
+crown recording_vip record_language_vip
+volume-x recording_voice_off recording_audio_off
+bluetooth-off bluetooth_banned
+circle-plus common_add_circle
+checkbox+disabled common_checkBox_disable icon_checkbox_dis
+square-minus common_checkBox_part common_checkbox_sel_part
+square common_checkbox common_checkbox_unsel sf_blank_box icon_checkbox_un
+circle-x common_clear close_fill
+circle-check common_selection sf_radius_sel record_speed_selected icon_todo_selected
+toggle-left common_switch_off
+toggle common_switch_on
+triangle-alert common_warning common_warning_big ic_warning_colored sf_warning account_delete_warning
+circle-alert sf_warning_ring common_exclamation
+earbud-left earphone_left_icon live_activity_earphone_left_13_1 dark_left_sg
+earbud-right earphone_right_icon live_activity_earphone_right_13_1 dark_right_sg
+channel-pair icon_channel_all icon_flash_channel_all
+channel-left icon_channel_left icon_flash_channel_left recording_flash_left
+channel-right icon_channel_right icon_flash_channel_right recording_flash_right
+user-check recording_role_me
+plus sf_add common_add icon_tab_add_sel space_detail_add
+expand sf_expand record_mindmap_expand record_mindmap_full ai_mind_full_icon vitana_inter_full_input
+menu sf_menu
+share sf_share common_share
+star sf_star
+minus sf_sub
+chevron-up sf_up roleSize_arrow_up
+audio-waveform sf_wave
+download+up icon_app_upgrade
+earbuds+plus earphone_setting_add
+monitor-smartphone earphone_setting_terminal
+monitor-smartphone+check earphone_setting_terminal_default
+bluetooth+lock bluetooth_auth
+headphones+stereo earphone_spatial_audio_mode_stereo
+chevron-left cell_left_arrow nav_back
+circle check_radius_unsel icon_todo_unselect
+bell common_bell
+shield+code common_captcha
+checkbox common_checkbox_sel login_check_box icon_checkbox_ed icon_todo_sub_selected
+broom-sparkles common_clean icon_mine_clean trash_clear
+trash common_delete nav_recycleBin multi_delete record_delete_record icon_flashList_delete
+eye-off common_eye_close
+eye common_eye_open
+lock-keyhole common_password share_password
+circle-minus common_remove
+contact-round common_self icon_chat_me
+skip-forward common_skip record_next
+x icon_switch_fork
+check icon_switch_mark recording_vitana_sel vitana_process_check
+mail-unread nav_message_center
+crown+lock premium_limit
+cloud-x icon_upload_fail record_file_upload_fail
+file-up import_file_top_icon space_upload_from_local
+folder-input import_space_file_top
+file-audio+up space_upload_from_record
+folder-plus upload_menu_add_space record_addTo multi_addTo
+file-text+spark upload_menu_smart_title ic_smart_title
+languages upload_menu_tanscriber_lang mine_menu_language icon_mine_set_lang
+upload upload_menu_transfer
+cpu+dot icon_firmware_available
+cpu+alert icon_firmware_error icon_firmware_warning
+cpu+x icon_firmware_failed
+cpu+check icon_firmware_latest
+download+check icon_flash_downloaded
+download+wave icon_flash_downloading
+download+x icon_flash_interrupted
+download+clock icon_flash_waitting
+headset login_customer icon_mine_customer mine_menu_tech_support
+mail login_mail share_email
+smartphone login_phone login_device_phone
+bold ic_md_bold
+code ic_md_code icon_mine_dev
+pencil ic_md_edit record_edit record_edit_detial record_detail_edit record_detail_player_edit common_edit_20 icon_todo_edit
+heading-1 ic_md_h1
+heading-2 ic_md_h2
+heading-3 ic_md_h3
+heading-4 ic_md_h4
+heading ic_md_heading
+indent ic_md_indent
+italic ic_md_italic
+keyboard+down ic_md_keyboard_dismiss
+list ic_md_list ic_md_list_bulleted
+list-ordered ic_md_list_numbered
+list-checks ic_md_list_task
+outdent ic_md_outdent
+pilcrow ic_md_paragraph
+quote ic_md_quote
+redo ic_md_redo
+strikethrough ic_md_strikethrough
+type ic_md_style
+underline ic_md_underline
+undo ic_md_undo vitana_undo
+earbuds billing_channel_earphone
+gift-card billing_channel_redeem icon_mine_redeem
+receipt+back billing_channel_refunded
+cloud-off cloud_pay_network_error
+link-2 icon_mine_application_connection
+shield-user icon_mine_auth mine_menu_permission_management
+contact-book icon_mine_contact
+earbuds icon_mine_device
+message-square-text icon_mine_feedback
+message-square+clock icon_mine_feedback_history
+phone-vibrate icon_mine_haptic mine_menu_haptic_feedback
+circle-help icon_mine_help icon_mine_help_center
+flask icon_mine_lab
+mail icon_mine_message
+folder-output icon_mine_migration
+cloud icon_mine_package_cloud
+map-pin icon_mine_permissions_position record_location
+brain+settings icon_mine_set_ai
+mic+settings icon_mine_set_record
+sun-moon icon_mine_set_theme mine_menu_color_mode
+file-output icon_mine_share_log
+book-a icon_mine_vocabulary mine_menu_vocabulary
+globe icon_mine_web_guide
+gift icon_redeem_gift
+monitor-smartphone login_device_management
+tablet login_device_pad
+laptop login_device_pc
+smartphone+help login_device_unknown
+file-audio+in recording_import_audio_picker
+clock share_record_time record_time
+brain record_ai_model plans_ai_model
+play+spark record_aiplay
+audio-lines+check record_auido_quality_clear
+copy record_copy record_copy_text code_copy vitana_copy ai_summary_copy
+files record_copy_all ai_summary_copy_multi
+clipboard-copy record_copy_summary
+chevron-down record_detail_player_collapse
+timer record_duration icon_player_time
+export record_export multi_export
+file-audio+out record_export_audio
+file-text+out record_export_transscript
+hard-drive record_fileSize
+text-size record_font_size
+file+spark record_generate_empty
+file-warning record_generate_fail record_parse_fail
+languages+auto record_language_auto_detect
+audio-lines+low record_low_quality_covert
+users+low record_low_quality_group
+mind-map record_mindmap icon_mind_title
+columns-2 record_mindmap_~half_full
+maximize record_mindmap_reset ai_mind_level_reset_icon ai_mind_level_reset_full_icon
+zoom-in record_mindmap_zoomin
+zoom-out record_mindmap_zoomout
+wifi-off record_network_error
+eye record_preview
+skip-back record_previous
+record record_record icon_widget_recording record_empty_start_eecord
+rotate-cw+spark record_regenerate vitana_regenerate icon_ai_rextract
+chevron-down record_search_down
+replace record_search_replace
+chevron-up record_search_up
+file-audio record_sourcefile
+gauge record_speed_normal
+speaker-identify+split record_split_speaker
+speaker-identify+back record_split_speaker_retry
+meeting-summary record_summary icon_ai_summary icon_ai_summary_normal
+layout-template record_template plans_template
+inbox record_transfer_empty
+folder-input record_transfer_into
+grip-vertical icon_merge_confirm_drag icon_todo_sub_drag
+plus-square icon_recordList_add
+download multi_download
+merge multi_merge
+history multi_restore
+filter record_list_filter
+arrow-up-down record_list_sort
+file+clock record_parse_ing
+file-check record_parse_success
+audio-waveform+search search_filter_audio
+file-search search_filter_file
+users-round space_collaboration_group
+cloud-upload space_detail_uploading
+files space_resources_count
+user+up space_shared_uploader
+folder space_tab_source
+folder+filled space_tab_source_sel
+record+filled icon_tab_record_sel
+record-space icon_tab_space_sel
+audio-lines+clock plans_long_audio
+languages+multi plans_multi_language
+database plans_space_capacity
+folders plans_space_count
+live-transcript plans_transcribe
+plus-square template_add
+chevron-down template_expand
+building user_industry_industry
+briefcase user_industry_perfession
+chart-bar-increasing user_industry_rank
+message-square-plus enquiry_creat_new vitana_shortcut_new
+history icon_enquiry_history space_vitana_chat_history
+mic+speech icon_vitana_record vitana_voice_transfer
+message-square-text icon_vitana_shortcut_feedback vitana_shortcut_feedback_gradient
+messages-square vitana_chatlist_empty
+thumbs-down vitana_dislike
+thumbs-down+filled vitana_dislike_selected
+focus vitana_landing_focus
+thumbs-up vitana_like
+thumbs-up+filled vitana_like_selected
+brain vitana_process_brain
+globe vitana_scope_all sf_vitana_scope_all
+trash vitana_scope_delete
+tag vitana_scope_sign
+ear-off icon_widget_anc_off_unsel
+ear-off+selected icon_widget_anc_off_sel
+ear+anc icon_widget_anc_on_unsel
+ear+anc-selected icon_widget_anc_on_sel
+ear+through icon_widget_anc_penetrating_unsel
+ear+through-selected icon_widget_anc_penetrating_sel
+circle-check icon_widget_anc_select
+moon-star icon_3dtouch_relax
+scan-qr icon_3dtouch_scan
+heart+minus icon_favor_delete
+alarm-clock-off icon_ms_alarmoff
+alarm-clock icon_ms_alarmon
+unlink icon_ms_disconnect
+heart+filled icon_ms_faved
+heart icon_player_coll icon_ms_unfav icon_ms_unfav_small
+sparkles agent_operation_discover_sparkle icon_ai_star
+fold-vertical ai_mind_level_down_icon ai_mind_level_down_full_icon
+unfold-vertical ai_mind_level_up_icon ai_mind_level_up_full_icon
+a-arrow-up icon_ai_lengthen
+a-arrow-up+disabled icon_ai_lengthen_dis
+rotate-cw+spark-disabled icon_ai_rextract_dis
+a-arrow-down icon_ai_shorten
+a-arrow-down+disabled icon_ai_shorten_dis
+meeting-summary+disabled icon_ai_summary_normal_dis
+action-items icon_ai_todo icon_todo_board
+bot-message-square icon_chat_ai
+bookmark-plus icon_follow_bar icon_todo_follow
+bookmark-plus+disabled icon_follow_bar_dis
+mind-map+empty icon_mind_empty
+mind-map+disabled icon_mind_title_dis
+brain icon_model_normal
+brain+check icon_model_selected
+file-text+empty icon_summary_empty
+clipboard-list icon_todo_empty
+clipboard-list+alert icon_todo_error
+mic icon_todo_mic
+send icon_todo_send
+square icon_todo_sub_unselect
+file-text+spark-selected ic_smart_title_pressed
+banknote+lock limit_free_card
+brain+empty vitana_aimodel_placeholder
+git-branch vitana_continue_work_branch
+orb detail_ball_white icon_titlebar_ball
+badge-verified+pro price_option_pro_selelct
+badge-verified+ultra price_option_ultra_selelct
+folder-bookmark space_edit_icon1
+inbox space_edit_icon2
+archive space_edit_icon3
+notebook space_edit_icon4
+folders+star space_edit_icon5
+save space_edit_icon6
+memory-stick space_edit_icon7
+server space_edit_icon8
+book space_edit_icon9
+folder-open space_edit_icon10
+briefcase space_edit_icon11
+folder space_edit_icon12
+library space_edit_icon13
+disc space_edit_icon14
+shopping-bag space_edit_icon15
+arrow-left ic_md_back
+face-translate recording_phone recording_phone_picker
+assistant+selected recording_vitana_sel
+cpu+off icon_firmware_error
+book-text+lock record_language_vip
+assistant sf_vitana recording_vatana record_vitana
+assistant+selected icon_tab_vitana_sel space_tab_vitana_icon_sel
+assistant space_tab_vitana_icon
+assistant+star plans_vitana

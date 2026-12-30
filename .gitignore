@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Local archives. The site serves review/viaim-dev320-24px.zip directly.
+/review/viaim-icons-workbench.zip
+/review/browser/interactions.zip

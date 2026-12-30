@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN" data-starting>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>圆角实验室 · viaim Design</title>
+<meta name="theme-color" content="#ffffff"><link rel="icon" type="image/svg+xml" href="svg/viaim-symbol.svg">
+<script>try{document.documentElement.classList.toggle('dark',localStorage.getItem('viaim:theme')==='dark')}catch{}</script>
+<link rel="stylesheet" href="vendor/geist/latin.css">
+<link rel="stylesheet" href="site.css?v=product-1"><link rel="stylesheet" data-view-style href="corner-lab.css?v=product-1"></head>
+<body data-page="corner-lab"><header class="mast"><div class="frame" id="top"></div></header>
+<div id="bubble" hidden></div><div id="toast" role="status"></div>
+<main class="frame workspace-grid lab" id="icon-tests">
+  <aside aria-label="测试图形">
+    <div class="segment path-types" role="group" aria-label="路径类型">
+      <button data-path-type="closed" aria-pressed="true">闭合路径</button>
+      <button data-path-type="open" aria-pressed="false">开放路径</button>
+    </div>
+    <nav class="nav-list" id="trial-rows" aria-label="选择测试图标"></nav>
+  </aside>
+  <div class="lab-main">
+    <div class="sticky"><section class="panel lab-tools" aria-labelledby="parameters">
+      <div class="tools">
+        <h1 id="parameters">圆角实验室</h1>
+        <div class="trial-style segment" role="group" aria-label="实图样式">
+          <button data-style="line" aria-pressed="true">线性</button>
+          <button data-style="fill" aria-pressed="false">填充</button>
+        </div>
+        <div class="segment approaches" role="group" aria-label="补偿依据">
+          <button data-mode="tangent" aria-pressed="true">等切距</button>
+          <button data-mode="arc" aria-pressed="false">等弧长</button>
+          <button data-mode="chord" aria-pressed="false">等弦长</button>
+        </div>
+        <div class="tool-actions"><button class="plain" id="reset">重置</button><button id="copy" class="raised">复制参数</button></div>
+      </div>
+      <div class="axis-grid adjustments">
+        <div class="axis field"><label for="base">基准半径</label><input type="range" class="slide" id="base" min="0.5" max="4" step="0.05" value="2.5"><span class="read"><input type="text" inputmode="decimal" autocomplete="off" id="base-val" data-range="base" aria-label="基准半径 px">px</span></div>
+        <div class="axis field" id="line-controls">
+          <label for="line-width">线宽</label><input id="line-width" type="range" class="slide" min="0.5" max="4" step="0.25" value="2">
+          <span class="read"><input type="text" inputmode="decimal" autocomplete="off" id="line-width-value" data-range="line-width" aria-label="线宽 px">px</span>
+        </div>
+        <div class="axis field"><label for="strength"><i class="corner-key convex"></i>凸角补偿</label><input type="range" class="slide" id="strength" min="0" max="100" value="100"><span class="read"><input type="text" inputmode="numeric" autocomplete="off" id="strength-val" data-range="strength" aria-label="凸角补偿 %">%</span></div>
+        <div class="axis field"><label for="concave"><i class="corner-key concave"></i>凹角圆润度</label><input type="range" class="slide" id="concave" min="0" max="100" value="40"><span class="read"><input type="text" inputmode="numeric" autocomplete="off" id="concave-val" data-range="concave" aria-label="凹角圆润度 %">%</span></div>
+      </div>
+      <fieldset id="cap-controls" class="cap-controls" hidden><legend>线帽</legend>
+<div class="cap-options segment">
+<button type="button" data-cap="round" aria-pressed="true"><span class="cap-example"></span>圆头</button>
+<button type="button" data-cap="butt" aria-pressed="false"><span class="cap-example"></span>平头</button>
+<button type="button" data-cap="square" aria-pressed="false"><span class="cap-example"></span>方头</button>
+</div>
+<div class="line-controls cap-radius-row">
+  <label for="cap-radius">线帽圆角</label>
+  <input id="cap-radius" type="range" class="slide" min="0" max="100" step="1" value="100">
+  <output id="cap-radius-value" for="cap-radius"></output>
+  <svg id="cap-profile" viewBox="-4 -2.6 7 5.2" role="img" aria-label="线帽端部放大图"></svg>
+</div></fieldset>
+
+      <div role="status" id="status"></div>
+    </section></div>
+    <section class="trials" aria-labelledby="trial-name">
+      <div class="section-head">
+        <h2 id="trial-name"></h2>
+        <div class="actual"><span id="actual-icon"></span>24 px</div>
+      </div>
+      <div id="trial-zoom" class="trial-zoom"></div>
+      <div class="facts"><div class="corner-legend" id="corner-legend"></div><span id="inset-radii"></span></div>
+      <p class="reading" id="trial-description"></p>
+      <p id="trial-limit" class="reading" hidden>部分圆角受相邻短边限制，已按可用空间缩小。</p>
+    </section>
+    <section class="geometry" aria-labelledby="preview">
+      <div class="section-head"><h2 id="preview">角度测量</h2>
+        <button id="guides" class="plain" aria-pressed="true"><i aria-hidden="true"></i>辅助线</button>
+      </div>
+      <div class="angle-settings">
+        <div class="axis field"><label for="angle">目标内角</label><input type="range" class="slide" id="angle" min="30" max="150" value="45"><span class="read"><input type="text" inputmode="numeric" autocomplete="off" id="angle-val" data-range="angle" aria-label="目标内角 °">°</span></div>
+        <div class="result">补偿后半径 <strong><output id="result"></output> px</strong></div>
+      </div>
+      <div class="specimens" id="specimens"></div>
+      <div class="legend">
+        <span><b class="line"></b>圆角轮廓</span><span class="guide-key"><b class="dash"></b>原始尖角</span>
+        <span class="guide-key"><b class="dot"></b>相切点</span>
+      </div>
+      <div class="section-head"><h2>实际尺寸</h2><span class="reading">24 × 24 px</span></div>
+      <div id="current-pair" class="silhouettes"></div>
+      <p class="reading">选择内角。每组左侧显示固定半径，右侧显示补偿效果。</p>
+      <div id="samples"></div>
+      <details class="analysis">
+        <summary>弧线叠图与测量数据<span aria-hidden="true"></span></summary>
+        <p class="reading" id="reading"></p>
+        <div class="analysis-grid">
+<div class="overlay-box">
+<div class="align-choices segment" role="group" aria-label="叠图对齐位置"><button data-align="tip" aria-pressed="true">对齐原顶点</button><button data-align="arc" aria-pressed="false">对齐圆弧最前端</button></div>
+<svg id="overlay" viewBox="0 0 220 142" role="img" aria-label="同一比例下的基准圆弧与补偿圆弧叠图"></svg>
+<div class="overlay-key"><span>┄ 直角基准</span><span>━ 补偿圆弧</span></div>
+</div>
+<div class="metric-wrap"><table class="metrics"><thead><tr><th scope="col">测量项</th><th scope="col">直角</th><th scope="col">固定</th><th scope="col">补偿</th><th scope="col">较直角</th></tr></thead><tbody id="metrics"></tbody></table></div>
+</div>
+      </details>
+      <section class="method"><details><summary>补偿怎么计算？<span aria-hidden="true"></span></summary><p>设内角为 θ（弧度），圆弧半径为 r。切距是从原顶点沿边到切点的距离，等于 r / tan(θ/2)。弦长是两切点间的直线距离，等于 2r cos(θ/2)。弧长是两切点间的曲线长度，等于 r(π − θ)。尖端退让是沿角平分线从原顶点到圆弧的距离，等于 r[1/sin(θ/2) − 1]。</p>
+<p>选择一种补偿依据，让该测量值等于直角基准，得到目标半径 r₁。凸角用强度 k（0 到 1）在固定半径 R 与目标之间插值：r = R × (r₁/R)<sup>k</sup>。实图的凹角圆润度直接缩放可用半径：0% 为尖角，100% 为按补偿依据计算且能在相邻边内容纳的圆角。内角决定圆弧转过的角度，所以单一半径只能匹配其中一种尺度。</p></details></section>
+    </section>
+  </div>
+</main><script src="src/load-studio.js?v=product-1"></script>
+</body></html>

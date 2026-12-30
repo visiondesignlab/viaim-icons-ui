@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN" data-starting><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>图标工作台 · viaim Design</title>
+<meta name="theme-color" content="#ffffff"><link rel="icon" type="image/svg+xml" href="svg/viaim-symbol.svg">
+<script>
+const entry=new URL(location.href);
+if(entry.searchParams.has('compare')||entry.hash==='#comparison-title'){
+  entry.searchParams.delete('compare');
+  if(entry.hash==='#comparison-title')entry.hash='';
+  history.replaceState(null,'',entry);
+}
+try{document.documentElement.classList.toggle('dark',localStorage.getItem('viaim:theme')==='dark')}catch{}</script>
+<link rel="stylesheet" href="vendor/geist/latin.css">
+<link rel="stylesheet" href="site.css?v=product-1"><link rel="stylesheet" data-view-style href="studio.css?v=product-1"></head>
+<body data-page="studio"><header class="mast"><div class="frame" id="top"></div></header>
+<div id="bubble" hidden></div><div id="toast" role="status"></div>
+<main class="frame"><div class="workspace"><section class="library" aria-label="图标库"><div class="catalog-panel panel catalog-tools">
+  <nav id="filters" class="segment" aria-label="图标分类"></nav>
+  <div class="gallery-fields" id="galleryFields" aria-label="图库预览参数"></div>
+</div><div id="results"></div></section>
+<aside class="panel" id="inspector" aria-label="图标编辑器"><div class="detail-head"><div><small id="category"></small><h2 id="name"></h2></div><span id="kind" class="kind"></span><button id="return-gallery" class="raised" type="button">返回图库</button></div>
+<div class="stage" id="stage"><span id="stageId"></span><div id="large"></div><button id="play" title="播放动效" aria-label="播放动效">▷</button></div><p id="usage"></p>
+<details id="sources" hidden><summary></summary><div id="sourceRows"></div></details>
+<div class="controls"><div class="control"><span>样式</span><div class="choices segment" id="variants"></div></div>
+<div class="control"><label for="size">尺寸</label><input id="size" class="slide" type="range" min="16" max="128" step="1" value="32"><output for="size" id="sizeValue"></output></div>
+<div class="control" id="lineColorRow"><span>线性配色</span><div class="choices segment" id="lineColors"></div></div>
+<div class="control" id="layerPenRow" hidden><span>外描边</span><b>2 px</b><small>24 px 基准</small></div>
+<div class="control" id="strokeRow"><label for="stroke">线宽</label><input id="stroke" class="slide" type="range" min=".5" max="3" step=".25" value="2"><output for="stroke" id="strokeValue"></output></div>
+<div class="control"><label for="color" title="应用到右侧预览和导出文件">预览色</label><div id="colors"></div><input id="color" aria-label="自定义六位十六进制颜色" maxlength="7" spellcheck="false" value="#FF3B0F"></div>
+<div class="control"><label for="speed">动效时长</label><input id="speed" class="slide" type="range" min="400" max="1800" step="50" value="900"><output for="speed" id="speedValue"></output></div></div>
+<div class="export"><h3>导出</h3><div id="formats" class="choices segment"></div><button id="save">下载动态 SVG</button><span id="notice" role="status"></span></div></aside></div></main>
+<script src="src/load-studio.js?v=product-1"></script>
+</body></html>

@@ -1,0 +1,293 @@
+[
+  {
+    "id": "smart-capture",
+    "name": "智能采集",
+    "group": "business",
+    "cat": "business",
+    "keywords": "聆听记忆 智能模式 自动录音 语音检测 smart capture listening",
+    "refs": [
+      "6:waveform.badge.magnifyingglass"
+    ]
+  },
+  {
+    "id": "schedule-pause",
+    "name": "计划暂停",
+    "group": "business",
+    "cat": "business",
+    "keywords": "聆听记忆 暂停计划 定时暂停 自动停止 预约 schedule pause listening",
+    "refs": [
+      "6:calendar.badge.clock"
+    ]
+  },
+  {
+    "id": "listening-translate",
+    "name": "耳听翻译",
+    "group": "business",
+    "cat": "business",
+    "keywords": "听译 实时翻译 同传 翻译耳机 listen interpretation",
+    "refs": [
+      "6:ear.badge.waveform"
+    ]
+  },
+  {
+    "id": "desktop-agent",
+    "name": "桌面智能体",
+    "group": "business",
+    "cat": "business",
+    "keywords": "桌面助手 电脑 智能助理 桌面连接 AI desktop agent",
+    "refs": [
+      "6:sparkles.tv"
+    ]
+  },
+  {
+    "id": "mcp-connector",
+    "name": "MCP 连接",
+    "group": "business",
+    "cat": "business",
+    "keywords": "拼图 服务接入 扩展 插件 工具 外部连接 mcp plugin integration",
+    "refs": [
+      "6:puzzlepiece.extension.fill"
+    ]
+  },
+  {
+    "id": "desktop-download",
+    "name": "下载桌面端",
+    "group": "common",
+    "cat": "devices",
+    "keywords": "客户端 电脑 安装 应用 desktop client software installer",
+    "refs": [
+      "6:display.and.arrow.down"
+    ]
+  },
+  {
+    "id": "side-button",
+    "name": "侧键按压",
+    "group": "common",
+    "cat": "devices",
+    "keywords": "设备按键 按钮 操作 手势 触发 按下 press button",
+    "refs": [
+      "6:button.vertical.left.press"
+    ]
+  },
+  {
+    "id": "replay-15",
+    "name": "后退 15 秒",
+    "group": "common",
+    "cat": "media",
+    "keywords": "录音回听 倒退15秒 后退15秒 快退15秒 快退 回退 rewind backward seek",
+    "refs": [
+      "6:gobackward.15"
+    ]
+  },
+  {
+    "id": "forward-15",
+    "name": "前进 15 秒",
+    "group": "common",
+    "cat": "media",
+    "keywords": "录音回听 前进15秒 快进15秒 快进 跳过 skip forward seek",
+    "refs": [
+      "6:goforward.15"
+    ]
+  },
+  {
+    "id": "video-player",
+    "name": "视频播放",
+    "group": "common",
+    "cat": "media",
+    "keywords": "影片 录像 影音 播放器 player video movie",
+    "refs": [
+      "6:play.rectangle.fill"
+    ]
+  },
+  {
+    "id": "vocal-mic",
+    "name": "手持麦克风",
+    "group": "common",
+    "cat": "media",
+    "keywords": "卡拉OK 音乐 话筒 唱歌 microphone singing music karaoke",
+    "refs": [
+      "6:music.mic",
+      "6:music.microphone"
+    ]
+  },
+  {
+    "id": "voice-message",
+    "name": "语音消息",
+    "group": "common",
+    "cat": "communication",
+    "keywords": "语言留言 音频 聊天 声波 语音气泡 audio message voice chat",
+    "refs": [
+      "6:message.badge.waveform"
+    ]
+  },
+  {
+    "id": "quote-message",
+    "name": "引用消息",
+    "group": "common",
+    "cat": "communication",
+    "keywords": "引述 引用对话 引用回复 引号 消息气泡 quote reply",
+    "refs": [
+      "6:quote.bubble.fill"
+    ]
+  },
+  {
+    "id": "notification-broadcast",
+    "name": "通知播报",
+    "group": "common",
+    "cat": "communication",
+    "keywords": "消息提醒 播报 朗读通知 announce notifications broadcast",
+    "refs": [
+      "6:bell.and.waves.left.and.right"
+    ]
+  },
+  {
+    "id": "meeting-group",
+    "name": "多人会议",
+    "group": "common",
+    "cat": "people",
+    "keywords": "三人 团队 参会者 群组 会议 meeting conference members team",
+    "refs": [
+      "6:person.3.fill"
+    ]
+  },
+  {
+    "id": "invite-member",
+    "name": "邀请成员",
+    "group": "common",
+    "cat": "people",
+    "keywords": "添加用户 添加成员 增加发言人 新增联系人 邀请好友 add user invite",
+    "refs": [
+      "6:person.crop.circle.badge.plus"
+    ]
+  },
+  {
+    "id": "remove-member",
+    "name": "移除成员",
+    "group": "common",
+    "cat": "people",
+    "keywords": "删除用户 删除成员 移除发言人 移出群组 remove user",
+    "refs": [
+      "6:person.crop.circle.badge.minus"
+    ]
+  },
+  {
+    "id": "applause",
+    "name": "鼓掌",
+    "group": "common",
+    "cat": "people",
+    "keywords": "掌声 拍手 鼓励 clap hands",
+    "refs": [
+      "6:hands.clap"
+    ]
+  },
+  {
+    "id": "idea",
+    "name": "灵感",
+    "group": "common",
+    "cat": "productivity",
+    "keywords": "想法 灯泡 创意 提示 笔记 lightbulb inspiration idea",
+    "refs": [
+      "6:lightbulb.fill"
+    ]
+  },
+  {
+    "id": "insert-link",
+    "name": "插入链接",
+    "group": "common",
+    "cat": "editor",
+    "keywords": "添加链接 新建链接 网址 超链接 add url hyperlink insert",
+    "refs": [
+      "6:link.badge.plus"
+    ]
+  },
+  {
+    "id": "text-selection",
+    "name": "选择文本",
+    "group": "common",
+    "cat": "editor",
+    "keywords": "文字 框选 文本选择 选取 选择范围 text select range",
+    "refs": [
+      "6:selection.pin.in.out"
+    ]
+  },
+  {
+    "id": "presentation",
+    "name": "演示文稿",
+    "group": "common",
+    "cat": "files",
+    "keywords": "投影 投屏 幻灯片 简报 ppt slides presentation",
+    "refs": [
+      "6:rectangle.on.rectangle"
+    ]
+  },
+  {
+    "id": "folder-create",
+    "name": "新建文件夹",
+    "group": "common",
+    "cat": "files",
+    "keywords": "创建文件夹 新增文件夹 添加文件夹 新建目录 文件管理 add folder",
+    "refs": [
+      "6:folder.badge.plus"
+    ]
+  },
+  {
+    "id": "restore-file",
+    "name": "从回收站恢复",
+    "group": "common",
+    "cat": "files",
+    "keywords": "垃圾箱 还原文件 恢复文件 撤销删除 recover trash restore",
+    "refs": [
+      "6:arrow.up.bin"
+    ]
+  },
+  {
+    "id": "image-add",
+    "name": "添加图片",
+    "group": "common",
+    "cat": "image",
+    "keywords": "插入照片 上传图片 相册 新增图片 add insert photo",
+    "refs": [
+      "6:photo.badge.plus"
+    ]
+  },
+  {
+    "id": "image-download",
+    "name": "保存图片",
+    "group": "common",
+    "cat": "image",
+    "keywords": "下载图片 图片保存 存入相册 保存照片 save photo download image",
+    "refs": [
+      "6:photo.badge.arrow.down.fill"
+    ]
+  },
+  {
+    "id": "place-search",
+    "name": "搜索地点",
+    "group": "common",
+    "cat": "travel",
+    "keywords": "查找位置 地图 地点搜索 定位 附近 location find place",
+    "refs": [
+      "6:location.magnifyingglass"
+    ]
+  },
+  {
+    "id": "wallet",
+    "name": "钱包",
+    "group": "common",
+    "cat": "life",
+    "keywords": "生活服务 卡包 付款 支付 账单 余额 pay credit card",
+    "refs": [
+      "6:wallet.pass.fill"
+    ]
+  },
+  {
+    "id": "quick-actions",
+    "name": "快捷操作",
+    "group": "common",
+    "cat": "interface",
+    "keywords": "捷径 快捷指令 应用快捷方式 shortcuts quick action",
+    "refs": [
+      "6:square.stack.3d.up"
+    ]
+  }
+]

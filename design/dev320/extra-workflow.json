@@ -1,0 +1,50 @@
+[
+  {
+    "id": "voice-style",
+    "name": "自定义音色",
+    "group": "business",
+    "cat": "business",
+    "keywords": "自定义音色 自定义语音 音色选择 语音风格 人声 调整声音 耳机语音 voice style tone custom voice timbre",
+    "refs": ["2:earphone_voice_custom"]
+  },
+  {
+    "id": "audio-edit",
+    "name": "编辑音频",
+    "group": "common",
+    "cat": "media",
+    "keywords": "编辑音频 音频编辑 编辑录音 音频剪辑 裁剪 音轨 波形 录音详情 audio edit recording trim waveform",
+    "refs": ["2:record_detail_player_edit"]
+  },
+  {
+    "id": "summary-template",
+    "name": "摘要模板",
+    "group": "business",
+    "cat": "business",
+    "keywords": "摘要模板 会议纪要模板 录音摘要 模版 会议模板 AI 总结模板 summary template meeting minutes",
+    "refs": ["2:record_template", "10:summaryTemplateArtwork", "10:summaryTemplateNumber.png"]
+  },
+  {
+    "id": "dual-pairing",
+    "name": "双设备配对",
+    "group": "business",
+    "cat": "business",
+    "keywords": "双设备配对 连接两台设备 双设备连接 蓝牙配对 手机配对 同时连接 multipoint dual pairing bluetooth two devices",
+    "refs": ["12:pair_phone_black_dual.json", "12:pair_right_phone_black_dual.json"]
+  },
+  {
+    "id": "gesture-long-press",
+    "name": "长按手势",
+    "group": "business",
+    "cat": "business",
+    "keywords": "长按手势 长按不放 持续按压 耳机手势 充电盒 按住 long press hold gesture",
+    "refs": ["12:rise_gesture_long_press.json", "12:rise_case_gesture_long_press.json"]
+  },
+  {
+    "id": "gesture-double-press",
+    "name": "双按手势",
+    "group": "business",
+    "cat": "business",
+    "keywords": "双按手势 双击 连按两次 按两下 按压两次 充电盒手势 double press double tap gesture",
+    "refs": ["12:rise_case_gesture_double_press.json"]
+  }
+]

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" width="24" height="24" role="img" aria-label="通话录音"><metadata>MIT License
+
+Copyright (c) 2026 Kubai087 and the Kubai Icons contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</metadata><defs><linearGradient id="upS-v715" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5F5F5"/><stop offset="1" stop-color="#CBCCCA"/></linearGradient></defs><g><path d="M3.1 4C2.5 4.5 2.35 5.5 2.6 6.8C4.3 14.6 9.5 19.7 17.2 21.4C18.5 21.65 19.5 21.5 20 20.9L21.35 18.6Q22.15 17.2 20.7 16.3L16.8 14.2Q15.7 13.6 14.7 14.6L13.2 16.05Q9.55 14.35 7.95 10.8L9.4 9.3Q10.4 8.3 9.8 7.2L7.7 3.3Q6.8 1.85 5.4 2.65Z" fill="url(#upS-v715)" stroke="#343731" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M14 5.5V8.5" fill="none" stroke="#343731" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M18 3V11" fill="none" stroke="#343731" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M22 5.5V8.5" fill="none" stroke="#343731" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

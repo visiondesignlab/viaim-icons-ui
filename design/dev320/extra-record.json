@@ -1,0 +1,309 @@
+[
+  {
+    "id": "media-record",
+    "name": "媒体录音",
+    "group": "business",
+    "cat": "business",
+    "keywords": "媒体录音 应用录音 系统声音 内录 音视频 音乐 a2dp media recording system audio playback",
+    "refs": [
+      "2:recording_a2dp",
+      "2:recording_a2dp_picker",
+      "2:record_type_a2dp",
+      "2:record_type_a2dp_20",
+      "2:icon_widget_a2dp"
+    ]
+  },
+  {
+    "id": "flash-call",
+    "name": "闪录通话",
+    "group": "business",
+    "cat": "business",
+    "keywords": "闪录通话 通话闪录 电话录音 快速录音 耳机 一键通话录音 flash call quick record",
+    "refs": [
+      "2:recording_flash_call"
+    ]
+  },
+  {
+    "id": "flash-mic",
+    "name": "闪录麦克风",
+    "group": "business",
+    "cat": "business",
+    "keywords": "闪录麦克风 麦克风闪录 话筒 快速录音 耳机 现场闪录 mic microphone quick record",
+    "refs": [
+      "2:recording_flash_mic"
+    ]
+  },
+  {
+    "id": "translation-record",
+    "name": "翻译录音",
+    "group": "business",
+    "cat": "business",
+    "keywords": "翻译录音 语音翻译 实时翻译与录音 边录边译 同声传译 口译 translation recording simultaneous interpretation",
+    "refs": [
+      "2:recording_phone",
+      "2:recording_phone_picker",
+      "2:record_type_phone",
+      "2:record_type_phone_20"
+    ]
+  },
+  {
+    "id": "assistant-record",
+    "name": "Vitana 录音",
+    "group": "business",
+    "cat": "business",
+    "keywords": "Vitana 录音 智能助手录音 语音对话 AI 录音入口 assistant voice recording",
+    "refs": [
+      "2:icon_vitana_record"
+    ]
+  },
+  {
+    "id": "transcript-optimize",
+    "name": "转写优化",
+    "group": "business",
+    "cat": "business",
+    "keywords": "转写优化 转录优化 语音转写 文字优化 录音选项 transcript optimization enhance transcription",
+    "refs": [
+      "2:recording_option_optimization"
+    ]
+  },
+  {
+    "id": "microphone-access",
+    "name": "麦克风权限",
+    "group": "common",
+    "cat": "system",
+    "keywords": "麦克风权限 录音授权 话筒权限 隐私 安全 microphone access permission authorization",
+    "refs": [
+      "2:recording_phone_auth"
+    ]
+  },
+  {
+    "id": "record-settings",
+    "name": "录音设置",
+    "group": "business",
+    "cat": "business",
+    "keywords": "录音设置 录音选项 录制偏好 recording preferences settings",
+    "refs": [
+      "2:icon_mine_set_record"
+    ]
+  },
+  {
+    "id": "ai-settings",
+    "name": "AI 设置",
+    "group": "business",
+    "cat": "business",
+    "keywords": "AI 设置 智能设置 人工智能偏好 助手选项 ai settings preferences",
+    "refs": [
+      "2:icon_mine_set_ai"
+    ]
+  },
+  {
+    "id": "smart-title",
+    "name": "智能标题",
+    "group": "business",
+    "cat": "business",
+    "keywords": "智能标题 生成标题 AI标题 自动命名 智能命名 smart title generate heading",
+    "refs": [
+      "2:ic_smart_title",
+      "2:upload_menu_smart_title",
+      "10:smartTitleArtwork",
+      "12:smart_title_dark.json",
+      "12:smart_title_light.json"
+    ]
+  },
+  {
+    "id": "ai-play",
+    "name": "AI 播放",
+    "group": "business",
+    "cat": "business",
+    "keywords": "AI 播放 智能播放 录音回放 音频 smart playback ai play",
+    "refs": [
+      "2:record_aiplay"
+    ]
+  },
+  {
+    "id": "audio-convert",
+    "name": "音质转换",
+    "group": "business",
+    "cat": "business",
+    "keywords": "音质转换 低音质录音转换 低质量音频 音质转化 audio quality convert recording",
+    "refs": [
+      "2:record_low_quality_covert"
+    ]
+  },
+  {
+    "id": "audio-group",
+    "name": "录音分组",
+    "group": "business",
+    "cat": "business",
+    "keywords": "录音分组 低音质录音分组 音频组合 录音列表 audio group recordings stack",
+    "refs": [
+      "2:record_low_quality_group"
+    ]
+  },
+  {
+    "id": "split-speaker",
+    "name": "转写稿发言人拆分",
+    "group": "business",
+    "cat": "business",
+    "keywords": "发言人拆分 说话人拆分 区分发言人 角色分离 speaker split separation diarization",
+    "refs": [
+      "2:record_split_speaker",
+      "8:VIRecordDetailRoleSplitTag.icon"
+    ]
+  },
+  {
+    "id": "retry-speaker",
+    "name": "重新区分发言人",
+    "group": "business",
+    "cat": "business",
+    "keywords": "重新区分发言人 重新分离 重新识别说话人 重新拆分 角色区分 retry speaker separation diarization",
+    "refs": [
+      "2:record_split_speaker_retry"
+    ]
+  },
+  {
+    "id": "language-detect",
+    "name": "自动识别语言",
+    "group": "common",
+    "cat": "reading",
+    "keywords": "自动识别语言 语种检测 语言识别 自动检测 转写语言 automatic language detection recognize",
+    "refs": [
+      "2:record_language_auto_detect"
+    ]
+  },
+  {
+    "id": "ai-extract",
+    "name": "重新提取",
+    "group": "business",
+    "cat": "business",
+    "keywords": "重新提取 智能提取 再次提取 AI 摘要 要点 reextract extract key points",
+    "refs": [
+      "2:icon_ai_rextract"
+    ]
+  },
+  {
+    "id": "regenerate",
+    "name": "重新生成",
+    "group": "business",
+    "cat": "business",
+    "keywords": "重新生成 再次生成 AI 重试 刷新 regenerate retry refresh",
+    "refs": [
+      "2:record_regenerate"
+    ]
+  },
+  {
+    "id": "regenerate-reply",
+    "name": "重新生成回答",
+    "group": "business",
+    "cat": "business",
+    "keywords": "重新生成回答 重新回答 再答一次 对话回复 Vitana 助手 问答 regenerate reply answer chat",
+    "refs": [
+      "2:vitana_regenerate"
+    ]
+  },
+  {
+    "id": "long-audio",
+    "name": "长音频",
+    "group": "common",
+    "cat": "media",
+    "keywords": "长音频 长录音 时长 录音时长 long audio duration recording",
+    "refs": [
+      "2:plans_long_audio",
+      "10:ultraAudioDuration.png"
+    ]
+  },
+  {
+    "id": "multi-language",
+    "name": "多语言",
+    "group": "common",
+    "cat": "reading",
+    "keywords": "多语言 多语种 支持语言 国际化 多国语言 multilingual locale languages",
+    "refs": [
+      "2:plans_multi_language",
+      "10:multilingual.png"
+    ]
+  },
+  {
+    "id": "audio-search",
+    "name": "音频搜索",
+    "group": "common",
+    "cat": "media",
+    "keywords": "音频搜索 搜索音频 筛选音频 搜索录音 声音查找 audio search filter recording",
+    "refs": [
+      "2:search_filter_audio"
+    ]
+  },
+  {
+    "id": "todo-follow",
+    "name": "待办跟进",
+    "group": "business",
+    "cat": "business",
+    "keywords": "待办跟进 跟进待办 跟进事项 任务追踪 跟进工具栏 follow up todo task tracking",
+    "refs": [
+      "2:icon_todo_follow",
+      "2:icon_follow_bar"
+    ]
+  },
+  {
+    "id": "ai-expand",
+    "name": "AI 扩写",
+    "group": "business",
+    "cat": "business",
+    "keywords": "AI 扩写 扩写文本 扩充 加长 增长 智能改写 ai rewrite lengthen extend text",
+    "refs": [
+      "2:icon_ai_lengthen"
+    ]
+  },
+  {
+    "id": "ai-shorten",
+    "name": "AI 缩写",
+    "group": "business",
+    "cat": "business",
+    "keywords": "AI 缩写 缩写文本 缩短 精简 压缩 智能改写 ai rewrite shorten condense text",
+    "refs": [
+      "2:icon_ai_shorten"
+    ]
+  },
+  {
+    "id": "voice-to-text",
+    "name": "语音转文字",
+    "group": "business",
+    "cat": "business",
+    "keywords": "语音转文字 语音转文本 音频转文字 录音转文字 语音转写 转录 转写入口 speech to text transcription stt asr",
+    "refs": [
+      "2:vitana_voice_transfer",
+      "2:record_transfer_into",
+      "2:upload_menu_transfer"
+    ]
+  },
+  {
+    "id": "realtime-qa",
+    "name": "录音实时问答",
+    "group": "business",
+    "cat": "business",
+    "keywords": "录音实时问答 实时提问 语音问答 录音助手 问题 realtime questions answers voice qa",
+    "refs": [
+      "12:recording_realtime_qa.json"
+    ]
+  },
+  {
+    "id": "todo-board",
+    "name": "待办看板",
+    "group": "common",
+    "cat": "productivity",
+    "keywords": "待办看板 任务看板 看板视图 待办面板 task board kanban todo",
+    "refs": [
+      "2:icon_todo_board"
+    ]
+  },
+  {
+    "id": "summary-translate",
+    "name": "摘要翻译",
+    "group": "business",
+    "cat": "business",
+    "keywords": "摘要翻译 翻译摘要 纪要翻译 会议纪要 翻译总结 summary translation minutes",
+    "refs": [
+      "10:summaryTranslateArtwork"
+    ]
+  }
+]

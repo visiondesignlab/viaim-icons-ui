@@ -1,0 +1,121 @@
+﻿ID,名称,分类,关键词,原始来源（表号:名称）
+bluetooth-access,蓝牙使用授权,business,蓝牙使用授权 蓝牙权限 使用蓝牙 允许访问 授权设备 bluetooth access permission,2:bluetooth_auth
+earbuds-charge,耳机充电,business,耳机充电 耳机 充电盒 电源 电池 耳塞充电 charging earbuds power,2:earphone_charge_icon
+earbuds-add,添加耳机,business,添加耳机 配对 新设备 增加耳机 新增耳机 add pair new earbuds,2:earphone_setting_add
+speaker,扬声器,devices,扬声器 音箱 喇叭 播放 外放 音响 loudspeaker speaker sound,2:earphone_setting_speaker | 2:sf_horn
+device-connect,连接设备,business,连接设备 连接耳机 配对 设备互连 蓝牙连接 终端 connect device pairing,2:earphone_settings_connect
+conversation-awareness,对话感知,business,对话感知 语音感知 检测人声 对话识别 谈话 conversation awareness speech detection,2:earphone_settings_dialog_perception
+ear-tip-fit,耳塞贴合检测,business,耳塞贴合检测 耳塞套 耳帽 硅胶套 耳塞贴合度 贴合测试 ear tip fit testing,2:earphone_settings_earplugs
+head-control,头部动作控制,business,头部动作控制 头控 头部控制 头部动作 体感控制 head motion control,2:earphone_settings_headControl | 12:rise_head_motion_guide.json
+noise-control,噪声控制,business,噪声控制 噪音控制 降噪设置 降噪控制 噪声管理 noise control,2:earphone_settings_noise
+spatial-audio,空间音频,business,空间音频 空间声场 环绕声 环绕音效 全景声 spatial audio surround sound,2:earphone_settings_space_audio | 12:rise_spatial_audio.json
+firmware-update,固件升级,business,固件升级 设备更新 升级固件 系统更新 OTA firmware update upgrade,2:earphone_settings_update
+voice-control,语音控制,business,语音控制 语音指令 声控 唤醒词 语音操作 voice control command,2:earphone_settings_voiceControl
+stereo,立体声,business,立体声 立体声模式 音频回放 双耳播放 stereo audio,2:earphone_spatial_audio_mode_stereo | 12:rise_stereo_audio.json
+noise-auto,自动降噪,business,自动降噪 自适应降噪 智能降噪 环境噪音 adaptive automatic anc,2:setting_noise_auto
+transparency-mode,通透模式,business,通透模式 通透 环境声 环境音 听透 transparency ambient sound,2:setting_noise_transparent
+noise-cancellation,主动降噪,business,主动降噪 降噪模式 耳机降噪 消噪 降噪耳机 噪声抑制 active noise cancellation anc,2:settings_noise_reduction
+wear-detection,佩戴检测,business,佩戴检测 入耳检测 耳机佩戴感应 佩戴识别 in ear wear detection,2:earphone_settings_wear
+earbuds-location,查找耳机,business,查找耳机 耳机定位 耳机位置 地图标记 寻找耳机 查找设备 find my earbuds location,2:earphone_settings_search | 2:rise_find_my | 8:VIEarphoneFindMapMarkerView | 8:VIEarphoneFindEarphoneMapMarker
+case-location,查找充电盒,business,查找充电盒 充电盒位置 耳机盒定位 寻找耳机盒 地图标记 find my case location,8:VIEarphoneFindCaseMapMarker
+head-nod,点头,business,点头 头部动作 点头手势 上下点头 nod head motion,12:rise_head_motion_nod.json
+head-shake,摇头,business,摇头 头部动作 摇头手势 左右摇头 shake head motion,12:rise_head_motion_shake.json
+gesture-swipe,滑动手势,business,滑动手势 滑动 手指触控 划动 滑动控制 swipe slide gesture,12:rise_gesture_swipe.json
+gesture-pinch,捏按手势,business,捏按手势 捏合 双指捏按 捏压 手势控制 pinch squeeze gesture,12:rise_gesture_pinch.json
+verification-code,验证码,system,登录 验证码 短信 安全 校验 captcha passcode otp pin,2:common_captcha
+app-upgrade,应用升级,system,应用版本更新 更新软件 upgrade app update version,2:icon_app_upgrade
+feedback-history,反馈历史,communication,意见反馈 反馈记录 历史记录 feedback history,2:icon_mine_feedback_history
+data-migration,数据迁移,system,换机 数据传输 迁移 数据转移 transfer migration move data,2:icon_mine_migration
+audio-import,导入音频,media,音频导入 录音导入 导入录音 选择导入音频 音频文件 本地录音 audio import picker,2:recording_import_audio_picker
+audio-export,导出音频,media,音频导出 录音导出 导出录音 音频文件 audio export sound,2:record_export_audio
+transcript-export,导出转写稿,business,录音转文字 导出文字 转录文本 transcription transcript export,2:record_export_transscript
+import-from-space,从空间导入,business,资料库 导入空间文件 共享资料 space file import,2:import_space_file_top
+add-to-space,添加到空间,business,添加至空间 添加资料 录音文件 add to space,2:upload_menu_add_space | 2:record_addTo | 2:space_detail_add
+import-from-recordings,从录音导入,business,从录音列表导入 录音上传 空间资料 import from recording list,2:space_upload_from_record
+shared-uploader,资料上传者,business,上传人 共享资料上传者 空间成员 shared uploader owner,2:space_shared_uploader
+message-center,消息中心,communication,通知 消息入口 收件箱 首页消息 message center notifications inbox,2:nav_message_center | 2:icon_mine_message | 8:VIHomeNavigationMessageIcon
+keyboard-dismiss,收起键盘,editor,隐藏键盘 关闭键盘 编辑器 keyboard dismiss hide,2:ic_md_keyboard_dismiss | 6:keyboard.chevron.compact.down
+remove-favorite,移除收藏,actions,取消收藏 删除收藏 移除收藏 remove favorite unfavorite,2:icon_favor_delete
+membership-benefits,会员权益,business,录音会员权益 会员卡 特权 订阅 vip membership benefits premium,2:recording_vip
+usage-quota,用量额度,business,会员权益限制 免费用量限制 用量卡 余量 额度 usage quota limit free,2:limit_free_card | 2:premium_limit
+login-devices,登录设备管理,business,账号 登录设备 设备管理 安全 会话 login devices session management,2:login_device_management
+space-cover,空间封面,business,选择空间封面图标 编辑空间 资料库 封面选择 space cover picker,8:VISpaceIconOption
+login-mail,邮箱登录,system,电子邮件 邮箱登录 账号 邮件登录 mail email sign in login,2:login_mail
+login-phone,手机号登录,system,手机号登录 账号 短信验证 phone mobile login sign in,2:login_phone
+app-connection,应用连接,system,应用互联 连接应用 关联授权 app connection integration,2:icon_mine_application_connection
+web-guide,网页版指南,business,网页版使用指南 指引 教程 web browser guide manual,2:icon_mine_web_guide
+copy-code,复制代码,editor,代码块 复制代码 code copy snippet,2:code_copy
+copy-all,复制全部,editor,批量复制摘要 复制全文 全部复制 copy all text summary,2:record_copy_all | 2:ai_summary_copy_multi
+template-add,添加模板,editor,摘要模板 创建模板 模版 新建模板 template add create,2:template_add
+collaboration-group,协作群组,people,团队 合作 协作群组 共享空间 成员 team collaboration group,2:space_collaboration_group
+space-capacity,空间容量,business,空间容量权益 存储空间 存储用量 storage capacity space,2:plans_space_capacity
+share-passkey,分享密码,communication,分享密码 共享密钥 访问密钥 提取码 share password access key,2:share_password
+batch-add,批量添加,files,批量添加到 多选文件 添加多个 batch add multiple,2:multi_addTo
+batch-download,批量下载,files,多选文件 下载多个 批量下载 batch download multiple,2:multi_download
+batch-restore,批量恢复,files,批量还原 恢复多个 回收站 batch restore multiple,2:multi_restore
+batch-export,批量导出,files,多选文件 导出多个 批量导出 batch export multiple,2:multi_export
+batch-delete,批量删除,files,多选文件 批量移除 批量删除 batch delete multiple,2:multi_delete
+media-record,媒体录音,business,媒体录音 应用录音 系统声音 内录 音视频 音乐 a2dp media recording system audio playback,2:recording_a2dp | 2:recording_a2dp_picker | 2:record_type_a2dp | 2:record_type_a2dp_20 | 2:icon_widget_a2dp
+flash-call,闪录通话,business,闪录通话 通话闪录 电话录音 快速录音 耳机 一键通话录音 flash call quick record,2:recording_flash_call
+flash-mic,闪录麦克风,business,闪录麦克风 麦克风闪录 话筒 快速录音 耳机 现场闪录 mic microphone quick record,2:recording_flash_mic
+translation-record,翻译录音,business,翻译录音 语音翻译 实时翻译与录音 边录边译 同声传译 口译 translation recording simultaneous interpretation,2:recording_phone | 2:recording_phone_picker | 2:record_type_phone | 2:record_type_phone_20
+assistant-record,Vitana 录音,business,Vitana 录音 智能助手录音 语音对话 AI 录音入口 assistant voice recording,2:icon_vitana_record
+transcript-optimize,转写优化,business,转写优化 转录优化 语音转写 文字优化 录音选项 transcript optimization enhance transcription,2:recording_option_optimization
+microphone-access,麦克风权限,system,麦克风权限 录音授权 话筒权限 隐私 安全 microphone access permission authorization,2:recording_phone_auth
+record-settings,录音设置,business,录音设置 录音选项 录制偏好 recording preferences settings,2:icon_mine_set_record
+ai-settings,AI 设置,business,AI 设置 智能设置 人工智能偏好 助手选项 ai settings preferences,2:icon_mine_set_ai
+smart-title,智能标题,business,智能标题 生成标题 AI标题 自动命名 智能命名 smart title generate heading,2:ic_smart_title | 2:upload_menu_smart_title | 10:smartTitleArtwork | 12:smart_title_dark.json | 12:smart_title_light.json
+ai-play,AI 播放,business,AI 播放 智能播放 录音回放 音频 smart playback ai play,2:record_aiplay
+audio-convert,音质转换,business,音质转换 低音质录音转换 低质量音频 音质转化 audio quality convert recording,2:record_low_quality_covert
+audio-group,录音分组,business,录音分组 低音质录音分组 音频组合 录音列表 audio group recordings stack,2:record_low_quality_group
+split-speaker,转写稿发言人拆分,business,发言人拆分 说话人拆分 区分发言人 角色分离 speaker split separation diarization,2:record_split_speaker | 8:VIRecordDetailRoleSplitTag.icon
+retry-speaker,重新区分发言人,business,重新区分发言人 重新分离 重新识别说话人 重新拆分 角色区分 retry speaker separation diarization,2:record_split_speaker_retry
+language-detect,自动识别语言,reading,自动识别语言 语种检测 语言识别 自动检测 转写语言 automatic language detection recognize,2:record_language_auto_detect
+ai-extract,重新提取,business,重新提取 智能提取 再次提取 AI 摘要 要点 reextract extract key points,2:icon_ai_rextract
+regenerate,重新生成,business,重新生成 再次生成 AI 重试 刷新 regenerate retry refresh,2:record_regenerate
+regenerate-reply,重新生成回答,business,重新生成回答 重新回答 再答一次 对话回复 Vitana 助手 问答 regenerate reply answer chat,2:vitana_regenerate
+long-audio,长音频,media,长音频 长录音 时长 录音时长 long audio duration recording,2:plans_long_audio | 10:ultraAudioDuration.png
+multi-language,多语言,reading,多语言 多语种 支持语言 国际化 多国语言 multilingual locale languages,2:plans_multi_language | 10:multilingual.png
+audio-search,音频搜索,media,音频搜索 搜索音频 筛选音频 搜索录音 声音查找 audio search filter recording,2:search_filter_audio
+todo-follow,待办跟进,business,待办跟进 跟进待办 跟进事项 任务追踪 跟进工具栏 follow up todo task tracking,2:icon_todo_follow | 2:icon_follow_bar
+ai-expand,AI 扩写,business,AI 扩写 扩写文本 扩充 加长 增长 智能改写 ai rewrite lengthen extend text,2:icon_ai_lengthen
+ai-shorten,AI 缩写,business,AI 缩写 缩写文本 缩短 精简 压缩 智能改写 ai rewrite shorten condense text,2:icon_ai_shorten
+voice-to-text,语音转文字,business,语音转文字 语音转文本 音频转文字 录音转文字 语音转写 转录 转写入口 speech to text transcription stt asr,2:vitana_voice_transfer | 2:record_transfer_into | 2:upload_menu_transfer
+realtime-qa,录音实时问答,business,录音实时问答 实时提问 语音问答 录音助手 问题 realtime questions answers voice qa,12:recording_realtime_qa.json
+todo-board,待办看板,productivity,待办看板 任务看板 看板视图 待办面板 task board kanban todo,2:icon_todo_board
+summary-translate,摘要翻译,business,摘要翻译 翻译摘要 纪要翻译 会议纪要 翻译总结 summary translation minutes,10:summaryTranslateArtwork
+smart-capture,智能采集,business,聆听记忆 智能模式 自动录音 语音检测 smart capture listening,6:waveform.badge.magnifyingglass
+schedule-pause,计划暂停,business,聆听记忆 暂停计划 定时暂停 自动停止 预约 schedule pause listening,6:calendar.badge.clock
+listening-translate,耳听翻译,business,听译 实时翻译 同传 翻译耳机 listen interpretation,6:ear.badge.waveform
+desktop-agent,桌面智能体,business,桌面助手 电脑 智能助理 桌面连接 AI desktop agent,6:sparkles.tv
+mcp-connector,MCP 连接,business,拼图 服务接入 扩展 插件 工具 外部连接 mcp plugin integration,6:puzzlepiece.extension.fill
+desktop-download,下载桌面端,devices,客户端 电脑 安装 应用 desktop client software installer,6:display.and.arrow.down
+side-button,侧键按压,devices,设备按键 按钮 操作 手势 触发 按下 press button,6:button.vertical.left.press
+replay-15,后退 15 秒,media,录音回听 倒退15秒 后退15秒 快退15秒 快退 回退 rewind backward seek,6:gobackward.15
+forward-15,前进 15 秒,media,录音回听 前进15秒 快进15秒 快进 跳过 skip forward seek,6:goforward.15
+video-player,视频播放,media,影片 录像 影音 播放器 player video movie,6:play.rectangle.fill
+vocal-mic,手持麦克风,media,卡拉OK 音乐 话筒 唱歌 microphone singing music karaoke,6:music.mic | 6:music.microphone
+voice-message,语音消息,communication,语言留言 音频 聊天 声波 语音气泡 audio message voice chat,6:message.badge.waveform
+quote-message,引用消息,communication,引述 引用对话 引用回复 引号 消息气泡 quote reply,6:quote.bubble.fill
+notification-broadcast,通知播报,communication,消息提醒 播报 朗读通知 announce notifications broadcast,6:bell.and.waves.left.and.right
+meeting-group,多人会议,people,三人 团队 参会者 群组 会议 meeting conference members team,6:person.3.fill
+invite-member,邀请成员,people,添加用户 添加成员 增加发言人 新增联系人 邀请好友 add user invite,6:person.crop.circle.badge.plus
+remove-member,移除成员,people,删除用户 删除成员 移除发言人 移出群组 remove user,6:person.crop.circle.badge.minus
+applause,鼓掌,people,掌声 拍手 鼓励 clap hands,6:hands.clap
+idea,灵感,productivity,想法 灯泡 创意 提示 笔记 lightbulb inspiration idea,6:lightbulb.fill
+insert-link,插入链接,editor,添加链接 新建链接 网址 超链接 add url hyperlink insert,6:link.badge.plus
+text-selection,选择文本,editor,文字 框选 文本选择 选取 选择范围 text select range,6:selection.pin.in.out
+presentation,演示文稿,files,投影 投屏 幻灯片 简报 ppt slides presentation,6:rectangle.on.rectangle
+folder-create,新建文件夹,files,创建文件夹 新增文件夹 添加文件夹 新建目录 文件管理 add folder,6:folder.badge.plus
+restore-file,从回收站恢复,files,垃圾箱 还原文件 恢复文件 撤销删除 recover trash restore,6:arrow.up.bin
+image-add,添加图片,image,插入照片 上传图片 相册 新增图片 add insert photo,6:photo.badge.plus
+image-download,保存图片,image,下载图片 图片保存 存入相册 保存照片 save photo download image,6:photo.badge.arrow.down.fill
+place-search,搜索地点,travel,查找位置 地图 地点搜索 定位 附近 location find place,6:location.magnifyingglass
+wallet,钱包,life,生活服务 卡包 付款 支付 账单 余额 pay credit card,6:wallet.pass.fill
+quick-actions,快捷操作,interface,捷径 快捷指令 应用快捷方式 shortcuts quick action,6:square.stack.3d.up
+voice-style,自定义音色,business,自定义音色 自定义语音 音色选择 语音风格 人声 调整声音 耳机语音 voice style tone custom voice timbre,2:earphone_voice_custom
+audio-edit,编辑音频,media,编辑音频 音频编辑 编辑录音 音频剪辑 裁剪 音轨 波形 录音详情 audio edit recording trim waveform,2:record_detail_player_edit
+summary-template,摘要模板,business,摘要模板 会议纪要模板 录音摘要 模版 会议模板 AI 总结模板 summary template meeting minutes,2:record_template | 10:summaryTemplateArtwork | 10:summaryTemplateNumber.png
+dual-pairing,双设备配对,business,双设备配对 连接两台设备 双设备连接 蓝牙配对 手机配对 同时连接 multipoint dual pairing bluetooth two devices,12:pair_phone_black_dual.json | 12:pair_right_phone_black_dual.json
+gesture-long-press,长按手势,business,长按手势 长按不放 持续按压 耳机手势 充电盒 按住 long press hold gesture,12:rise_gesture_long_press.json | 12:rise_case_gesture_long_press.json
+gesture-double-press,双按手势,business,双按手势 双击 连按两次 按两下 按压两次 充电盒手势 double press double tap gesture,12:rise_case_gesture_double_press.json
