@@ -58,8 +58,48 @@ IconSite.productGallery=function createGallery(data,engine){
   return {collect,languages};
 };
 
-// Keep only nearby images decoded. A stale render may finish after a scroll,
-// filter change or navigation, but can never replace another card's contents.
+// Every network image has a deadline and can be cancelled when its card leaves.
+// A slow storage connection must never hold the entire gallery's queue forever.
+IconSite.productImage=async function loadProductImage(source,{signal,alt='',timeout=8000}={}){
+  const abortError=()=>new DOMException('Image request cancelled','AbortError');
+  function bounded(task){
+    return new Promise((resolve,reject)=>{
+      let timer;
+      const finish=(fn,value)=>{clearTimeout(timer);signal?.removeEventListener('abort',abort);fn(value)};
+      const abort=()=>finish(reject,abortError());
+      if(signal?.aborted){abort();return}
+      signal?.addEventListener('abort',abort,{once:true});
+      timer=setTimeout(()=>finish(reject,new Error('Image preparation timed out')),30000);
+      Promise.resolve(task).then(value=>finish(resolve,value),error=>finish(reject,error));
+    });
+  }
+  const result=await bounded(source);
+  const candidates=Array.isArray(result)?result:[result];
+  for(let n=0;n<candidates.length;n++){
+    try{
+      return await new Promise((resolve,reject)=>{
+        const image=new Image(),candidate=candidates[n];
+        let timer,url,owned=false,done=false;
+        function finish(error){
+          if(done)return;done=true;clearTimeout(timer);
+          signal?.removeEventListener('abort',abort);image.onload=image.onerror=null;
+          if(error){image.removeAttribute('src');if(owned)URL.revokeObjectURL(url);reject(error)}
+          else resolve(image);
+        }
+        const abort=()=>finish(abortError());
+        if(signal?.aborted){abort();return}
+        signal?.addEventListener('abort',abort,{once:true});
+        image.alt=alt;image.decoding='async';
+        image.onload=()=>finish();image.onerror=()=>finish(new Error('Image request failed'));
+        timer=setTimeout(()=>finish(new Error('Image request timed out')),timeout);
+        owned=typeof candidate!=='string';url=owned?URL.createObjectURL(candidate):candidate;
+        image.src=url;
+      });
+    }catch(error){if(signal?.aborted||n===candidates.length-1)throw error}
+  }
+};
+
+// Keep nearby images decoded and release cancelled work immediately on scroll.
 IconSite.productThumbnails=function createThumbnails(source){
   const pending=new Set(),visible=new Map();
   let running=0,observer;
@@ -67,32 +107,29 @@ IconSite.productThumbnails=function createThumbnails(source){
     pending.delete(card);
     const job=visible.get(card);
     if(!job)return;
-    visible.delete(card);
-    if(job.image){job.image.src='';job.image=null}
+    visible.delete(card);job.controller.abort();
+    if(job.image){job.image.removeAttribute('src');job.image=null}
     if(job.url)URL.revokeObjectURL(job.url);
     job.stage.replaceChildren();
     job.stage.setAttribute('aria-busy','true');
+    delete job.stage.dataset.loadError;
   }
   async function draw(card,job){
     const {stage}=job;
     try{
-      const result=await source(card.dataset.id);
-      if(visible.get(card)!==job)return;
-      const image=job.image=new Image();
-      image.alt=card.querySelector('h3').textContent;
-      image.decoding='async';
-      image.src=typeof result==='string'?result:(job.url=URL.createObjectURL(result));
-      await image.decode();
-      if(visible.get(card)!==job)return;
+      const image=await IconSite.productImage(source(card.dataset.id),{
+        signal:job.controller.signal,alt:card.querySelector('h3').textContent});
+      if(visible.get(card)!==job){if(image.src.startsWith('blob:'))URL.revokeObjectURL(image.src);return}
+      job.image=image;if(image.src.startsWith('blob:'))job.url=image.src;
       stage.replaceChildren(image);
     }catch{
       if(visible.get(card)!==job)return;
-      stage.textContent='图片加载失败，点击重试';
+      stage.textContent='图片加载失败，点击重试';stage.dataset.loadError='true';
     }
     stage.setAttribute('aria-busy','false');
   }
   function drain(){
-    while(running<2&&pending.size){
+    while(running<6&&pending.size){
       const card=pending.values().next().value;
       pending.delete(card);
       running++;
@@ -101,7 +138,7 @@ IconSite.productThumbnails=function createThumbnails(source){
   }
   function enqueue(card){
     if(visible.has(card))return;
-    visible.set(card,{stage:card.querySelector('.shot-stage')});
+    visible.set(card,{stage:card.querySelector('.shot-stage'),controller:new AbortController()});
     pending.add(card);drain();
   }
   function stop(){
@@ -124,5 +161,6 @@ IconSite.productThumbnails=function createThumbnails(source){
     },{rootMargin:'520px 0px'});
     watch(cards);
   }
-  return {reset,watch,stop};
+  function retry(card){discard(card);enqueue(card)}
+  return {reset,watch,stop,retry};
 };

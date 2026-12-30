@@ -8,6 +8,7 @@ import subprocess
 import sys
 
 from storage import CONFIG, ROOT, url, verified_manifest
+from thumbnail_cache import install as install_thumbnails
 
 OUTPUT = ROOT / 'dist'
 PAGES = ('index.html', 'studio.html', 'docs.html', 'corner-lab.html', 'product-ui.html')
@@ -55,7 +56,11 @@ def main():
 
     target = OUTPUT / 'assets/product-ui/catalog.json'
     target.parent.mkdir(parents=True)
-    target.write_text(json.dumps(rewrite(catalog), ensure_ascii=False, separators=(',', ':')) + '\n')
+    published = rewrite(catalog)
+    install_thumbnails(catalog, target.parent / 'thumb-cache')
+    for item in published['items']:
+        item['thumbnail']['previewSrc'] = 'thumb-cache/' + item['thumbnail']['sha256'] + '.webp'
+    target.write_text(json.dumps(published, ensure_ascii=False, separators=(',', ':')) + '\n')
     (OUTPUT / '.nojekyll').touch()
     commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
     (OUTPUT / 'release.json').write_text(json.dumps({'version': revision, 'revision': revision, 'basePath': '/tools/', 'sourceCommit': commit,

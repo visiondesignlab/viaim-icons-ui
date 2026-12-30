@@ -1,6 +1,7 @@
 """Validate production links, owned OSS URLs, and absence of private build material."""
 from html.parser import HTMLParser
 import json
+import hashlib
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -58,6 +59,17 @@ assert len({item['src'] for item in catalog['items']}) == 10040
 assert len({item['groupId'] for item in catalog['items']}) == 1496
 assert all('/originals/' in item['src'] and '/thumbnails/' in item['thumbnail']['src'] for item in catalog['items'])
 assert not catalog['simulation']['layouts']
+cache = {}
+for item in catalog['items']:
+    thumbnail = item['thumbnail']
+    path = OUTPUT / 'assets/product-ui' / thumbnail['previewSrc']
+    assert path.resolve().is_relative_to((OUTPUT / 'assets/product-ui/thumb-cache').resolve())
+    cache[path] = thumbnail
+for path, thumbnail in cache.items():
+    content = path.read_bytes()
+    assert len(content) == thumbnail['bytes']
+    assert hashlib.sha256(content).hexdigest() == thumbnail['sha256']
+assert len(cache) == 10010
 assert count > 200
 assert not errors, '\n'.join(errors)
 print(f'Production links and {count} screenshot references verified')

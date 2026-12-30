@@ -242,3 +242,14 @@ html:has(#shot-dialog[open]){overflow:hidden}
 .shot-card .shot-foot small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
 
 .shot-library-mode{scroll-margin-top:calc(var(--bar) + 12px)}
+
+/* Search and filters remain available while browsing long screenshot pages. */
+.shot-filter{position:sticky;top:calc(var(--bar) + 8px);z-index:35;background:var(--bg)}
+.shot-card,.shot-library-mode{scroll-margin-top:calc(var(--bar) + var(--filter-height,160px) + 24px)}
+@media(max-width:700px){
+  .shot-filter{padding:12px;top:calc(var(--bar) + 4px)}
+  .shot-facets{margin-top:8px;gap:8px}
+  .shot-filter .shot-filters{display:flex;flex-wrap:wrap;width:100%}
+  .shot-filter .shot-filters .shot-choice{flex:1 1 76px;max-width:none;min-width:0}
+  .shot-filter .shot-heading .mini{font-size:11px}
+}

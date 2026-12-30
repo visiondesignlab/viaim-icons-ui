@@ -11,7 +11,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
   let records,groups;
   let pageNumber=0,groupId='',grouped=true,totalRecords=0;
   let data,engine,viewer,dialog,opener,menu,active=true,busy=false,loading=false;
-  let previewToken=0,previewURL,readyKey,previewTask,openIntent=0;
+  let previewToken=0,previewURL,readyKey,previewTask,previewController,filterObserver,openIntent=0;
   const defaultMode='raw';
   let query='',current,variantId,locale,mode=defaultMode,scale=3,background='checker';
   const variant=()=>engine.variant(variantId);
@@ -371,6 +371,9 @@ IconSite.pages['product-ui'] = function initProductUI(){
         <aside class="reader-config" aria-label="大图导出设置">${controls(true)}</aside>
       </div>
     </dialog>`;
+    filterObserver?.disconnect();
+    filterObserver=new ResizeObserver(([entry])=>root.style.setProperty('--filter-height',(entry.borderBoxSize?.[0]?.blockSize||entry.target.getBoundingClientRect().height)+'px'));
+    filterObserver.observe(root.querySelector('.shot-filter'));
     dialog=$('shot-dialog');
     dialog.addEventListener('cancel',e=>{e.preventDefault();closeDialog()});
     dialog.addEventListener('click',e=>{if(e.target===dialog)closeDialog()});
@@ -614,13 +617,17 @@ IconSite.pages['product-ui'] = function initProductUI(){
   window.addEventListener('resize',placeMenu);
   window.addEventListener('scroll',e=>{if(menu&&e.target!==menu.list)placeMenu()},{capture:true,passive:true});
   function release(){
-    ++previewToken;++openIntent;readyKey=previewTask=null;
+    ++previewToken;++openIntent;previewController?.abort();readyKey=previewTask=null;
     if(previewURL)URL.revokeObjectURL(previewURL);
     previewURL=null;
     thumbs?.stop();more?.disconnect();
   }
+  function libraryThumbnail(id){
+    const thumbnail=records.get(id).thumbnail;
+    return [...new Set([thumbnail.previewSrc,thumbnail.src].filter(Boolean).map(src=>engine.resolve(src)))];
+  }
   function thumbnailSource(id){
-    if(data.library&&!local.items.has(id))return engine.resolve(records.get(id).thumbnail.src);
+    if(data.library&&!local.items.has(id))return libraryThumbnail(id);
     const settings={...config(id),scale:1};
     if(settings.mode==='raw'&&!local.items.has(id))return engine.resolve(engine.screenshot(id,settings.locale,settings.variantId).src);
     return engine.render(id,settings);
@@ -647,6 +654,8 @@ IconSite.pages['product-ui'] = function initProductUI(){
   function preview(){
     const key=[current,variantId,locale,mode,scale,dialog?.open].join('|');
     if(key===readyKey)return Promise.resolve(true);
+    previewController?.abort();
+    const controller=previewController=new AbortController();
     const panel=$('shot-preview'),token=++previewToken;
     const id=current,settings=config();
     readyKey=null;panel.replaceChildren();panel.setAttribute('aria-busy','true');
@@ -655,12 +664,12 @@ IconSite.pages['product-ui'] = function initProductUI(){
     previewTask=(async()=>{
       let url;
       try{
-        if(data.library&&!uploading()&&mode==='raw'&&!dialog.open)url=engine.resolve(find(id).thumbnail.src);
+        if(data.library&&!uploading()&&mode==='raw'&&!dialog.open)url=libraryThumbnail(id);
         else {const blob=await engine.render(id,settings);
         if(!active||token!==previewToken)return false;
         url=URL.createObjectURL(blob);}
-        const img=new Image();img.alt=find(id).name;img.src=url;
-        await img.decode();
+        const img=await IconSite.productImage(url,{signal:controller.signal,alt:find(id).name});
+        url=img.src;
         if(!active||token!==previewToken){URL.revokeObjectURL(url);return false}
         readyKey=key;previewURL=url;
         panel.replaceChildren(img);
@@ -760,7 +769,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
       case 'more':break;
       case 'browse':$('query').focus({preventScroll:true});root.querySelector('.shot-filter').scrollIntoView({block:'start'});break;
       case 'settings':$('ui-device').focus({preventScroll:true});root.querySelector('.shot-controls').scrollIntoView({block:'center'});break;
-      case 'open':openDialog(b,id);break;
+      case 'open':if(b.dataset.loadError){thumbs.retry(b.closest('.shot-card'));break}openDialog(b,id);break;
       case 'close':closeDialog();break;
       case 'download':download([id||current],false);break;
       case 'zip':download([...selected],true);break;
