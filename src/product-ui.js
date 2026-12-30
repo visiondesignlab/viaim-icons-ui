@@ -829,7 +829,11 @@ IconSite.pages['product-ui'] = function initProductUI(){
     const bar=$('shot-count');
     bar.textContent='正在加载完整图库…';bar.setAttribute('aria-busy','true');
     completeTask=(async()=>{
-      try{installCatalog(await IconSite.productCatalog(new URL('catalog-index.json',catalogURL)));return true}
+      try{
+        installCatalog(await IconSite.productCatalog(new URL('catalog-index.json',catalogURL)));
+        if(active&&$('shot-grid'))filterCards();
+        return true;
+      }
       catch{bar.textContent='完整图库加载失败，请重试搜索、筛选或翻页。';return false}
       finally{completeTask=null;bar.setAttribute('aria-busy','false')}
     })();return completeTask;
