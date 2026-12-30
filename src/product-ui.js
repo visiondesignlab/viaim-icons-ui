@@ -795,10 +795,10 @@ IconSite.pages['product-ui'] = function initProductUI(){
     loading=true;
     try{
       if(location.protocol==='file:')throw new Error();
-      const r=await fetch(catalogURL,{cache:'no-cache'});
-      if(!r.ok)throw new Error();
-      const next=await r.json();
-      if(!next.items?.length||!next.mockupVariants?.length)throw new Error();
+      const next=await IconSite.productCatalog(catalogURL,attempt=>{
+        const wait=root.querySelector('.shot-wait');
+        if(wait)wait.textContent='连接中断，正在重新加载界面…（'+attempt+'/3）';
+      });
       data=next;records=new Map(data.items.map(i=>[i.id,i]));groups=new Map();
       for(const item of data.items){if(!groups.has(item.groupId))groups.set(item.groupId,[]);groups.get(item.groupId).push(item)}
       local=IconSite.productUploads(data);engine=IconSite.productExporter(data,catalogURL,local.items);

@@ -1,3 +1,20 @@
+// Recover from interrupted transfers of the complete catalog before asking for
+// manual intervention. The timeout includes reading and parsing the body.
+IconSite.productCatalog=async function loadProductCatalog(url,onRetry=()=>{}){
+  for(let attempt=0;attempt<3;attempt++){
+    if(attempt){onRetry(attempt+1);await new Promise(resolve=>setTimeout(resolve,attempt*300))}
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+    try{
+      const response=await fetch(url,{cache:'no-cache',signal:controller.signal});
+      if(!response.ok)throw new Error('Catalog request failed');
+      const data=await response.json();
+      if(!data.items?.length||!data.mockupVariants?.length)throw new Error('Incomplete screenshot catalog');
+      return data;
+    }catch(error){if(attempt===2)throw error}
+    finally{clearTimeout(timer)}
+  }
+};
+
 // A bundled page can be rendered with several screens. Each imported file
 // represents exactly one screen. Counts and selection use distinct item ids.
 IconSite.productGallery=function createGallery(data,engine){
