@@ -15,6 +15,11 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     return url.href;
   };
   const variant = (id=data.defaultVariantId) => data.mockupVariants.find(v=>v.id===id);
+  function variantFor(id,requested) {
+    const source=data.library&&!uploads.has(id)&&records.get(id),v=variant(requested);
+    if(!source)return v;
+    return v?.deviceId===source.deviceId&&v?.viewId===source.viewId?v:variant(source.variantId);
+  }
   function screenshot(id,locale,variantId) {
     if(uploads.has(id))return uploads.get(id);
     if(data.library)return records.get(id);
@@ -55,11 +60,13 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     return {size:end.map((x,i)=>x-start[i]),inset:start.map(x=>-x)};
   }
   const dimensions=(mode,scale,variantId,id)=>{
+    variantId=variantFor(id,variantId)?.id||variantId;
     const shot=data.library&&records.get(id);
     return shot&&mode==='raw'?[shot.width,shot.height].map(n=>Math.round(n*scale/shot.nativeScale)):geometry(mode,variantId).size.map(n=>n*scale);
   };
   const suffix=(id,mode)=>data.library?(mode==='raw'?'':'_'+id):variant(id).simulated?'_'+id+'_simulated':'';
   function filename(id,{locale,mode,scale,variantId}) {
+    variantId=variantFor(id,variantId)?.id||variantId;
     const style={raw:'original',shadow:'mockup-shadow',clean:'mockup-no-shadow'}[mode];
     const custom=uploads.get(id);
     if(custom){
@@ -69,6 +76,7 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     return `viaim_${id}_${data.library?records.get(id).language:locale}${suffix(variantId,mode)}_${style}@${scale}x.png`;
   }
   async function render(id,{locale,mode,scale,variantId=data.defaultVariantId}) {
+    variantId=variantFor(id,variantId)?.id||variantId;
     const v=variant(variantId),shot=screenshot(id,locale,variantId);
     if(!v||!shot||!['raw','shadow','clean'].includes(mode)||![1,2,3].includes(scale))
       throw new Error('请选择有效的截图与导出设置。');
@@ -125,7 +133,12 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     // Snapshot all per-image choices before the first async render.
     const jobs=ids.map(id=>{
       const item=uploads.get(id);
-      return item?{...config,variantId:item.variantId,mode:item.mode,scale:item.scale}:data.library?{...config,locale:records.get(id).language,variantId:config.variantId,scale:config.mode==='raw'&&config.scale===records.get(ids[0]).nativeScale?records.get(id).nativeScale:config.scale}:config;
+      if(item)return {...config,variantId:item.variantId,mode:item.mode,scale:item.scale};
+      if(!data.library)return config;
+      const source=records.get(id),model=variantFor(id,config.variantId);
+      return {...config,locale:source.language,variantId:model.id,
+        mode:config.mode==='shadow'&&!model.shadow?'clean':config.mode,
+        scale:config.mode==='raw'&&config.scale===records.get(ids[0]).nativeScale?source.nativeScale:config.scale};
     });
     for(const [index,id] of ids.entries()){
       progress(index+1,ids.length);
@@ -135,7 +148,7 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     const {locale,scale,mode,variantId}=config;
     const notes=local?['viaim · 我的截图',...ids.map((id,i)=>filename(id,jobs[i]))]:
       ['viaim · '+data.sourceLabel,'原始截图来源 '+(data.sourceLabelDetail||data.sourceCommit),
-      v.deviceLabel+' / '+v.viewLabel+' / '+v.colorLabel,
+      data.library?'机型与方向逐张跟随原始截图':v.deviceLabel+' / '+v.viewLabel+' / '+v.colorLabel,
       `${locale} · ${mode} · @${scale}x · ${ids.length} 张`,
       v.simulated?data.simulation.note:'原生界面截图',...ids];
     files['说明.txt']=fflate.strToU8(notes.join('\n'));
@@ -146,5 +159,5 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     images.delete(item.src);
     for(const key of renders.keys())if(key.startsWith(item.id+'|'))renders.delete(key);
   }
-  return {resolve,variant,screenshot,geometry,dimensions,filename,render,archive,forget};
+  return {resolve,variant,variantFor,screenshot,geometry,dimensions,filename,render,archive,forget};
 };

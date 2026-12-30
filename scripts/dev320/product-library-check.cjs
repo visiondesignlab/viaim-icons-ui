@@ -23,3 +23,14 @@ for(const language of data.locales){
  assert(selected.rows.every(i=>i.language===language.id));
 }
 console.log('V7 source completeness, grouping, filters, native dimensions and sample exclusion passed');
+
+// Every real source keeps its capture device/view even when an old URL or batch
+// carries a different model. Compatible finishes of the same view remain valid.
+for(const item of [...new Map(data.items.map(i=>[i.deviceId+'/'+i.viewId,i])).values()]){
+ for(const requested of data.mockupVariants){
+  const model=engine.variantFor(item.id,requested.id);
+  assert.equal(model.deviceId,item.deviceId);assert.equal(model.viewId,item.viewId);
+  if(requested.deviceId===item.deviceId&&requested.viewId===item.viewId)assert.equal(model.id,requested.id);
+ }
+}
+console.log('Source device/view invariants passed');

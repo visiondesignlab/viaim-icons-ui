@@ -37,17 +37,20 @@ IconSite.pages['product-ui'] = function initProductUI(){
   const fields={shot:'截图版本',device:'机型',view:'视角',color:'颜色',locale:'截图语言',scale:'导出倍率',export:'导出样式'};
   const values=()=>({shot:current,device:variant().deviceId,view:variant().viewId,color:variant().colorId,locale:uploading()?find(current).language:locale,scale:String(scale),export:mode});
   function options(key){
-    const v=variant(),models=data.mockupVariants.filter(m=>m.deviceId===v.deviceId);
+    const v=variant(),locked=data.library&&!uploading(),models=data.mockupVariants.filter(m=>m.deviceId===v.deviceId&&(!locked||m.viewId===v.viewId));
     switch(key){
       case 'shot':return (data.library&&!uploading()?groups.get(find(current).groupId):visibleRows().length?visibleRows():[find(current)]).map(i=>[i.id,data.library&&!uploading()?versionName(i):i.name]);
-      case 'device':return unique(data.mockupVariants,key);
+      case 'device':return unique(locked?[v]:data.mockupVariants,key);
       case 'view':case 'color':return unique(models,key);
-      case 'locale':return uploading()?gallery.languages:data.locales.filter(l=>!data.library||groups.get(find(current).groupId).some(i=>i.language===l.id)).map(l=>[l.id,l.label]);
+      case 'locale':return uploading()?gallery.languages:data.locales.filter(l=>!data.library||groups.get(find(current).groupId).some(i=>i.language===l.id&&i.deviceId===find(current).deviceId&&i.viewId===find(current).viewId)).map(l=>[l.id,l.label]);
       case 'scale':return [1,2,3].map(s=>[String(s),'@'+s+'x']);
       case 'export':return [['raw',uploading()?'我的截图 · 无机模':'原始截图 · 无机模'],['clean','机模 · 无阴影'],['shadow','机模 · 带阴影',!v.shadow]];
     }
   }
-  function normalize(){if(!variant().shadow&&mode==='shadow')mode='clean'}
+  function normalize(){
+    if(data.library&&!uploading())variantId=engine.variantFor(current,variantId).id;
+    if(!variant().shadow&&mode==='shadow')mode='clean';
+  }
   function activate(id){
     const item=local.items.get(id);
     current=id;
@@ -193,12 +196,14 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if(url.href!==location.href)IconSite.replaceURL(url);
   }
   function setSetting(key,val){
+    if(data.library&&!uploading()&&['device','view'].includes(key))return;
     if(key==='shot')activate(val);
     else if(key==='scale')scale=Number(val);
     else if(key==='export')mode=val;
     else if(key==='locale'){
       if(uploading())find(current).language=val;else if(data.library){
-        const currentItem=find(current),matches=groups.get(currentItem.groupId).filter(i=>i.language===val);
+        const currentItem=find(current),matches=groups.get(currentItem.groupId).filter(i=>i.language===val&&i.deviceId===currentItem.deviceId&&i.viewId===currentItem.viewId);
+        if(!matches.length)return;
         activate((matches.find(i=>i.variantId===currentItem.variantId)||matches[0]).id);
       }else locale=val;
     }
@@ -389,13 +394,16 @@ IconSite.pages['product-ui'] = function initProductUI(){
     },{rootMargin:'800px 0px'});
   }
   function cardMeta(card,item){
-    if(data.library&&!uploading()){card.style.setProperty('--shot-ratio',item.width+' / '+item.height);return}
-    if(!uploading())return;
-    const v=engine.variant(item.variantId);
-    const language=gallery.languages.find(([id])=>id===item.language)?.[1];
-    card.querySelector('small').title=card.querySelector('small').textContent=[language,v.deviceLabel,v.viewLabel,local.describe(item,v)].join(' · ');
-    const [w,h]=engine.dimensions(item.mode,1,item.variantId);
-    card.style.setProperty('--shot-ratio',w+' / '+h);
+    const custom=local.items.has(item.id),v=engine.variant(item.variantId||variantId);
+    const language=gallery.languages.find(([id])=>id===item.language)?.[1]||'未标注语言';
+    const tags=[['language','语言',language],['device','机型',v.deviceLabel],['view','视角',v.viewLabel],
+      ...custom?[['source','来源','我的截图'],['size','尺寸',item.width+' × '+item.height]]:
+      [['region','地区',item.region||'未标注地区'],['purpose','用途',item.purpose||'界面截图']]];
+    card.querySelector('.shot-tags').replaceChildren(...tags.map(([key,label,value])=>{
+      const tag=document.createElement('li');tag.dataset.tag=key;tag.textContent=value;tag.setAttribute('aria-label',label+'：'+value);return tag;
+    }));
+    if(data.library&&!custom){card.style.setProperty('--shot-ratio',item.width+' / '+item.height);return}
+    if(custom){const [w,h]=engine.dimensions(item.mode,1,item.variantId);card.style.setProperty('--shot-ratio',w+' / '+h)}
   }
   function appendCards(initial=false){
     const start=pageNumber*24;
@@ -410,14 +418,13 @@ IconSite.pages['product-ui'] = function initProductUI(){
         ${custom?button('remove','移除截图','trash'):''}
         ${bookmarkButton()}<button class="shot-check" data-act="select" role="checkbox" aria-checked="false">${ui('check',15)}</button></div>
         <button class="shot-stage" data-act="open"><span></span></button>
-        <div class="shot-foot"><div><h3></h3><small></small></div>
-        <div>${button('open','预览','eye')}${button('download','下载截图','download')}</div></div>`;
+        <div class="shot-foot"><div><h3></h3></div>
+        <div>${button('open','预览','eye')}${button('download','下载截图','download')}</div></div><ul class="shot-tags" aria-label="截图标签"></ul>`;
       card.querySelector('code').textContent=custom?i.width+' × '+i.height+' px':data.library?i.sourceNode:i.id;
       card.querySelector('h3').textContent=i.name;
       card.querySelector('h3').title=i.name;
-      card.querySelector('small').title=card.querySelector('small').textContent=data.library&&!custom?versionName(i):i.module;
       if(i.versions?.length>1){
-        const versions=document.createElement('button');versions.className='plain shot-versions';versions.dataset.act='versions';versions.textContent='查看全部 '+i.versions.length+' 个版本';card.querySelector('.shot-foot').after(versions);
+        const versions=document.createElement('button');versions.className='raised shot-versions';versions.dataset.act='versions';versions.innerHTML='<span>查看全部 '+i.versions.length+' 个版本</span>'+ui('chevron-right',16);card.append(versions);
       }
       for(const [action,label] of [['select','选择'],['download','下载'],['remove','移除'],['open','查看']]){
         card.querySelector('[data-act='+action+']')?.setAttribute('aria-label',label+i.name);
@@ -534,7 +541,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     for(const el of all('[data-name]'))el.title=el.textContent=find(current).name;
     for(const el of all('[data-pixels]'))el.textContent=dimensions.join(' × ')+' px';
     for(const el of all('[data-kind]'))el.textContent=custom?'我的截图':'V7 原始截图';
-    for(const el of all('.shot-source'))el.textContent=(custom?'当前屏幕建议 '+size+'。图片仅在本页处理，刷新后清除。':'缩略预览，放大读取原图。选择「原始截图 · 无机模」和 @'+find(current).nativeScale+'x 可下载原始文件。机模合成保持完整画面、等比适配。')+
+    for(const el of all('.shot-source'))el.textContent=(custom?'当前屏幕建议 '+size+'。图片仅在本页处理，刷新后清除。':'缩略预览，放大读取原图。选择「原始截图 · 无机模」和 @'+find(current).nativeScale+'x 可下载原始文件。机型与方向跟随原始截图固定。')+
       (v.shadow?'':'当前视角无独立阴影。')+'底色仅用于预览。';
     syncBackground();selection();
   }
@@ -768,7 +775,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
       case 'versions':groupId=find(id).groupId;filterCards(true);root.querySelector('[data-act=back-groups]').focus();break;
       case 'more':break;
       case 'browse':$('query').focus({preventScroll:true});root.querySelector('.shot-filter').scrollIntoView({block:'start'});break;
-      case 'settings':$('ui-device').focus({preventScroll:true});root.querySelector('.shot-controls').scrollIntoView({block:'center'});break;
+      case 'settings':$('ui-export').focus({preventScroll:true});root.querySelector('.shot-controls').scrollIntoView({block:'center'});break;
       case 'open':if(b.dataset.loadError){thumbs.retry(b.closest('.shot-card'));break}openDialog(b,id);break;
       case 'close':closeDialog();break;
       case 'download':download([id||current],false);break;

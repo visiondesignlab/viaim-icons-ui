@@ -235,7 +235,12 @@ html:has(#shot-dialog[open]){overflow:hidden}
 .shot-library-mode,.shot-pagination{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}
 .shot-pagination{justify-content:center}
 .shot-library-mode #group-context{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
-.shot-versions{margin:0 12px 12px;align-self:flex-start}
+.shot-versions{margin:12px 0 0;width:100%;min-height:36px;justify-content:space-between;padding-inline:12px;font-size:13px;box-shadow:none}
+.shot-versions svg{flex:none}
+.shot-tags{list-style:none;margin:8px 2px 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.shot-tags li{max-width:100%;padding:2px 7px;border:1px solid var(--edge);border-radius:6px;background:var(--tile);color:var(--fg);font-size:11px;line-height:18px;overflow-wrap:anywhere}
+#shots[data-local=true] .shot-card:not(:only-child) .shot-stage{grid-area:1/1/4/2}
+#shots[data-local=true] .shot-card:not(:only-child) .shot-tags{grid-column:2;margin:8px 0 0}
 .shot-filters{flex-wrap:wrap}
 .shot-card{align-self:start}
 .shot-card code{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

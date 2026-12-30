@@ -61,7 +61,8 @@ const catalog=JSON.parse(fs.readFileSync('assets/product-ui/catalog.json','utf8'
     assert.equal(await p.evaluate(()=>document.activeElement.id),selector.slice(1));
     await p.keyboard.press('ArrowDown');await p.screenshot({path:path.join(out,width+'-'+selector.slice(1)+'-keys.png')});await p.keyboard.press('Escape');
    }
-   await choose('#ui-device','iphone-duo');await p.waitForSelector('#shot-preview img');
+   const duo=catalog.items.find(i=>i.deviceId==='iphone-duo'&&catalog.mockupVariants.filter(v=>v.deviceId===i.deviceId&&v.viewId===i.viewId).length>1);
+   await go('shot='+duo.id);await p.waitForSelector('#shot-preview img');
    await p.locator('#ui-color').click();assert.equal((await p.evaluate(auditWebSelect,{triggerSelector:'#ui-color'})).ok,true);
    await p.screenshot({path:path.join(out,width+'-ui-color-pointer.png')});await p.locator('.shot-menu [role=option]').last().click();
    await p.locator('#ui-color').focus();await p.keyboard.press('ArrowDown');await p.screenshot({path:path.join(out,width+'-ui-color-keys.png')});await p.keyboard.press('End');await p.keyboard.press('Home');await p.keyboard.press('Escape');
