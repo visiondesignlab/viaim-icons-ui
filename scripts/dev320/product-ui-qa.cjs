@@ -151,7 +151,8 @@ fs.mkdirSync(out,{recursive:true});
     assert(await p.isDisabled('#ui-color'));
     assert.equal(url('export'),'clean');
     assert.equal(await read('#ui-export'),'机模 · 无阴影');
-    assert.equal(await p.locator('.shot-stage img').evaluateAll(imgs=>imgs.filter(img=>img.naturalWidth===476&&img.naturalHeight===976).length),6);
+    await p.waitForFunction(()=>[...document.querySelectorAll('.shot-stage img')]
+      .filter(img=>img.naturalWidth===476&&img.naturalHeight===976).length===6);
     await shot('desktop');
     const framed=await save('#shots-panel [data-act=download]');
     assert.deepEqual(imageSize(framed.bytes),[1428,2928]);
