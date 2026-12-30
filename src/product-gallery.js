@@ -4,24 +4,35 @@ IconSite.productGallery=function createGallery(data,engine){
   const variants=data.mockupVariants;
   const devices=[...new Map(variants.map(v=>[v.deviceId,v.deviceLabel]))];
   const languages=[...data.locales.map(l=>[l.id,l.label]),['unknown','未标注']];
-  const builtins=data.items.flatMap(item=>variants.flatMap(v=>
+  const builtins=data.library?data.items.map(item=>({item,language:item.language,v:engine.variant(item.variantId)})):data.items.flatMap(item=>variants.flatMap(v=>
     data.locales.filter(l=>engine.screenshot(item.id,l.id,v.id)).map(l=>({item,language:l.id,v}))));
   function viewName(v,device){
-    const color=variants.some(other=>other.deviceId===v.deviceId&&other.colorId!==v.colorId);
+    const color=!data.library&&variants.some(other=>other.deviceId===v.deviceId&&other.colorId!==v.colorId);
     return [!device&&v.deviceLabel,v.viewLabel,color&&v.colorLabel].filter(Boolean).join(' · ');
   }
-  function collect(files,query,filters,saved){
+  function collect(files,query,filters,saved,browse={}){
     const catalog=files?files.map(item=>({item,language:item.language,v:engine.variant(item.variantId)})):builtins;
-    const entries=saved?catalog.filter(({item})=>saved.has(item.id)):catalog;
+    let entries=saved?catalog.filter(({item})=>saved.has(item.id)):catalog;
+    if(data.library&&!files&&browse.groupId)entries=entries.filter(({item})=>item.groupId===browse.groupId);
     const q=query.trim().toLowerCase();
-    const source=q?entries.filter(({item})=>[item.id,item.name,item.module].join(' ').toLowerCase().includes(q)):entries;
-    const {language,device,view}=filters;
+    const source=q?entries.filter(({item})=>[item.id,item.sourceNode,item.name,item.aliases,item.module,item.language].join(' ').toLowerCase().includes(q)):entries;
+    const {language,device,view,region,purpose}=filters;
     const matchesLanguage=r=>!language||r.language===language;
     const matchesDevice=r=>!device||r.v.deviceId===device;
     const matchesView=r=>!view||r.v.id===view;
-    const byLanguage=source.filter(matchesLanguage);
+    const regional=source.filter(r=>(!region||r.item.region===region)&&(!purpose||r.item.purpose===purpose));
+    const byLanguage=regional.filter(matchesLanguage);
     const byDevice=byLanguage.filter(matchesDevice);
-    const rows=[...new Map(byDevice.filter(matchesView).map(r=>[r.item.id,r.item])).values()];
+    let rows=[...new Map(byDevice.filter(matchesView).map(r=>[r.item.id,r.item])).values()];
+    const total=rows.length;
+    if(data.library&&!files){
+      if(browse.groupId)rows=rows.filter(i=>i.groupId===browse.groupId);
+      else if(browse.grouped){
+        const groups=new Map();
+        for(const item of rows){if(!groups.has(item.groupId))groups.set(item.groupId,[]);groups.get(item.groupId).push(item)}
+        rows=[...groups.values()].map(items=>({...items.find(i=>i.id===browse.current)||items[0],versions:items}));
+      }
+    }
     function menu(title,options,key,candidates){
       const available=new Set(entries.map(key));
       const counts=new Map([['',new Set()]]);
@@ -35,8 +46,10 @@ IconSite.productGallery=function createGallery(data,engine){
         return [id,label,!!id&&!n,n];
       });
     }
-    return {rows,menus:{
-      language:menu('语言',languages,r=>r.language,source.filter(matchesDevice).filter(matchesView)),
+    return {rows,total:browse.groupId?rows.length:total,menus:{
+      region:menu('地区',[...new Set(data.items.map(i=>i.region).filter(Boolean))].map(x=>[x,x]),r=>r.item.region,source.filter(matchesLanguage).filter(matchesDevice).filter(matchesView).filter(r=>!purpose||r.item.purpose===purpose)),
+      purpose:menu('用途',[...new Set(data.items.map(i=>i.purpose).filter(Boolean))].map(x=>[x,x]),r=>r.item.purpose,source.filter(matchesLanguage).filter(matchesDevice).filter(matchesView).filter(r=>!region||r.item.region===region)),
+      language:menu('语言',languages,r=>r.language,regional.filter(matchesDevice).filter(matchesView)),
       // Changing the device releases any specific view on the old model.
       device:menu('机型',devices,r=>r.v.deviceId,byLanguage),
       view:menu('视角',variants.filter(v=>!device||v.deviceId===device).map(v=>[v.id,viewName(v,device)]),r=>r.v.id,byDevice)
@@ -55,6 +68,7 @@ IconSite.productThumbnails=function createThumbnails(source){
     const job=visible.get(card);
     if(!job)return;
     visible.delete(card);
+    if(job.image){job.image.src='';job.image=null}
     if(job.url)URL.revokeObjectURL(job.url);
     job.stage.replaceChildren();
     job.stage.setAttribute('aria-busy','true');
@@ -64,7 +78,7 @@ IconSite.productThumbnails=function createThumbnails(source){
     try{
       const result=await source(card.dataset.id);
       if(visible.get(card)!==job)return;
-      const image=new Image();
+      const image=job.image=new Image();
       image.alt=card.querySelector('h3').textContent;
       image.decoding='async';
       image.src=typeof result==='string'?result:(job.url=URL.createObjectURL(result));

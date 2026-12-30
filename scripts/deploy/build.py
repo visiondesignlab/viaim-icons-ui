@@ -27,7 +27,7 @@ def main():
     allowed = [ROOT / page for page in PAGES] + list(ROOT.glob('*.css'))
     allowed += [ROOT / 'src' / (name + '.js') for name in SCRIPTS]
     allowed += [p for name in ('vendor', 'svg') for p in (ROOT / name).rglob('*') if p.is_file() and not p.name.startswith('.')]
-    allowed += [ROOT / 'review/viaim-dev320-24px.zip', ROOT / 'review/product-ui/views/index.html',
+    allowed += [ROOT / 'review/viaim-dev320-24px.zip',
                 ROOT / 'design/dev320/映射清单.csv']
     catalog_bytes = (ROOT / 'assets/product-ui/catalog.json').read_bytes()
     revision = hashlib.sha256(b''.join(p.read_bytes() for p in sorted(allowed)) + catalog_bytes +

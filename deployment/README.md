@@ -47,3 +47,17 @@ python scripts/deploy/package.py
 源码、发布 ZIP 和 OSS 清单按版本保留。主站回退固定的工具产物版本并重新构建即可恢复；截图以内容哈希命名，回滚不需要覆盖或删除 OSS 文件。旧功能移除与工具站首次发布是两次独立的主站发布，可分别回滚。远端对象删除不属于此发布流程。
 
 本地导入截图继续仅在当前标签页处理，未增加云端个人上传功能。
+
+
+## Capture V7 全量图库
+
+从已审核 CSV 导入完整来源记录，SHA-256 去重仅作用于物理文件。页面组来自评估 CSV 的「页面组」字段，语言、地区、用途分别保留。原始文件保持不变；本地发布素材为被 Git 忽略的硬链接。
+
+```sh
+python scripts/deploy/import_v7.py --originals /absolute/path/to/originals --review /absolute/path/to/review
+python scripts/deploy/sync_oss_batch.py --credentials-config /absolute/path/to/local-config.json
+```
+
+批量上传使用官方 OSS SDK 签名与 curl 连接池，签名只通过 stdin 传递；拒绝覆盖已有对象，匿名下载后核验全部文件的 SHA-256 与生产 Origin CORS。成功项记在本机 `.deploy/oss-verified.jsonl`，可续传。所有文件通过后才更新发布清单。CI 使用匿名 HEAD 核对全部对象大小、可读性和 CORS，不重复下载约 6 GB 原图；全字节核验在上传阶段完成。
+
+旧样片与模拟截图不进入新清单或发布包，远端历史版本对象保留，避免破坏已发布旧版本。需要本地原图时重新执行导入，仓库只保存来源元数据与资源清单。

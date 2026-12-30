@@ -230,3 +230,15 @@ html:has(#shot-dialog[open]){overflow:hidden}
 @media(max-width:900px){
   #shots-panel .shot-bar [data-act=bookmark]{margin-left:0}
 }
+
+/* Full screenshot library: bounded pages and ordinary uniform controls. */
+.shot-library-mode,.shot-pagination{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}
+.shot-pagination{justify-content:center}
+.shot-library-mode #group-context{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.shot-versions{margin:0 12px 12px;align-self:flex-start}
+.shot-filters{flex-wrap:wrap}
+.shot-card{align-self:start}
+.shot-card code{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shot-card .shot-foot small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+
+.shot-library-mode{scroll-margin-top:calc(var(--bar) + 12px)}

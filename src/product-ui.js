@@ -8,43 +8,52 @@ IconSite.pages['product-ui'] = function initProductUI(){
   const selections={builtin:new Set(),local:new Set(),savedBuiltin:new Set(),savedLocal:new Set()};
   let savedOnly=false;
   let selected, local, lastBuiltin, lastUpload, importing=false;
+  let records,groups;
+  let pageNumber=0,groupId='',grouped=true,totalRecords=0;
   let data,engine,viewer,dialog,opener,menu,active=true,busy=false,loading=false;
   let previewToken=0,previewURL,readyKey,previewTask,openIntent=0;
-  const defaultMode='clean';
+  const defaultMode='raw';
   let query='',current,variantId,locale,mode=defaultMode,scale=3,background='checker';
   const variant=()=>engine.variant(variantId);
   const uploading=()=>local?.items.has(current);
   const itemsFromUploads=()=>[...local.items.values()].reverse();
   const config=(id=current)=>{
-    const item=local.items.get(id);
+    const item=local.items.get(id),record=records?.get(id);
+    if(!item&&data?.library)return {locale:record.language,mode,scale:id===current?scale:record.nativeScale,variantId:id===current?variantId:record.variantId};
     return item?{locale,mode:item.mode,scale:item.scale,variantId:item.variantId}:{locale,mode,scale,variantId};
   };
-  const find=id=>local.items.get(id)||data.items.find(item=>item.id===id);
-  const filterNames={language:'语言',device:'机型',view:'视角'};
-  const filters={language:'',device:'',view:''};
+  const find=id=>local.items.get(id)||records.get(id);
+  const filterNames={language:'语言',device:'机型',view:'视角',region:'地区',purpose:'用途'};
+  const filters={language:'',device:'',view:'',region:'',purpose:''};
   let gallery,thumbs,menus,rows=[],more;
-  const isFiltered=()=>!!(query||Object.values(filters).some(Boolean));
+  const visibleRows=()=>rows.slice(pageNumber*24,pageNumber*24+24);
+  const versionName=i=>[i.name,data.locales.find(l=>l.id===i.language)?.label,engine.variant(i.variantId).deviceLabel,engine.variant(i.variantId).viewLabel,i.region,i.sourceNode].filter(Boolean).join(' · ');
+  const isFiltered=()=>!!(query||groupId||Object.values(filters).some(Boolean));
   function resetFilters(){
+    groupId='';pageNumber=0;
     for(const key of Object.keys(filters))filters[key]='';
   }
   const unique=(rows,key)=>[...new Map(rows.map(v=>[v[key+'Id'],[v[key+'Id'],v[key+'Label']]])).values()];
-  const fields={shot:'当前页面',device:'机型',view:'视角',color:'颜色',locale:'截图语言',scale:'导出倍率',export:'导出样式'};
+  const fields={shot:'截图版本',device:'机型',view:'视角',color:'颜色',locale:'截图语言',scale:'导出倍率',export:'导出样式'};
   const values=()=>({shot:current,device:variant().deviceId,view:variant().viewId,color:variant().colorId,locale:uploading()?find(current).language:locale,scale:String(scale),export:mode});
   function options(key){
     const v=variant(),models=data.mockupVariants.filter(m=>m.deviceId===v.deviceId);
     switch(key){
-      case 'shot':return (rows.length?rows:[find(current)]).map(i=>[i.id,i.name]);
+      case 'shot':return (data.library&&!uploading()?groups.get(find(current).groupId):visibleRows().length?visibleRows():[find(current)]).map(i=>[i.id,data.library&&!uploading()?versionName(i):i.name]);
       case 'device':return unique(data.mockupVariants,key);
       case 'view':case 'color':return unique(models,key);
-      case 'locale':return uploading()?gallery.languages:data.locales.map(l=>[l.id,l.label]);
+      case 'locale':return uploading()?gallery.languages:data.locales.filter(l=>!data.library||groups.get(find(current).groupId).some(i=>i.language===l.id)).map(l=>[l.id,l.label]);
       case 'scale':return [1,2,3].map(s=>[String(s),'@'+s+'x']);
-      case 'export':return [['raw',uploading()?'我的截图 · 无机模':v.simulated?'模拟布局 · 无机模':'原生截图 · 无机模'],['clean','机模 · 无阴影'],['shadow','机模 · 带阴影',!v.shadow]];
+      case 'export':return [['raw',uploading()?'我的截图 · 无机模':'原始截图 · 无机模'],['clean','机模 · 无阴影'],['shadow','机模 · 带阴影',!v.shadow]];
     }
   }
-  function normalize(){if(!variant().shadow&&mode==='shadow')mode=defaultMode}
+  function normalize(){if(!variant().shadow&&mode==='shadow')mode='clean'}
   function activate(id){
     const item=local.items.get(id);
     current=id;
+    if(!item&&data.library){
+      const record=records.get(id);variantId=record.variantId;locale=record.language;scale=record.nativeScale;normalize();
+    }
     if(item){
       lastUpload=id;
       ({variantId,mode,scale}=item);
@@ -139,16 +148,28 @@ IconSite.pages['product-ui'] = function initProductUI(){
     const match=data.mockupVariants.find(v=>['device','color','view'].every(k=>v[k+'Id']===p.get(k)));
     variantId=match?.id||variantId||data.defaultVariantId;
     locale=data.locales.find(l=>l.id===p.get('locale'))?.id||locale||data.locales[0].id;
-    current=data.items.find(i=>i.id===p.get('shot'))?.id||lastBuiltin||data.items[0].id;
+    const requestedId=p.get('shot');
+    const candidates=data.items.filter(i=>i.name===requestedId);
+    const legacy=candidates.find(i=>i.language===locale&&i.deviceId===engine.variant(variantId).deviceId&&i.viewId===engine.variant(variantId).viewId)||candidates.find(i=>i.language===locale)||candidates[0];
+    current=records.has(requestedId)?requestedId:legacy?.id||lastBuiltin||data.items[0].id;
+    if(data.library){
+      const chosen=find(current);locale=chosen.language;scale=chosen.nativeScale;if(!match)variantId=chosen.variantId;
+    }
     if(['1','2','3'].includes(p.get('scale')))scale=Number(p.get('scale'));
     const requested=p.get('export');
     mode=['raw','clean','shadow'].includes(requested)?requested:defaultMode;
     query=p.get('q')||'';normalize();
     resetFilters();
+    grouped=p.get('browse')!=='all';
+    groupId=groups.has(p.get('group'))?p.get('group'):'';
     for(const key of (p.get('filters')||'').split(',')){
       if(key==='language')filters.language=locale;
       if(key==='device')filters.device=variant().deviceId;
       if(key==='view')filters.view=variantId;
+    }
+    for(const key of Object.keys(filters)){
+      const val=p.get('filter-'+key);
+      if(val!==null)filters[key]=val;
     }
   }
   function syncURL(){
@@ -164,6 +185,11 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if(query)url.searchParams.set('q',query);else url.searchParams.delete('q');
     const keys=Object.keys(filters).filter(k=>filters[k]);
     if(keys.length)url.searchParams.set('filters',keys.join(','));else url.searchParams.delete('filters');
+    for(const key of Object.keys(filters)){
+      if(filters[key])url.searchParams.set('filter-'+key,filters[key]);else url.searchParams.delete('filter-'+key);
+    }
+    if(groupId)url.searchParams.set('group',groupId);else url.searchParams.delete('group');
+    if(!grouped)url.searchParams.set('browse','all');else url.searchParams.delete('browse');
     if(url.href!==location.href)IconSite.replaceURL(url);
   }
   function setSetting(key,val){
@@ -171,7 +197,10 @@ IconSite.pages['product-ui'] = function initProductUI(){
     else if(key==='scale')scale=Number(val);
     else if(key==='export')mode=val;
     else if(key==='locale'){
-      if(uploading())find(current).language=val;else locale=val;
+      if(uploading())find(current).language=val;else if(data.library){
+        const currentItem=find(current),matches=groups.get(currentItem.groupId).filter(i=>i.language===val);
+        activate((matches.find(i=>i.variantId===currentItem.variantId)||matches[0]).id);
+      }else locale=val;
     }
     else {
       const old=variant(), candidates=data.mockupVariants.filter(v=>v[key+'Id']===val&&(key==='device'||v.deviceId===old.deviceId));
@@ -179,11 +208,15 @@ IconSite.pages['product-ui'] = function initProductUI(){
       const score=v=>Number(v[priority[0]]===old[priority[0]])*2+Number(v[priority[1]]===old[priority[1]]);
       variantId=candidates.sort((a,b)=>score(b)-score(a))[0].id;
       // An explicit unframed export applies only to the current device.
-      if(key==='device'&&mode==='raw')mode=defaultMode;
+      if(key==='device'&&mode==='raw')mode='clean';
+    }
+    if(data.library&&!uploading()&&['shot','locale'].includes(key)){
+      const item=find(current),source={language:item.language,device:item.deviceId,view:item.variantId,region:item.region,purpose:item.purpose};
+      for(const field of Object.keys(filters))if(filters[field])filters[field]=source[field];
     }
     normalize();
     if(uploading())Object.assign(find(current),{variantId,mode,scale});
-    if(['device','view','color','locale'].includes(key)){
+    if(['shot','device','view','color','locale'].includes(key)){
       syncFilters();if(filterCards())return;
     }
     refresh(!['scale','shot'].includes(key)&&!(key==='locale'&&uploading()));
@@ -191,13 +224,13 @@ IconSite.pages['product-ui'] = function initProductUI(){
   function syncFilters(){
     const state={language:values().locale,device:variant().deviceId,view:variantId};
     for(const key of Object.keys(filters)){
-      if(filters[key]&&filters[key]!==state[key])filters[key]=uploading()?'':state[key];
+      if(key in state&&filters[key]&&filters[key]!==state[key]&&!data.library)filters[key]=uploading()?'':state[key];
     }
   }
   function setFilter(key,value){
     filters[key]=value;
     if(key==='device')filters.view='';
-    if(!uploading()&&value){
+    if(!uploading()&&value&&!data.library){
       if(key==='device'){setSetting('device',value);return}
       if(key==='language')locale=value;
       if(key==='view'){
@@ -279,7 +312,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
       <button class="shot-choice" id="${prefix+key}" data-field="${key}" aria-haspopup="listbox" aria-expanded="false"><span></span>${ui('chevron-down')}</button></div>`;
     return `<div class="shot-controls">
       <div class="shot-bg"><span>预览底色</span><div class="segment">${[['checker','透明'],['white','白色'],['dark','深色']].map(([id,name])=>`<button data-bg="${id}"><i data-surface="${id}"></i>${name}</button>`).join('')}</div></div>
-      ${large?field('shot'):''}
+      ${large||data.library?field('shot'):''}
       <div class="upload-result" hidden><span role="status"></span><button class="plain" data-act="match">自动匹配</button></div>
       ${field('device')}
       <div class="shot-pair">${field('view')}${field('color')}</div>
@@ -302,7 +335,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
         </button>
         <p class="import-status" role="status"></p>
         <div class="segment source-switch" hidden>
-          <button data-act="builtin">内置页面</button><button data-act="local">我的截图</button>
+          <button data-act="builtin">产品图库</button><button data-act="local">我的截图</button>
         </div>
       </div>
       <div class="panel shot-filter">
@@ -320,7 +353,9 @@ IconSite.pages['product-ui'] = function initProductUI(){
         <button class="shot-choice" id="tag-language" data-tag="language" aria-haspopup="listbox" aria-expanded="false" hidden><span>批量标注语言</span>${ui('chevron-down',15)}</button>
         <button class="plain shot-jump" data-act="settings">导出设置 ${ui('arrow-up',14)}</button></div>
       </div>
+      <div class="shot-library-mode"><div class="segment"><button data-act="grouped" aria-pressed="true">按页面归组</button><button data-act="ungrouped" aria-pressed="false">全部截图</button></div><button class="plain" data-act="back-groups" hidden>返回页面组</button><span id="group-context"></span></div>
       <div id="shot-grid"></div>
+      <nav class="shot-pagination" aria-label="截图分页"><button class="raised" data-act="previous-page">上一页</button><span id="page-count" aria-live="polite"></span><button class="raised" data-act="next-page">下一页</button></nav>
       <button class="plain" id="shot-more" data-act="more" hidden>加载更多</button>
       <div id="shot-empty" hidden><p>没有匹配的结果</p><button class="raised" data-act="reset">查看全部</button></div>
     </section>
@@ -351,6 +386,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     },{rootMargin:'800px 0px'});
   }
   function cardMeta(card,item){
+    if(data.library&&!uploading()){card.style.setProperty('--shot-ratio',item.width+' / '+item.height);return}
     if(!uploading())return;
     const v=engine.variant(item.variantId);
     const language=gallery.languages.find(([id])=>id===item.language)?.[1];
@@ -359,7 +395,8 @@ IconSite.pages['product-ui'] = function initProductUI(){
     card.style.setProperty('--shot-ratio',w+' / '+h);
   }
   function appendCards(initial=false){
-    const start=$('shot-grid').childElementCount;
+    const start=pageNumber*24;
+    $('shot-grid').replaceChildren();
     const cards=[];
     const custom=uploading();
     const grid=$('shot-grid');
@@ -372,10 +409,13 @@ IconSite.pages['product-ui'] = function initProductUI(){
         <button class="shot-stage" data-act="open"><span></span></button>
         <div class="shot-foot"><div><h3></h3><small></small></div>
         <div>${button('open','预览','eye')}${button('download','下载截图','download')}</div></div>`;
-      card.querySelector('code').textContent=custom?i.width+' × '+i.height+' px':i.id;
+      card.querySelector('code').textContent=custom?i.width+' × '+i.height+' px':data.library?i.sourceNode:i.id;
       card.querySelector('h3').textContent=i.name;
       card.querySelector('h3').title=i.name;
-      card.querySelector('small').title=card.querySelector('small').textContent=i.module;
+      card.querySelector('small').title=card.querySelector('small').textContent=data.library&&!custom?versionName(i):i.module;
+      if(i.versions?.length>1){
+        const versions=document.createElement('button');versions.className='plain shot-versions';versions.dataset.act='versions';versions.textContent='查看全部 '+i.versions.length+' 个版本';card.querySelector('.shot-foot').after(versions);
+      }
       for(const [action,label] of [['select','选择'],['download','下载'],['remove','移除'],['open','查看']]){
         card.querySelector('[data-act='+action+']')?.setAttribute('aria-label',label+i.name);
       }
@@ -383,10 +423,12 @@ IconSite.pages['product-ui'] = function initProductUI(){
       cardMeta(card,i);cards.push(card);
     }
     grid.append(...cards);
-    $('shot-more').hidden=grid.childElementCount>=rows.length;
-    if($('shot-more').hidden)more.disconnect();
-    else more.observe($('shot-more'));
-    if(!initial){selection();thumbs.watch(cards)}
+    $('shot-more').hidden=true;more.disconnect();
+    const pages=Math.max(1,Math.ceil(rows.length/24));
+    $('page-count').textContent=(pageNumber+1)+' / '+pages;
+    root.querySelector('[data-act=previous-page]').disabled=pageNumber===0;
+    root.querySelector('[data-act=next-page]').disabled=pageNumber+1>=pages;
+    if(!initial){selection();thumbs.reset(cards,true)}
   }
   function clearQuery(){
     $('query').value=query='';filterCards();syncURL();$('query').focus();
@@ -394,11 +436,15 @@ IconSite.pages['product-ui'] = function initProductUI(){
   function filterCards(reload=false){
     const previous=rows;
     selected=uploading()?(savedOnly?selections.savedLocal:selections.local):(savedOnly?selections.savedBuiltin:selections.builtin);
-    ({rows,menus}=gallery.collect(uploading()?itemsFromUploads():null,query,filters,savedOnly?savedIds():null));
-    if(rows.length&&!rows.some(i=>i.id===current))activate(rows[0].id);
+    ({rows,menus,total:totalRecords}=gallery.collect(uploading()?itemsFromUploads():null,query,filters,savedOnly?savedIds():null,{groupId,grouped:grouped&&!savedOnly,current}));
+    root.querySelector('[data-act=back-groups]').hidden=!groupId;
+    root.querySelector('[data-act=grouped]').setAttribute('aria-pressed',grouped);
+    root.querySelector('[data-act=ungrouped]').setAttribute('aria-pressed',!grouped);
+    $('group-context').textContent=groupId?(groups.get(groupId)?.[0].name||''):'';
+    if(rows.length&&!rows.some(i=>i.id===current||i.versions?.some(v=>v.id===current)))activate(rows[0].id);
     const changed=previous.length!==rows.length||previous.some((i,n)=>rows[n]!==i);
     if(changed){
-      more.disconnect();thumbs.stop();$('shot-grid').replaceChildren();appendCards(true);
+      pageNumber=0;more.disconnect();thumbs.stop();$('shot-grid').replaceChildren();appendCards(true);
     }
     const empty=savedOnly&&!savedIds().size;
     $('shot-empty').hidden=!!rows.length;
@@ -427,8 +473,8 @@ IconSite.pages['product-ui'] = function initProductUI(){
     const count=selected.size;
     $('tag-language').hidden=!uploading()||!count;
     $('tag-language').setAttribute('aria-label','批量标注语言，已选 '+count+' 张');
-    $('shot-count').textContent=rows.length+(uploading()?' 张截图':' 个页面')+(count?' · 已选 '+count:'');
-    $('shot-all').textContent=rows.length&&rows.every(r=>selected.has(r.id))?'取消全选':isFiltered()?'全选当前结果':'全选';
+    $('shot-count').textContent=rows.length+(uploading()||!grouped||groupId||savedOnly?' 张截图':' 个页面组')+(!uploading()?' · '+totalRecords.toLocaleString()+' 条来源记录':'')+(count?' · 已选 '+count:'');
+    $('shot-all').textContent=visibleRows().length&&visibleRows().every(r=>selected.has(r.id))?'取消本页选择':'选择本页';
     $('shot-all').disabled=!rows.length;
     root.querySelector('[data-act=none]').hidden=!count;
     for(const el of all('.shot-card')){
@@ -438,7 +484,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     }
     for(const b of all('[data-act=download],[data-act=remove]'))b.disabled=busy;
     for(const b of all('[data-act=zip]')){
-      b.disabled=!count||busy;b.textContent='打包下载 ZIP'+(count?'（'+count+' 张）':'');
+      b.disabled=!count||busy||count>24;b.textContent='打包下载 ZIP'+(count?'（'+count+' 张）':'')+(count>24?' · 每次最多 24 张':'');
     }
   }
   function syncBackground(){
@@ -455,7 +501,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     root.dataset.local=!!custom;
     root.querySelector('.source-switch').hidden=!local.items.size;
     root.querySelector('[data-act=local]').textContent='我的截图 '+(savedOnly?uploads.size:local.items.size);
-    root.querySelector('[data-act=builtin]').textContent='内置页面'+(savedOnly?' '+screens.size:'');
+    root.querySelector('[data-act=builtin]').textContent='产品图库'+(savedOnly?' '+screens.size:'');
     root.querySelector('[data-act=local]').setAttribute('aria-pressed',!!custom);
     root.querySelector('[data-act=builtin]').setAttribute('aria-pressed',!custom);
     root.querySelector('.shot-heading').hidden=!!custom;
@@ -473,19 +519,19 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if(custom)for(const card of all('.shot-card'))cardMeta(card,find(card.dataset.id));
     for(const b of all('[data-field]')){
       const key=b.dataset.field,opts=key==='shot'?null:options(key);
-      const label=opts?opts.find(o=>o[0]===settings[key])[1]:find(current).name;
+      const label=opts?opts.find(o=>o[0]===settings[key])?.[1]||settings[key]:data.library&&!custom?versionName(find(current)):find(current).name;
       b.firstElementChild.textContent=label;
-      b.disabled=(opts?opts.length:rows.length)<=1;
+      b.disabled=(opts?opts.length:options('shot').length)<=1;
       b.setAttribute('aria-label',fields[key]+'，'+label);
       b.title=label;
     }
-    const dimensions=engine.dimensions(mode,scale,variantId);
+    const dimensions=engine.dimensions(mode,scale,variantId,current);
     root.style.setProperty('--shot-ratio',dimensions.join(' / '));
     $('shot-grid').dataset.wide=dimensions[0]>dimensions[1];
     for(const el of all('[data-name]'))el.title=el.textContent=find(current).name;
     for(const el of all('[data-pixels]'))el.textContent=dimensions.join(' × ')+' px';
-    for(const el of all('[data-kind]'))el.textContent=custom?'我的截图':v.simulated?'模拟布局':'原生截图';
-    for(const el of all('.shot-source'))el.textContent=(custom?'当前屏幕建议 '+size+'。图片仅在本页处理，刷新后清除。':v.simulated?data.simulation.note:'选择「原生截图 · 无机模」和 @3x 可下载原图。')+
+    for(const el of all('[data-kind]'))el.textContent=custom?'我的截图':'V7 原始截图';
+    for(const el of all('.shot-source'))el.textContent=(custom?'当前屏幕建议 '+size+'。图片仅在本页处理，刷新后清除。':'缩略预览，放大读取原图。选择「原始截图 · 无机模」和 @'+find(current).nativeScale+'x 可下载原始文件。机模合成保持完整画面、等比适配。')+
       (v.shadow?'':'当前视角无独立阴影。')+'底色仅用于预览。';
     syncBackground();selection();
   }
@@ -574,13 +620,14 @@ IconSite.pages['product-ui'] = function initProductUI(){
     thumbs?.stop();more?.disconnect();
   }
   function thumbnailSource(id){
+    if(data.library&&!local.items.has(id))return engine.resolve(records.get(id).thumbnail.src);
     const settings={...config(id),scale:1};
     if(settings.mode==='raw'&&!local.items.has(id))return engine.resolve(engine.screenshot(id,settings.locale,settings.variantId).src);
     return engine.render(id,settings);
   }
   function thumbnails(){
     thumbs.reset(all('.shot-card'),rows.length>6);
-    if(!$('shot-more').hidden)more.observe($('shot-more'));
+    // Cards are replaced on each page; the DOM stays bounded.
   }
   function showReader(){
     const el=$('shot-reader');
@@ -598,7 +645,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     img.src=previewURL;
   }
   function preview(){
-    const key=[current,variantId,locale,mode,scale].join('|');
+    const key=[current,variantId,locale,mode,scale,dialog?.open].join('|');
     if(key===readyKey)return Promise.resolve(true);
     const panel=$('shot-preview'),token=++previewToken;
     const id=current,settings=config();
@@ -608,9 +655,10 @@ IconSite.pages['product-ui'] = function initProductUI(){
     previewTask=(async()=>{
       let url;
       try{
-        const blob=await engine.render(id,settings);
+        if(data.library&&!uploading()&&mode==='raw'&&!dialog.open)url=engine.resolve(find(id).thumbnail.src);
+        else {const blob=await engine.render(id,settings);
         if(!active||token!==previewToken)return false;
-        url=URL.createObjectURL(blob);
+        url=URL.createObjectURL(blob);}
         const img=new Image();img.alt=find(id).name;img.src=url;
         await img.decode();
         if(!active||token!==previewToken){URL.revokeObjectURL(url);return false}
@@ -646,7 +694,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if(!active||ticket!==openIntent||dialog.open)return;
     if(!ok){status('图片加载失败，请重试。',true);return}
     opener=trigger;closeMenu();
-    dialog.showModal();showReader();
+    dialog.showModal();readyKey=null;preview();showReader();
     dialog.querySelector('[data-act=close]').focus({preventScroll:true});
   }
   function closeDialog(){
@@ -696,14 +744,20 @@ IconSite.pages['product-ui'] = function initProductUI(){
         activate(current);syncFilters();filterCards(true);break;
       }
       case 'all':{
-        const action=rows.every(r=>selected.has(r.id))?'delete':'add';
-        rows.forEach(i=>selected[action](i.id));selection();break;
+        const action=visibleRows().every(r=>selected.has(r.id))?'delete':'add';
+        if(action==='add'&&new Set([...selected,...visibleRows().map(i=>i.id)]).size>24){status('每次最多选择 24 张，请先清空选择或分批下载。',true);break}
+        visibleRows().forEach(i=>selected[action](i.id));selection();break;
       }
       case 'none':selected.clear();selection();break;
-      case 'select':selected.has(id)?selected.delete(id):selected.add(id);selection();break;
+      case 'select':if(!selected.has(id)&&selected.size>=24){status('每次最多选择 24 张，请分批下载。',true);break}selected.has(id)?selected.delete(id):selected.add(id);selection();break;
       case 'clear':clearQuery();break;
       case 'reset':resetFilters();$('query').value=query='';filterCards(true);$('filter-all').focus({preventScroll:true});break;
-      case 'more':appendCards();break;
+      case 'previous-page':case 'next-page':
+        pageNumber+=b.dataset.act==='next-page'?1:-1;appendCards();root.querySelector('.shot-library-mode').scrollIntoView({block:'start'});$('shot-grid').querySelector('[data-act=open]')?.focus({preventScroll:true});break;
+      case 'grouped':case 'ungrouped':grouped=b.dataset.act==='grouped';groupId='';filterCards(true);break;
+      case 'back-groups':groupId='';filterCards(true);break;
+      case 'versions':groupId=find(id).groupId;filterCards(true);root.querySelector('[data-act=back-groups]').focus();break;
+      case 'more':break;
       case 'browse':$('query').focus({preventScroll:true});root.querySelector('.shot-filter').scrollIntoView({block:'start'});break;
       case 'settings':$('ui-device').focus({preventScroll:true});root.querySelector('.shot-controls').scrollIntoView({block:'center'});break;
       case 'open':openDialog(b,id);break;
@@ -729,9 +783,16 @@ IconSite.pages['product-ui'] = function initProductUI(){
       if(!r.ok)throw new Error();
       const next=await r.json();
       if(!next.items?.length||!next.mockupVariants?.length)throw new Error();
-      data=next;local=IconSite.productUploads(data);engine=IconSite.productExporter(data,catalogURL,local.items);
+      data=next;records=new Map(data.items.map(i=>[i.id,i]));groups=new Map();
+      for(const item of data.items){if(!groups.has(item.groupId))groups.set(item.groupId,[]);groups.get(item.groupId).push(item)}
+      local=IconSite.productUploads(data);engine=IconSite.productExporter(data,catalogURL,local.items);
       gallery=IconSite.productGallery(data,engine);thumbs=IconSite.productThumbnails(thumbnailSource);
-      for(const id of screens)if(!data.items.some(item=>item.id===id))screens.delete(id);
+      for(const id of [...screens])if(!records.has(id)){
+        const matches=data.items.filter(i=>i.name===id);
+        const replacement=matches.find(i=>i.language==='zh-Hans'&&i.deviceId==='iphone-air')||matches[0];
+        screens.delete(id);if(replacement)screens.add(replacement.id);
+      }
+      try{localStorage.setItem('viaim:screen-bookmarks',JSON.stringify([...screens]))}catch{}
       mount();if(active)restore();
     }catch{
       data=null;

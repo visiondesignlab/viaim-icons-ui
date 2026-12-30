@@ -1,6 +1,7 @@
 // A single renderer serves the gallery, reader, PNG downloads and ZIP entries.
 IconSite.productExporter = function createScreenshotExporter(data, catalogURL, uploads=new Map()) {
   const sources = new Map(), images = new Map(), renders = new Map();
+  const records = new Map(data.items.map(item=>[item.id,item]));
   // A rebuilt layout keeps its filename. Refresh only the updated assets.
   const revisions = new Map();
   for(const layout of Object.values(data.simulation.layouts)){
@@ -16,9 +17,10 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
   const variant = (id=data.defaultVariantId) => data.mockupVariants.find(v=>v.id===id);
   function screenshot(id,locale,variantId) {
     if(uploads.has(id))return uploads.get(id);
+    if(data.library)return records.get(id);
     const v=variant(variantId);
     const locales=v?.simulated ? data.simulation.layouts[v.layoutId]?.screenshots[id]
-      : data.items.find(item=>item.id===id)?.locales;
+      : records.get(id)?.locales;
     return locales?.[locale];
   }
   function cached(map,key,max,load) {
@@ -52,8 +54,11 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     const end=[0,1].map(i=>Math.ceil(Math.max(...boxes.map(b=>b[i]+b[i+2])))+8);
     return {size:end.map((x,i)=>x-start[i]),inset:start.map(x=>-x)};
   }
-  const dimensions=(mode,scale,variantId)=>geometry(mode,variantId).size.map(n=>n*scale);
-  const suffix=id=>variant(id).simulated?'_'+id+'_simulated':'';
+  const dimensions=(mode,scale,variantId,id)=>{
+    const shot=data.library&&records.get(id);
+    return shot&&mode==='raw'?[shot.width,shot.height].map(n=>Math.round(n*scale/shot.nativeScale)):geometry(mode,variantId).size.map(n=>n*scale);
+  };
+  const suffix=(id,mode)=>data.library?(mode==='raw'?'':'_'+id):variant(id).simulated?'_'+id+'_simulated':'';
   function filename(id,{locale,mode,scale,variantId}) {
     const style={raw:'original',shadow:'mockup-shadow',clean:'mockup-no-shadow'}[mode];
     const custom=uploads.get(id);
@@ -61,27 +66,27 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
       const base=custom.name.replace(/\.[^.]+$/,'').replace(/[^\p{L}\p{N} _-]/gu,'_').slice(0,64).trim();
       return `${base||'screenshot'}_${id}_${variantId}_${mode}@${scale}x.png`;
     }
-    return `viaim_${id}_${locale}${suffix(variantId)}_${style}@${scale}x.png`;
+    return `viaim_${id}_${data.library?records.get(id).language:locale}${suffix(variantId,mode)}_${style}@${scale}x.png`;
   }
   async function render(id,{locale,mode,scale,variantId=data.defaultVariantId}) {
     const v=variant(variantId),shot=screenshot(id,locale,variantId);
     if(!v||!shot||!['raw','shadow','clean'].includes(mode)||![1,2,3].includes(scale))
       throw new Error('请选择有效的截图与导出设置。');
     const custom=uploads.has(id);
-    if(!custom&&!v.simulated&&mode==='raw'&&scale===3){
-      return cached(sources,shot.src,Infinity,async()=>{
+    if(!custom&&mode==='raw'&&(data.library?scale===shot.nativeScale:!v.simulated&&scale===3)){
+      return cached(sources,shot.src,4,async()=>{
         const response=await fetch(resolve(shot.src));
         if(!response.ok)throw new Error('原图载入失败，请重试。');
         return response.blob();
       });
     }
-    const {size,inset}=geometry(mode,variantId);
+    const {size,inset}=data.library&&!custom&&mode==='raw'?{size:[shot.width/shot.nativeScale,shot.height/shot.nativeScale],inset:[0,0]}:geometry(mode,variantId);
     return cached(renders,[id,locale,mode,scale,variantId].join('|'),12,async()=>{
       const [source,frame,shadow]=await Promise.all([
         image(shot.src),mode==='raw'?null:image(v.frame.src),mode==='shadow'?image(v.shadow.src):null
       ]);
       const canvas=document.createElement('canvas');
-      canvas.width=size[0]*scale;canvas.height=size[1]*scale;
+      canvas.width=Math.round(size[0]*scale);canvas.height=Math.round(size[1]*scale);
       try{
         const ctx=canvas.getContext('2d');
         if(!ctx)throw new Error('当前浏览器无法创建画布。');
@@ -93,7 +98,9 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
         if(frame){
           ctx.beginPath();ctx.roundRect(0,0,width,height,radii);ctx.clip();
         }
-        if(custom){
+        if(data.library&&!custom&&mode==='raw'){
+          ctx.drawImage(source,0,0,...size);
+        }else if(custom||data.library){
           // Fit the entire image. Keep padding transparent, also in PNGs.
           const k=Math.min(width/shot.width,height/shot.height);
           const w=shot.width*k,h=shot.height*k;
@@ -113,11 +120,12 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     });
   }
   async function archive(ids,config,progress) {
+    if(ids.length>24)throw new Error('每次最多打包 24 张截图，请分批下载。');
     const files={},v=variant(config.variantId),local=uploads.has(ids[0]);
     // Snapshot all per-image choices before the first async render.
     const jobs=ids.map(id=>{
       const item=uploads.get(id);
-      return item?{...config,variantId:item.variantId,mode:item.mode,scale:item.scale}:config;
+      return item?{...config,variantId:item.variantId,mode:item.mode,scale:item.scale}:data.library?{...config,locale:records.get(id).language,variantId:config.variantId,scale:config.mode==='raw'&&config.scale===records.get(ids[0]).nativeScale?records.get(id).nativeScale:config.scale}:config;
     });
     for(const [index,id] of ids.entries()){
       progress(index+1,ids.length);
@@ -126,12 +134,12 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     }
     const {locale,scale,mode,variantId}=config;
     const notes=local?['viaim · 我的截图',...ids.map((id,i)=>filename(id,jobs[i]))]:
-      ['viaim Capture V6 · '+data.sourceLabel,'原生截图来源 '+data.sourceCommit,
+      ['viaim · '+data.sourceLabel,'原始截图来源 '+(data.sourceLabelDetail||data.sourceCommit),
       v.deviceLabel+' / '+v.viewLabel+' / '+v.colorLabel,
       `${locale} · ${mode} · @${scale}x · ${ids.length} 张`,
       v.simulated?data.simulation.note:'原生界面截图',...ids];
     files['说明.txt']=fflate.strToU8(notes.join('\n'));
-    const name=local?`viaim-uploads_${ids.length}张.zip`:`viaim-capture_${locale}${suffix(variantId)}_${mode}@${scale}x_${ids.length}张.zip`;
+    const name=local?`viaim-uploads_${ids.length}张.zip`:`viaim-capture_${locale}${suffix(variantId,mode)}_${mode}@${scale}x_${ids.length}张.zip`;
     return {name,blob:new Blob([fflate.zipSync(files,{level:0})],{type:'application/zip'})};
   }
   function forget(item){

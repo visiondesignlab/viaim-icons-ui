@@ -51,6 +51,13 @@ def visit(value):
 
 
 visit(catalog)
+assert catalog.get('library') is True
+assert len(catalog['items']) == 10097
+assert len({item['id'] for item in catalog['items']}) == 10097
+assert len({item['src'] for item in catalog['items']}) == 10040
+assert len({item['groupId'] for item in catalog['items']}) == 1496
+assert all('/originals/' in item['src'] and '/thumbnails/' in item['thumbnail']['src'] for item in catalog['items'])
+assert not catalog['simulation']['layouts']
 assert count > 200
 assert not errors, '\n'.join(errors)
 print(f'Production links and {count} screenshot references verified')

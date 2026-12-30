@@ -16,35 +16,37 @@ def digest(path):
 
 def files():
     catalog = json.loads((ROOT / 'assets/product-ui/catalog.json').read_text())
-    paths = set()
+    paths = {}
 
     def visit(value):
         if isinstance(value, dict):
             for key, child in value.items():
                 if key == 'src' and isinstance(child, str):
-                    paths.add('assets/product-ui/' + child)
+                    paths['assets/product-ui/' + child] = value
                 visit(child)
         elif isinstance(value, list):
             for child in value:
                 visit(child)
 
     visit(catalog)
-    paths.update(p.relative_to(ROOT).as_posix() for p in (ROOT / 'review/product-ui/views').glob('*.jpg'))
     for path in sorted(paths):
         source = (ROOT / path).resolve()
-        if not source.is_relative_to(ROOT) or not source.is_file():
+        if not source.is_relative_to(ROOT) or (not source.is_file() and '/v7/' not in path):
             raise ValueError(f'Missing or invalid asset: {path}')
-        if '/screenshots/' in path:
+        if '/screenshots/' in path or '/v7/originals/' in path:
             category = 'originals'
         elif '/simulated/' in path:
             category = 'simulated'
-        elif path.startswith('review/'):
+        elif '/thumbnails/' in path:
             category = 'thumbnails'
         else:
             category = 'mockups'
-        sha = digest(source)
+        metadata = paths[path]
+        sha = metadata['sha256'] if '/v7/' in path else digest(source)
+        size = metadata['bytes'] if '/v7/' in path else source.stat().st_size
+        if not __import__('re').fullmatch('[a-f0-9]{64}', sha): raise ValueError('Invalid asset digest')
         key = PREFIX + category + '/' + sha + '/' + source.name
-        yield path, {'key': key, 'sha256': sha, 'bytes': source.stat().st_size}
+        yield path, {'key': key, 'sha256': sha, 'bytes': size}
 
 
 def url(item):

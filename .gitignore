@@ -14,3 +14,6 @@ node_modules/
 /dist/
 /output/
 /.deploy/
+
+# V7 original images and thumbnails are stored in OSS, not Git.
+/assets/product-ui/assets/v7/
