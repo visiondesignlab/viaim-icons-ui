@@ -9,3 +9,8 @@ node_modules/
 # Local archives. The site serves review/viaim-dev320-24px.zip directly.
 /review/viaim-icons-workbench.zip
 /review/browser/interactions.zip
+
+# Reproducible production output and local release evidence.
+/dist/
+/output/
+/.deploy/

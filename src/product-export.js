@@ -32,6 +32,8 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
   function image(path) {
     return cached(images,path,10,()=>new Promise((ok,fail)=>{
       const img=new Image();
+      // OSS images must be CORS-enabled before they enter the export canvas.
+      if(new URL(resolve(path)).origin!==location.origin)img.crossOrigin='anonymous';
       img.onload=()=>ok(img);
       img.onerror=()=>fail(new Error('图片载入失败，请重试。'));
       img.src=resolve(path);

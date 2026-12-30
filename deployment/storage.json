@@ -1,0 +1,11 @@
+{
+  "siteUrl": "https://design.viaim.cn/tools/",
+  "sourceRepository": "visiondesignlab/viaim-icons-ui",
+  "releaseRepository": "visiondesignlab/viaim-icons-ui",
+  "hostRepository": "visiondesignlab/vision-lib",
+  "bucket": "viaim-design",
+  "endpoint": "https://oss-ap-southeast-1.aliyuncs.com",
+  "assetBaseUrl": "https://viaim-design.oss-ap-southeast-1.aliyuncs.com",
+  "prefix": "design-tools/product-ui/",
+  "corsOrigins": ["https://design.viaim.cn", "https://visiondesignlab.github.io", "http://127.0.0.1:8787", "http://localhost:8787"]
+}

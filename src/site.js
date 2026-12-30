@@ -11,7 +11,7 @@ function ui(name,size=16){
   const art=controlArt[name]||`<path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="${navPaths[name]||'M4 10a8 8 0 1 1 1 7M4 4v6h6'}"/>`;
   return `<svg${name==='bookmark-fill'?' class="saved-mark"':''} width="${size}" height="${size}" viewBox="${view}" fill="none" aria-hidden="true">${art.replaceAll('__K__','viaimUI'+(++unique))}</svg>`;
 }
-const siteName='viaim Design';
+const siteName='viaim 设计工具';
 const brandMark='<img src="svg/viaim-symbol.svg" width="24" height="24" alt="">';
 const zh=text=>text;
 function navigation(page,tr=zh){
@@ -22,6 +22,7 @@ function navigation(page,tr=zh){
       <a href="docs.html" id="docs" class="plain"${current('docs')}>${ui('file-text')}${tr('文档','Docs')}</a>
       <a href="corner-lab.html" class="plain desktop-only"${current('corner-lab')}>${ui('corner-radius')}${tr('圆角实验室','Corner lab')}</a>
       <a href="product-ui.html" class="plain desktop-only" id="product-ui-link"${current('product-ui')}>${ui('monitor-smartphone')}${tr('产品界面','Product UI')}</a>
+      <a href="https://design.viaim.cn/" class="plain desktop-only platform-link" target="_blank" rel="noopener noreferrer">${tr('设计平台','Design platform')}${ui('external',14)}</a>
     </nav>`;
 }
 // The search field and view switch have one origin, above the two different grids.
@@ -56,7 +57,8 @@ function resources(tr=zh,cls='plain'){
 // Small screens hide tool links from the header. Show them only in More.
 function mobileTools(tr=zh){
   return `<a class="pop-row" href="corner-lab.html">${ui('corner-radius')}${tr('圆角实验室','Corner lab')}</a>
-    <a class="pop-row" href="product-ui.html">${ui('monitor-smartphone')}${tr('产品界面','Product UI')}</a><hr>${resources(tr,'pop-row')}`;
+    <a class="pop-row" href="product-ui.html">${ui('monitor-smartphone')}${tr('产品界面','Product UI')}</a>
+    <a class="pop-row platform-link" href="https://design.viaim.cn/" target="_blank" rel="noopener noreferrer">${ui('external')}${tr('设计平台','Design platform')}</a><hr>${resources(tr,'pop-row')}`;
 }
 // A single bookmark entry for both catalogues. User files never leave this tab.
 function readSet(key){
@@ -137,21 +139,15 @@ function mount(page){
   const bubble=el('bubble'),root=document.documentElement;
   const dark=()=>root.classList.contains('dark');
   const button=(id,icon,title,extra='')=>`<button class="round-control ${extra}" id="${id}" title="${title}" aria-label="${title}">${ui(icon)}</button>`;
+  const svgDownload=page==='product-ui'?'':
+    `<a id="pack" class="raised" href="review/viaim-dev320-24px.zip" download title="下载全量 SVG" aria-label="下载全量 SVG">${ui('download',19)}<span class="split"></span><span class="label"><span class="star">${ui('star',14)}</span>SVG</span></a>`;
   el('top').innerHTML=navigation(page)+`<div class="actions">
     <a class="plain desktop-only" href="${savedPath}?category=saved" id="saved">${ui('bookmark')}收藏</a>
     ${button('share','link','复制当前视图链接','desktop-only')}
     ${button('theme','sun','深色模式','sunny')}
-    <a id="pack" class="raised" href="review/viaim-dev320-24px.zip" download title="下载全量 SVG" aria-label="下载全量 SVG">${ui('download',19)}<span class="split"></span><span class="label"><span class="star">${ui('star',14)}</span>SVG</span></a>
+    ${svgDownload}
     <button id="more" class="raised round-control" aria-label="更多" aria-expanded="false">${ui('dots',18)}</button></div>`;
   if(page==='studio')iconModes(true);
-  if(page==='product-ui'){
-    const source=el('pack');
-    source.removeAttribute('download');
-    source.href='https://www.figma.com/design/gIHJx0UvWxZKts73RNaZ9Q?node-id=333-307';
-    source.target='_blank';source.rel='noopener noreferrer';
-    source.title='打开 Figma 源文件';source.setAttribute('aria-label',source.title);
-    source.innerHTML='<span class="label">Figma</span>'+ui('external');
-  }
   let opener;
   function close(restore=false){
     if(!opener)return;

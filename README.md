@@ -1,8 +1,10 @@
 # viaim Design
 
+线上站点部署目标为 **https://design.viaim.cn/tools/**。工具应用独立构建和版本管理，由 [设计平台](https://design.viaim.cn/) 托管发布产物。上线步骤、OSS 隔离目录与回滚说明见 [部署文档](deployment/README.md)。实际发布状态以线上 `release.json` 和部署记录为准。
+
 [图标](index.html) · [文档](docs.html) · [圆角实验室](corner-lab.html) · [产品界面](product-ui.html)
 
-解压后在 Chrome 打开 [index.html](index.html?style=line)。图标的浏览、预览和导出可直接离线使用。产品界面需要在解压目录运行 `python3 scripts/dev320/serve.py`，然后打开 [本地产品界面](http://127.0.0.1:43127/product-ui.html)。仅外部 Skill 和 Figma 链接需要联网。
+解压后在 Chrome 打开 [index.html](index.html?style=line)。图标的浏览、预览和导出可直接离线使用。产品界面需要在解压目录运行 `python3 scripts/dev320/serve.py`，然后打开 [本地产品界面](http://127.0.0.1:43127/product-ui.html)。访问 Skill 和 Kubai Icons 等外部链接需要联网。
 
 [线性图标库](index.html?style=line) · [viaim 业务图标](index.html?style=line&category=business) · [24 px 线性基准](index.html?style=line&variant=line&size=24&stroke=2&color=%23343731&look=100,100,100,round&point=0) · [资源工作台](studio.html?view=dev320-24)
 

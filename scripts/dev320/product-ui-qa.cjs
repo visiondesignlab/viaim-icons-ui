@@ -17,7 +17,7 @@ fs.mkdirSync(out,{recursive:true});
  const log=message=>{console.log(message);results.push(message)};
  try{
   const p=await browser.newPage({viewport:{width:1440,height:980},locale:'zh-CN',acceptDownloads:true});
-  p.setDefaultTimeout(22000);
+  p.setDefaultTimeout(Number(process.env.QA_TIMEOUT||22000));
   const errors=[];p.on('pageerror',e=>errors.push(e.message));
   const click=s=>p.locator(s).click(),wait=s=>p.waitForSelector(s);
   const read=s=>p.locator(s).innerText();
@@ -140,9 +140,13 @@ fs.mkdirSync(out,{recursive:true});
     assert.equal(tests.length,49);results.push(tests);log('49 PNGs, bounds and missing shadows checked');
   }else{
     await p.goto(origin);await wait('#product-ui-link');
+    // The header appears before the icon bundle finishes. Test SPA persistence
+    // only after the initial page has mounted its navigation controller.
+    await wait('#results .tile .pic svg');
     const start=await p.evaluate(()=>performance.timeOrigin);
     assert(!await p.evaluate(()=>performance.getEntriesByType('resource').some(r=>r.name.includes('/assets/product-ui/'))));
     await click('#product-ui-link');await preview();await wait('.shot-card:last-child img');
+    assert.equal(await p.locator('#top #pack, #top a[href*="figma.com"]').count(),0);
     assert.equal(await p.locator('.shot-card').count(),6);
     assert(await p.isDisabled('#ui-color'));
     assert.equal(url('export'),'clean');
@@ -219,6 +223,9 @@ fs.mkdirSync(out,{recursive:true});
     log('Navigation, selection, filters, error recovery, reader, URL, PNG bytes and ZIP verified');
   }
   assert.deepEqual(errors,[]);
+ }catch(error){
+  console.error('Product UI verification failed:',error);
+  throw error;
  }finally{
   fs.writeFileSync(path.join(out,'results.json'),JSON.stringify(results,null,2));
   await browser.close();

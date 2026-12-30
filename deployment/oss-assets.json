@@ -1,0 +1,1210 @@
+{
+  "prefix": "design-tools/product-ui/",
+  "assets": {
+    "assets/product-ui/assets/devices/air-landscape.png": {
+      "key": "design-tools/product-ui/mockups/e6f602d8da987dcb2c14423f92db886017660731f61c3f892b590cbc196705c4/air-landscape.png",
+      "sha256": "e6f602d8da987dcb2c14423f92db886017660731f61c3f892b590cbc196705c4",
+      "bytes": 283645
+    },
+    "assets/product-ui/assets/devices/duo-inner-landscape-shadow-isolated.png": {
+      "key": "design-tools/product-ui/mockups/c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601/duo-inner-landscape-shadow-isolated.png",
+      "sha256": "c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601",
+      "bytes": 8166
+    },
+    "assets/product-ui/assets/devices/duo-inner-portrait-shadow-isolated.png": {
+      "key": "design-tools/product-ui/mockups/91af35a123e3deaa1e54300cffe83d8c9a09af306a35a98f2683bc8c46b1de9c/duo-inner-portrait-shadow-isolated.png",
+      "sha256": "91af35a123e3deaa1e54300cffe83d8c9a09af306a35a98f2683bc8c46b1de9c",
+      "bytes": 7419
+    },
+    "assets/product-ui/assets/devices/duo-night-inner-landscape.png": {
+      "key": "design-tools/product-ui/mockups/bd684d4cd2b68756ca008c158b9c0cbfeeb134bf3b5e481b3d0dd02d783211f1/duo-night-inner-landscape.png",
+      "sha256": "bd684d4cd2b68756ca008c158b9c0cbfeeb134bf3b5e481b3d0dd02d783211f1",
+      "bytes": 795922
+    },
+    "assets/product-ui/assets/devices/duo-night-inner-portrait.png": {
+      "key": "design-tools/product-ui/mockups/1c7d543f4eb14730580a0321476d3cfed7b28d5f1b4f46507e3867f70537cb5e/duo-night-inner-portrait.png",
+      "sha256": "1c7d543f4eb14730580a0321476d3cfed7b28d5f1b4f46507e3867f70537cb5e",
+      "bytes": 821757
+    },
+    "assets/product-ui/assets/devices/duo-night-outer-landscape.png": {
+      "key": "design-tools/product-ui/mockups/6b6072d9076ccd2e8c66835b1a92d8b2e72293caf4b3d18b81db868557f10eb2/duo-night-outer-landscape.png",
+      "sha256": "6b6072d9076ccd2e8c66835b1a92d8b2e72293caf4b3d18b81db868557f10eb2",
+      "bytes": 380872
+    },
+    "assets/product-ui/assets/devices/duo-night-outer-open.png": {
+      "key": "design-tools/product-ui/mockups/a0ef51e2402154e73b154ee2c99e7d02528a6034d949a28c7be11c4fcc09b538/duo-night-outer-open.png",
+      "sha256": "a0ef51e2402154e73b154ee2c99e7d02528a6034d949a28c7be11c4fcc09b538",
+      "bytes": 4582713
+    },
+    "assets/product-ui/assets/devices/duo-night-outer-portrait.png": {
+      "key": "design-tools/product-ui/mockups/f972a6062a0ca2bef2186d61366beaf746a7725a34a4bfa1dabc4410d7c0dbdf/duo-night-outer-portrait.png",
+      "sha256": "f972a6062a0ca2bef2186d61366beaf746a7725a34a4bfa1dabc4410d7c0dbdf",
+      "bytes": 457010
+    },
+    "assets/product-ui/assets/devices/duo-outer-landscape-shadow-isolated.png": {
+      "key": "design-tools/product-ui/mockups/2af80095c9957bc159261fd00c9c3b222c021e15200121c1272a1f0ed3645f2e/duo-outer-landscape-shadow-isolated.png",
+      "sha256": "2af80095c9957bc159261fd00c9c3b222c021e15200121c1272a1f0ed3645f2e",
+      "bytes": 7600
+    },
+    "assets/product-ui/assets/devices/duo-outer-open-shadow-isolated.png": {
+      "key": "design-tools/product-ui/mockups/c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601/duo-outer-open-shadow-isolated.png",
+      "sha256": "c8fdd43ca90f32451a9bd5a7ce2b15f9d06de4187be8c6f201183b0f45855601",
+      "bytes": 8166
+    },
+    "assets/product-ui/assets/devices/duo-outer-portrait-shadow-isolated.png": {
+      "key": "design-tools/product-ui/mockups/bd068c3b17fd4babdf139eaf7a790dc46d56dd7f401a14489bc0ff0602dff64a/duo-outer-portrait-shadow-isolated.png",
+      "sha256": "bd068c3b17fd4babdf139eaf7a790dc46d56dd7f401a14489bc0ff0602dff64a",
+      "bytes": 6770
+    },
+    "assets/product-ui/assets/devices/duo-white-inner-landscape.png": {
+      "key": "design-tools/product-ui/mockups/7a5eb3f52238b68d53d887bd77667a21374cf781b7d18baebb3f69436fca65c0/duo-white-inner-landscape.png",
+      "sha256": "7a5eb3f52238b68d53d887bd77667a21374cf781b7d18baebb3f69436fca65c0",
+      "bytes": 793171
+    },
+    "assets/product-ui/assets/devices/duo-white-inner-portrait.png": {
+      "key": "design-tools/product-ui/mockups/fb37b8002e055fd10b397bc3b0cd96ab79ad75cf643f50e1839e3c59d8f33714/duo-white-inner-portrait.png",
+      "sha256": "fb37b8002e055fd10b397bc3b0cd96ab79ad75cf643f50e1839e3c59d8f33714",
+      "bytes": 821716
+    },
+    "assets/product-ui/assets/devices/duo-white-outer-landscape.png": {
+      "key": "design-tools/product-ui/mockups/6ba70263a6675810f196722a1f878695f1ca651b6e35e55549bb9736d8eaddda/duo-white-outer-landscape.png",
+      "sha256": "6ba70263a6675810f196722a1f878695f1ca651b6e35e55549bb9736d8eaddda",
+      "bytes": 393100
+    },
+    "assets/product-ui/assets/devices/duo-white-outer-open.png": {
+      "key": "design-tools/product-ui/mockups/cbf14a704d7356d398390127e4b3c8081f22b5306640f980bd25b24c6629c5ff/duo-white-outer-open.png",
+      "sha256": "cbf14a704d7356d398390127e4b3c8081f22b5306640f980bd25b24c6629c5ff",
+      "bytes": 4155226
+    },
+    "assets/product-ui/assets/devices/duo-white-outer-portrait.png": {
+      "key": "design-tools/product-ui/mockups/1129243087c318fdb993ee64fe1e0df6db27b33d1d8176cd9f4be59a88925145/duo-white-outer-portrait.png",
+      "sha256": "1129243087c318fdb993ee64fe1e0df6db27b33d1d8176cd9f4be59a88925145",
+      "bytes": 474016
+    },
+    "assets/product-ui/assets/devices/ipad-landscape-shadow-isolated.png": {
+      "key": "design-tools/product-ui/mockups/5a6c47092130995225da50615161e621bb7b424cd1bbf9be0c0873d171b2d218/ipad-landscape-shadow-isolated.png",
+      "sha256": "5a6c47092130995225da50615161e621bb7b424cd1bbf9be0c0873d171b2d218",
+      "bytes": 10067
+    },
+    "assets/product-ui/assets/devices/ipad-landscape.png": {
+      "key": "design-tools/product-ui/mockups/c16132ba4f57bbbbd7aec5909d76cfa38e80e3b647eb9a6accd3eda257ee9674/ipad-landscape.png",
+      "sha256": "c16132ba4f57bbbbd7aec5909d76cfa38e80e3b647eb9a6accd3eda257ee9674",
+      "bytes": 247837
+    },
+    "assets/product-ui/assets/devices/ipad-portrait-shadow-isolated.png": {
+      "key": "design-tools/product-ui/mockups/519ebd280f18dafb62349410f90514488b6751791053cbaef8e3b1be52978ea9/ipad-portrait-shadow-isolated.png",
+      "sha256": "519ebd280f18dafb62349410f90514488b6751791053cbaef8e3b1be52978ea9",
+      "bytes": 9612
+    },
+    "assets/product-ui/assets/devices/ipad-portrait.png": {
+      "key": "design-tools/product-ui/mockups/cd36878e04510bd31074e28fe4a3647797360622e220d85380fc6275e7b3e37f/ipad-portrait.png",
+      "sha256": "cd36878e04510bd31074e28fe4a3647797360622e220d85380fc6275e7b3e37f",
+      "bytes": 266198
+    },
+    "assets/product-ui/assets/devices/macbook-shadow-isolated.png": {
+      "key": "design-tools/product-ui/mockups/ecc5f91c5d0bbe959dff82a1e1ff59d6551ab297c971519d20522dca89f06749/macbook-shadow-isolated.png",
+      "sha256": "ecc5f91c5d0bbe959dff82a1e1ff59d6551ab297c971519d20522dca89f06749",
+      "bytes": 11285
+    },
+    "assets/product-ui/assets/devices/macbook.png": {
+      "key": "design-tools/product-ui/mockups/1863c54dd9464f198ca5b83ff8c3d7b0168cebf8d7028d92b5e6d7d2298c6d57/macbook.png",
+      "sha256": "1863c54dd9464f198ca5b83ff8c3d7b0168cebf8d7028d92b5e6d7d2298c6d57",
+      "bytes": 843916
+    },
+    "assets/product-ui/assets/devices/pixel-10-shadow-isolated.png": {
+      "key": "design-tools/product-ui/mockups/31aacdd2265c0c7beee56371dc70440f67fa69681adaf95c6f3cc3cbf1793f5b/pixel-10-shadow-isolated.png",
+      "sha256": "31aacdd2265c0c7beee56371dc70440f67fa69681adaf95c6f3cc3cbf1793f5b",
+      "bytes": 6404
+    },
+    "assets/product-ui/assets/devices/pixel-10.png": {
+      "key": "design-tools/product-ui/mockups/e98430cbea19b366f3700c3fd4ae8d68f8c5c144fb4b17dbfa06e049b7e9c0e0/pixel-10.png",
+      "sha256": "e98430cbea19b366f3700c3fd4ae8d68f8c5c144fb4b17dbfa06e049b7e9c0e0",
+      "bytes": 818274
+    },
+    "assets/product-ui/assets/mockup/iphone-air.png": {
+      "key": "design-tools/product-ui/mockups/ead07eae45490fd6ab268cb9d831bd21eb532668323660be94eda26ef5896044/iphone-air.png",
+      "sha256": "ead07eae45490fd6ab268cb9d831bd21eb532668323660be94eda26ef5896044",
+      "bytes": 317838
+    },
+    "assets/product-ui/assets/mockup/shadow.svg": {
+      "key": "design-tools/product-ui/mockups/d6726b0a08550bcd4593453d4c20ae4a93a3d0a0012cdb07371a07b0e3c0e467/shadow.svg",
+      "sha256": "d6726b0a08550bcd4593453d4c20ae4a93a3d0a0012cdb07371a07b0e3c0e467",
+      "bytes": 1663
+    },
+    "assets/product-ui/assets/screenshots/P029.home.en@3x.png": {
+      "key": "design-tools/product-ui/originals/e61c61d2217759e28c1e5706fba93308f0a233fb7e0e91b425212ef0afeebbf4/P029.home.en@3x.png",
+      "sha256": "e61c61d2217759e28c1e5706fba93308f0a233fb7e0e91b425212ef0afeebbf4",
+      "bytes": 459521
+    },
+    "assets/product-ui/assets/screenshots/P029.home.ja@3x.png": {
+      "key": "design-tools/product-ui/originals/7a066fbe3345cdec14d11fea7f96e658ecc914a1a290b959b80ad57c98bac9a3/P029.home.ja@3x.png",
+      "sha256": "7a066fbe3345cdec14d11fea7f96e658ecc914a1a290b959b80ad57c98bac9a3",
+      "bytes": 502428
+    },
+    "assets/product-ui/assets/screenshots/P029.home.zh-Hans@3x.png": {
+      "key": "design-tools/product-ui/originals/a7e7aacf259ef53179b71ba280d12121b63a5a9bc4c3e4cbefd2cbfa6ed2f07b/P029.home.zh-Hans@3x.png",
+      "sha256": "a7e7aacf259ef53179b71ba280d12121b63a5a9bc4c3e4cbefd2cbfa6ed2f07b",
+      "bytes": 466517
+    },
+    "assets/product-ui/assets/screenshots/P037.recording.en@3x.png": {
+      "key": "design-tools/product-ui/originals/d9a66af0d6c932436002c96aaf3719a02beeb237b9aad5a6b3709e66f8d92f18/P037.recording.en@3x.png",
+      "sha256": "d9a66af0d6c932436002c96aaf3719a02beeb237b9aad5a6b3709e66f8d92f18",
+      "bytes": 411743
+    },
+    "assets/product-ui/assets/screenshots/P037.recording.ja@3x.png": {
+      "key": "design-tools/product-ui/originals/c7cf9f8d72b09a64a43c3298144c69e9ad3d2d4b21b2773d5fd7788282d9ada4/P037.recording.ja@3x.png",
+      "sha256": "c7cf9f8d72b09a64a43c3298144c69e9ad3d2d4b21b2773d5fd7788282d9ada4",
+      "bytes": 542690
+    },
+    "assets/product-ui/assets/screenshots/P037.recording.zh-Hans@3x.png": {
+      "key": "design-tools/product-ui/originals/9a864dfe0e546a47d5e91853275dd9770369da87f94c32656e7daea2de4235df/P037.recording.zh-Hans@3x.png",
+      "sha256": "9a864dfe0e546a47d5e91853275dd9770369da87f94c32656e7daea2de4235df",
+      "bytes": 428222
+    },
+    "assets/product-ui/assets/screenshots/P038.translation.en@3x.png": {
+      "key": "design-tools/product-ui/originals/ee526592acf6765c70727576c767fa97ad7c3cff54df62af33229989020bc364/P038.translation.en@3x.png",
+      "sha256": "ee526592acf6765c70727576c767fa97ad7c3cff54df62af33229989020bc364",
+      "bytes": 422349
+    },
+    "assets/product-ui/assets/screenshots/P038.translation.ja@3x.png": {
+      "key": "design-tools/product-ui/originals/802d4d2a721da413b2af5e16cdeac92db8fb2fa7d3d1188ecb46822c749834ef/P038.translation.ja@3x.png",
+      "sha256": "802d4d2a721da413b2af5e16cdeac92db8fb2fa7d3d1188ecb46822c749834ef",
+      "bytes": 464712
+    },
+    "assets/product-ui/assets/screenshots/P038.translation.zh-Hans@3x.png": {
+      "key": "design-tools/product-ui/originals/a4883c0b8ad783fddaf26f2268ba57f45bbcf626455e74c1ad2c1e3c78b225c5/P038.translation.zh-Hans@3x.png",
+      "sha256": "a4883c0b8ad783fddaf26f2268ba57f45bbcf626455e74c1ad2c1e3c78b225c5",
+      "bytes": 405898
+    },
+    "assets/product-ui/assets/screenshots/P043.editor.en@3x.png": {
+      "key": "design-tools/product-ui/originals/df2b5d0bf77a7c07942387fdb4d13db3d5a5111c4a3492e6e2b1e794fa5b9f44/P043.editor.en@3x.png",
+      "sha256": "df2b5d0bf77a7c07942387fdb4d13db3d5a5111c4a3492e6e2b1e794fa5b9f44",
+      "bytes": 324010
+    },
+    "assets/product-ui/assets/screenshots/P043.editor.ja@3x.png": {
+      "key": "design-tools/product-ui/originals/d4ccc3703fd5f244525d71449c5485c5b8fd97d857b3a5add1afa6275544b975/P043.editor.ja@3x.png",
+      "sha256": "d4ccc3703fd5f244525d71449c5485c5b8fd97d857b3a5add1afa6275544b975",
+      "bytes": 409695
+    },
+    "assets/product-ui/assets/screenshots/P043.editor.zh-Hans@3x.png": {
+      "key": "design-tools/product-ui/originals/d3afb1b50dcad27b2b6c5f0deb8ca0522d59aa2379d4f1259e8258b697536c85/P043.editor.zh-Hans@3x.png",
+      "sha256": "d3afb1b50dcad27b2b6c5f0deb8ca0522d59aa2379d4f1259e8258b697536c85",
+      "bytes": 395445
+    },
+    "assets/product-ui/assets/screenshots/P066.tasks.en@3x.png": {
+      "key": "design-tools/product-ui/originals/e0a6209230a951b7da313e3ed6e0c8251bf91447c03c30b421ef878fa47ed5ee/P066.tasks.en@3x.png",
+      "sha256": "e0a6209230a951b7da313e3ed6e0c8251bf91447c03c30b421ef878fa47ed5ee",
+      "bytes": 317896
+    },
+    "assets/product-ui/assets/screenshots/P066.tasks.ja@3x.png": {
+      "key": "design-tools/product-ui/originals/c010fbb7fb4dda88e84f4a44b2678bfdaad64d9a53ab5d9a0299e232973eab16/P066.tasks.ja@3x.png",
+      "sha256": "c010fbb7fb4dda88e84f4a44b2678bfdaad64d9a53ab5d9a0299e232973eab16",
+      "bytes": 342139
+    },
+    "assets/product-ui/assets/screenshots/P066.tasks.zh-Hans@3x.png": {
+      "key": "design-tools/product-ui/originals/260663160481485d3c1a4546184da1ec0afb31e9fca031f805c464d4a605e368/P066.tasks.zh-Hans@3x.png",
+      "sha256": "260663160481485d3c1a4546184da1ec0afb31e9fca031f805c464d4a605e368",
+      "bytes": 317315
+    },
+    "assets/product-ui/assets/screenshots/P074.now.en@3x.png": {
+      "key": "design-tools/product-ui/originals/e291173242b020c626ae954b4b8e046bba45d4a774d366022349e40f0367a3e5/P074.now.en@3x.png",
+      "sha256": "e291173242b020c626ae954b4b8e046bba45d4a774d366022349e40f0367a3e5",
+      "bytes": 1450614
+    },
+    "assets/product-ui/assets/screenshots/P074.now.ja@3x.png": {
+      "key": "design-tools/product-ui/originals/516401578b4ff2bddbb9a5aeb9694dc74ae244fc348193395a8574dc3b2a25a8/P074.now.ja@3x.png",
+      "sha256": "516401578b4ff2bddbb9a5aeb9694dc74ae244fc348193395a8574dc3b2a25a8",
+      "bytes": 1459977
+    },
+    "assets/product-ui/assets/screenshots/P074.now.zh-Hans@3x.png": {
+      "key": "design-tools/product-ui/originals/695ba21390e7fe84421babacd0091a9403b5c0ac3b03cc9c7be04bda46708192/P074.now.zh-Hans@3x.png",
+      "sha256": "695ba21390e7fe84421babacd0091a9403b5c0ac3b03cc9c7be04bda46708192",
+      "bytes": 1435500
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c611bef32f2f01c18a334a66873e9abf532ff8602ee934dfdcd48e2a8750efe6/P029.home.en@3x.webp",
+      "sha256": "c611bef32f2f01c18a334a66873e9abf532ff8602ee934dfdcd48e2a8750efe6",
+      "bytes": 252108
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/94ae900108c196ecdf7f0580b20fc2781a1a6576c89eac2607340d70f145ef87/P029.home.ja@3x.webp",
+      "sha256": "94ae900108c196ecdf7f0580b20fc2781a1a6576c89eac2607340d70f145ef87",
+      "bytes": 266752
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/bb0ce16c33c19a712567200e12b8b9bcc62a91a10c7837c212d64c5cc6bce818/P029.home.zh-Hans@3x.webp",
+      "sha256": "bb0ce16c33c19a712567200e12b8b9bcc62a91a10c7837c212d64c5cc6bce818",
+      "bytes": 223612
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/7721be217917b5e2b8fd104840eab2edb4754f1dd4ee12d184d40455dae9c740/P037.recording.en@3x.webp",
+      "sha256": "7721be217917b5e2b8fd104840eab2edb4754f1dd4ee12d184d40455dae9c740",
+      "bytes": 114134
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/6ac4c194a80d00bc8811964a3bd65737b84662c425d512e488ac95b9bf6ff068/P037.recording.ja@3x.webp",
+      "sha256": "6ac4c194a80d00bc8811964a3bd65737b84662c425d512e488ac95b9bf6ff068",
+      "bytes": 161708
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/88d7f82710f1165c6ac6fabf5a3d55bc82f3fa8c112090d983771aeb5a7b53e6/P037.recording.zh-Hans@3x.webp",
+      "sha256": "88d7f82710f1165c6ac6fabf5a3d55bc82f3fa8c112090d983771aeb5a7b53e6",
+      "bytes": 126894
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c87d3eb82300541e01f096d22e8db45ea37caae72298aa35aa79a50a68f8d372/P038.translation.en@3x.webp",
+      "sha256": "c87d3eb82300541e01f096d22e8db45ea37caae72298aa35aa79a50a68f8d372",
+      "bytes": 183746
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/728ae9aeda9291b97a99363a837556d40318fe148618a3e31d7058a93d49513b/P038.translation.ja@3x.webp",
+      "sha256": "728ae9aeda9291b97a99363a837556d40318fe148618a3e31d7058a93d49513b",
+      "bytes": 190658
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/29d4e1b13c8431d473ff42763d195b8512b6b590f088b63b7fd86a98b4b75ded/P038.translation.zh-Hans@3x.webp",
+      "sha256": "29d4e1b13c8431d473ff42763d195b8512b6b590f088b63b7fd86a98b4b75ded",
+      "bytes": 159106
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/49f323b5a446cd496eb5463c6905e54f282138b489b41814e90d6465033ddae8/P043.editor.en@3x.webp",
+      "sha256": "49f323b5a446cd496eb5463c6905e54f282138b489b41814e90d6465033ddae8",
+      "bytes": 103052
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/a706206fa22615c45a51ac3ec05535d69b0099a959e2b37f972d8a7fc0bc7288/P043.editor.ja@3x.webp",
+      "sha256": "a706206fa22615c45a51ac3ec05535d69b0099a959e2b37f972d8a7fc0bc7288",
+      "bytes": 115240
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/7d9042bb0a1ad99d9282b9b83d3028f5623393e29b95f3582ad028d1fb70d8da/P043.editor.zh-Hans@3x.webp",
+      "sha256": "7d9042bb0a1ad99d9282b9b83d3028f5623393e29b95f3582ad028d1fb70d8da",
+      "bytes": 97060
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/05cba700adfab676d22c4252fa78a2adc4fd06102b82bb9bc88ce9e0068b6d89/P066.tasks.en@3x.webp",
+      "sha256": "05cba700adfab676d22c4252fa78a2adc4fd06102b82bb9bc88ce9e0068b6d89",
+      "bytes": 90118
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/34cb7ce2d67ae674ee4dd37074c8a2532e022bf9660ab6a0ea99cec79696d6a5/P066.tasks.ja@3x.webp",
+      "sha256": "34cb7ce2d67ae674ee4dd37074c8a2532e022bf9660ab6a0ea99cec79696d6a5",
+      "bytes": 90522
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/f4e5cdf33e229a377bc6048515b0199996a966e823f972a3c3bc3cb5c55bfd47/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "f4e5cdf33e229a377bc6048515b0199996a966e823f972a3c3bc3cb5c55bfd47",
+      "bytes": 79102
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/518177d4a4cc667a87de2f9d2293c953417783c1a6cd7d4fb390c971b54acd28/P074.now.en@3x.webp",
+      "sha256": "518177d4a4cc667a87de2f9d2293c953417783c1a6cd7d4fb390c971b54acd28",
+      "bytes": 236040
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/5974fde50008cd8a3cc3b79f79890b3f334276e46e80cd14b94b6fab42dbd3a2/P074.now.ja@3x.webp",
+      "sha256": "5974fde50008cd8a3cc3b79f79890b3f334276e46e80cd14b94b6fab42dbd3a2",
+      "bytes": 238424
+    },
+    "assets/product-ui/assets/simulated/duo-inner-landscape/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/9d819c5ec5abdbccedaa7f163bde368f3b48b5e429596ca88b76aa0a6efac49f/P074.now.zh-Hans@3x.webp",
+      "sha256": "9d819c5ec5abdbccedaa7f163bde368f3b48b5e429596ca88b76aa0a6efac49f",
+      "bytes": 213450
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/18d1758d0382221ccd37d8d9e4df375205541edb83fb9390a8ed85bbc83b73eb/P029.home.en@3x.webp",
+      "sha256": "18d1758d0382221ccd37d8d9e4df375205541edb83fb9390a8ed85bbc83b73eb",
+      "bytes": 274468
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/0e003acf79e330d348f3eba89293732fd948f7efdecb273b4857850296d059aa/P029.home.ja@3x.webp",
+      "sha256": "0e003acf79e330d348f3eba89293732fd948f7efdecb273b4857850296d059aa",
+      "bytes": 292004
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/260f643ce3febd4c1785fcc0b2b7dd7b932a8d15d99740e5377b06e23d5a65e9/P029.home.zh-Hans@3x.webp",
+      "sha256": "260f643ce3febd4c1785fcc0b2b7dd7b932a8d15d99740e5377b06e23d5a65e9",
+      "bytes": 244480
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/e61719d8022c9469572fcb1baa622b8c77ea970eaacdd16d34af6e987f29877b/P037.recording.en@3x.webp",
+      "sha256": "e61719d8022c9469572fcb1baa622b8c77ea970eaacdd16d34af6e987f29877b",
+      "bytes": 141158
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/b5e67e45fa2dd341fddcd43d3d8ffa14ca856e949c70da655235c72dfb6fdeef/P037.recording.ja@3x.webp",
+      "sha256": "b5e67e45fa2dd341fddcd43d3d8ffa14ca856e949c70da655235c72dfb6fdeef",
+      "bytes": 180314
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/45d7f5edf1b046409a292d9f37e84724f1c2991274451adeb1af09745e188e69/P037.recording.zh-Hans@3x.webp",
+      "sha256": "45d7f5edf1b046409a292d9f37e84724f1c2991274451adeb1af09745e188e69",
+      "bytes": 140894
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/d3c34b3ce775d0c6845af2f82de6c248de4e91b4a802819297f8877933453663/P038.translation.en@3x.webp",
+      "sha256": "d3c34b3ce775d0c6845af2f82de6c248de4e91b4a802819297f8877933453663",
+      "bytes": 202188
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/79ec5652084393d07dfce316b1892af63bcd39b0ab3ebb62c4a7e1c7d3a36761/P038.translation.ja@3x.webp",
+      "sha256": "79ec5652084393d07dfce316b1892af63bcd39b0ab3ebb62c4a7e1c7d3a36761",
+      "bytes": 210412
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/a62ccaa88a5f6054dedb3f36664447b33f1335bacda7c43db037207dcb74a37b/P038.translation.zh-Hans@3x.webp",
+      "sha256": "a62ccaa88a5f6054dedb3f36664447b33f1335bacda7c43db037207dcb74a37b",
+      "bytes": 176562
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/ab81593210c46498dbddb8027f6432f2eae336b31a28a6c115fbbbcd3f5690f1/P043.editor.en@3x.webp",
+      "sha256": "ab81593210c46498dbddb8027f6432f2eae336b31a28a6c115fbbbcd3f5690f1",
+      "bytes": 104790
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/9d62dff19e2475413b7916b300f749a7317b32ad83a131aa4f4b3883ed87c34a/P043.editor.ja@3x.webp",
+      "sha256": "9d62dff19e2475413b7916b300f749a7317b32ad83a131aa4f4b3883ed87c34a",
+      "bytes": 117536
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/2320e575d8da0fec405f2d6f71ded539df2916abdce8abd04845a2596e1ed3dd/P043.editor.zh-Hans@3x.webp",
+      "sha256": "2320e575d8da0fec405f2d6f71ded539df2916abdce8abd04845a2596e1ed3dd",
+      "bytes": 93816
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/b85103f08ea09035281e033d43d420821dbe3e91de1e463bb0425c1bdbcd96f1/P066.tasks.en@3x.webp",
+      "sha256": "b85103f08ea09035281e033d43d420821dbe3e91de1e463bb0425c1bdbcd96f1",
+      "bytes": 92986
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/d6e5ae077d1fb8bc3e01b4a26eecbfc3e642acdc4afcddfa250fe76e0a7be8fa/P066.tasks.ja@3x.webp",
+      "sha256": "d6e5ae077d1fb8bc3e01b4a26eecbfc3e642acdc4afcddfa250fe76e0a7be8fa",
+      "bytes": 94532
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/d1760481bc46392e394c156e5f927078b69cf0c54e746f24edf4f321c1addaa0/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "d1760481bc46392e394c156e5f927078b69cf0c54e746f24edf4f321c1addaa0",
+      "bytes": 83320
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/ea46435327980449c059ec7043a00cb1b17b71f1439c4b6593fdfaf1259731f1/P074.now.en@3x.webp",
+      "sha256": "ea46435327980449c059ec7043a00cb1b17b71f1439c4b6593fdfaf1259731f1",
+      "bytes": 318358
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/ad7ed136b4559179982075303cce6ee2837619979092c724923fe2c2cc0a3f7f/P074.now.ja@3x.webp",
+      "sha256": "ad7ed136b4559179982075303cce6ee2837619979092c724923fe2c2cc0a3f7f",
+      "bytes": 324544
+    },
+    "assets/product-ui/assets/simulated/duo-inner-portrait/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/b41f9c56341d4cbe20843c48a58d4b71965d1b0c7db49e2230f1fb157fa059f5/P074.now.zh-Hans@3x.webp",
+      "sha256": "b41f9c56341d4cbe20843c48a58d4b71965d1b0c7db49e2230f1fb157fa059f5",
+      "bytes": 293640
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/eacd65d83fa03dde84309d8b9d76546459ba98f11e053823fd3773dccc63bc24/P029.home.en@3x.webp",
+      "sha256": "eacd65d83fa03dde84309d8b9d76546459ba98f11e053823fd3773dccc63bc24",
+      "bytes": 134964
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/284ab2cf3ee66357930194f1862d68a63abce7bcca9feb286cab3fb22ecc5c1a/P029.home.ja@3x.webp",
+      "sha256": "284ab2cf3ee66357930194f1862d68a63abce7bcca9feb286cab3fb22ecc5c1a",
+      "bytes": 138912
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/322d7110a81c713b81b06105346dabff9d191bfabd6bec14f265b681b19bea53/P029.home.zh-Hans@3x.webp",
+      "sha256": "322d7110a81c713b81b06105346dabff9d191bfabd6bec14f265b681b19bea53",
+      "bytes": 122200
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/0c0372bb6ebcdaaf11b87c78a4b3a981cdfc578b8b7c3625c97ad9c8da57c9ec/P037.recording.en@3x.webp",
+      "sha256": "0c0372bb6ebcdaaf11b87c78a4b3a981cdfc578b8b7c3625c97ad9c8da57c9ec",
+      "bytes": 79306
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/15ced69af0701fe0fddf76b871428bc397f1c81efb04738adc9fc79d93e53e9b/P037.recording.ja@3x.webp",
+      "sha256": "15ced69af0701fe0fddf76b871428bc397f1c81efb04738adc9fc79d93e53e9b",
+      "bytes": 100936
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/6280ebbfa4b3cf8b2112607d114d2bbbe7339c270e9259cc4c215f93e4f7fa75/P037.recording.zh-Hans@3x.webp",
+      "sha256": "6280ebbfa4b3cf8b2112607d114d2bbbe7339c270e9259cc4c215f93e4f7fa75",
+      "bytes": 80888
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/eefda5f13ee3b7ef90c63fa5ac557ea2a7717b76e3ded9ff9454e2cf0e90bb75/P038.translation.en@3x.webp",
+      "sha256": "eefda5f13ee3b7ef90c63fa5ac557ea2a7717b76e3ded9ff9454e2cf0e90bb75",
+      "bytes": 109902
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/d2907d1faa33ad370be78618777103d2f6b757bc9eb590a8920da135c8bc3b71/P038.translation.ja@3x.webp",
+      "sha256": "d2907d1faa33ad370be78618777103d2f6b757bc9eb590a8920da135c8bc3b71",
+      "bytes": 113898
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/a664bd9e2ba642720cdadf597842bd0390ecc77b818f9fb2543de007ddfde036/P038.translation.zh-Hans@3x.webp",
+      "sha256": "a664bd9e2ba642720cdadf597842bd0390ecc77b818f9fb2543de007ddfde036",
+      "bytes": 97690
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/f943c79fe72feb59d9be1a49f27ce0d6e722b94471c8500284a45e0febeb16ee/P043.editor.en@3x.webp",
+      "sha256": "f943c79fe72feb59d9be1a49f27ce0d6e722b94471c8500284a45e0febeb16ee",
+      "bytes": 50448
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/1fc39f2e1f4eca584b62be37c3b4ac47e44101098ce1510b7715deb4d9f4a747/P043.editor.ja@3x.webp",
+      "sha256": "1fc39f2e1f4eca584b62be37c3b4ac47e44101098ce1510b7715deb4d9f4a747",
+      "bytes": 55430
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/9d5c5a96ac819e70adb9036169677c1ee32c2a5f1e5fe9f6fb92bfd3bc24010c/P043.editor.zh-Hans@3x.webp",
+      "sha256": "9d5c5a96ac819e70adb9036169677c1ee32c2a5f1e5fe9f6fb92bfd3bc24010c",
+      "bytes": 46712
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/2a90c5f5fbee625aa0e27781f14a9f9fed4821b3c8186ab0de1cb555da1cec1d/P066.tasks.en@3x.webp",
+      "sha256": "2a90c5f5fbee625aa0e27781f14a9f9fed4821b3c8186ab0de1cb555da1cec1d",
+      "bytes": 64534
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c5c2ee0869672118d4c9bd6c5d6d608f63e4709c319d054bc4acb41f36367099/P066.tasks.ja@3x.webp",
+      "sha256": "c5c2ee0869672118d4c9bd6c5d6d608f63e4709c319d054bc4acb41f36367099",
+      "bytes": 72836
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/3616eb0474e4e7785a58a67137c12afe8a752d3f099201a6315801f8f9b77184/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "3616eb0474e4e7785a58a67137c12afe8a752d3f099201a6315801f8f9b77184",
+      "bytes": 61320
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/a2138bcd205d8d9ec62778f9ec7ae37629518dacb68ccc061bf5c8d9c0b41b49/P074.now.en@3x.webp",
+      "sha256": "a2138bcd205d8d9ec62778f9ec7ae37629518dacb68ccc061bf5c8d9c0b41b49",
+      "bytes": 127464
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/709a8fd310edad959ea3e420e6f4ea861926e0679bec59dfe01f382758cef1be/P074.now.ja@3x.webp",
+      "sha256": "709a8fd310edad959ea3e420e6f4ea861926e0679bec59dfe01f382758cef1be",
+      "bytes": 134304
+    },
+    "assets/product-ui/assets/simulated/duo-outer-landscape/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/991b3d9ac79b92e4a03cda47ba6e3ba648456b6a8094eae3490b48bd9efcf009/P074.now.zh-Hans@3x.webp",
+      "sha256": "991b3d9ac79b92e4a03cda47ba6e3ba648456b6a8094eae3490b48bd9efcf009",
+      "bytes": 116584
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/560960d8a04e84d57f48f184a3391b5720d770663665089f716403b7adbaca25/P029.home.en@3x.webp",
+      "sha256": "560960d8a04e84d57f48f184a3391b5720d770663665089f716403b7adbaca25",
+      "bytes": 160174
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/d54079c480a551c5273c5d37295e0705aafed3d2df571bb733b89a354c3c0277/P029.home.ja@3x.webp",
+      "sha256": "d54079c480a551c5273c5d37295e0705aafed3d2df571bb733b89a354c3c0277",
+      "bytes": 161232
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/e50c10479ee94d91a5c333a6f09653a3f0bbbc691e5acfa980b2a70b701c4fe6/P029.home.zh-Hans@3x.webp",
+      "sha256": "e50c10479ee94d91a5c333a6f09653a3f0bbbc691e5acfa980b2a70b701c4fe6",
+      "bytes": 139264
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/6495b1211a1f4957921535cff2c663377ca21b900f335bd83f0ec3df99035d8f/P037.recording.en@3x.webp",
+      "sha256": "6495b1211a1f4957921535cff2c663377ca21b900f335bd83f0ec3df99035d8f",
+      "bytes": 100660
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/1e71f7cbf25e9e539c547fd12d67e88e198c6189b0dca01cb5dd01f5990e774c/P037.recording.ja@3x.webp",
+      "sha256": "1e71f7cbf25e9e539c547fd12d67e88e198c6189b0dca01cb5dd01f5990e774c",
+      "bytes": 132320
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/11ad2e485dde81da178c63d6b93c3c7c64e8618df3f4f14c354752839b309f40/P037.recording.zh-Hans@3x.webp",
+      "sha256": "11ad2e485dde81da178c63d6b93c3c7c64e8618df3f4f14c354752839b309f40",
+      "bytes": 109526
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/e6525003059d8a490f4552f26f56a618e0df55bcd0e606a3c765c725e1652ed4/P038.translation.en@3x.webp",
+      "sha256": "e6525003059d8a490f4552f26f56a618e0df55bcd0e606a3c765c725e1652ed4",
+      "bytes": 109004
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/82be8049a0f2e9941efad0f6ab7ca0c971f720a930a500a0df7b3e4ead66a889/P038.translation.ja@3x.webp",
+      "sha256": "82be8049a0f2e9941efad0f6ab7ca0c971f720a930a500a0df7b3e4ead66a889",
+      "bytes": 114780
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/a656e1fa29a3e1ac85c4af3ecd20265aa1b95711c9a6bf386012fc20e31d9e10/P038.translation.zh-Hans@3x.webp",
+      "sha256": "a656e1fa29a3e1ac85c4af3ecd20265aa1b95711c9a6bf386012fc20e31d9e10",
+      "bytes": 98814
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/5a627afb0d2c8916c97cda207e560709cc644a2faff1f9a9a6cb275183d18aec/P043.editor.en@3x.webp",
+      "sha256": "5a627afb0d2c8916c97cda207e560709cc644a2faff1f9a9a6cb275183d18aec",
+      "bytes": 50794
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/51973a09d9e4a3d4a843471ddffd847a7b27eb922248f9955ae38769d4d521ee/P043.editor.ja@3x.webp",
+      "sha256": "51973a09d9e4a3d4a843471ddffd847a7b27eb922248f9955ae38769d4d521ee",
+      "bytes": 57270
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/d50700a06fdedf0c29cad48157bcf8418f277c7e7651136d8fb15bd707c45f19/P043.editor.zh-Hans@3x.webp",
+      "sha256": "d50700a06fdedf0c29cad48157bcf8418f277c7e7651136d8fb15bd707c45f19",
+      "bytes": 48492
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/fec7267db57ba44260127416d08238a5bab73c8596f7ceb6275050a04fa0d4b6/P066.tasks.en@3x.webp",
+      "sha256": "fec7267db57ba44260127416d08238a5bab73c8596f7ceb6275050a04fa0d4b6",
+      "bytes": 76200
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/0a4ecef70e8d3a13882f0df0632b1dc7240880993d31c5152cfa6511819376de/P066.tasks.ja@3x.webp",
+      "sha256": "0a4ecef70e8d3a13882f0df0632b1dc7240880993d31c5152cfa6511819376de",
+      "bytes": 76624
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/4911dc4d8bbce75943c1b4ca94a146e65e52018d158e0abaeb1c145a0891f266/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "4911dc4d8bbce75943c1b4ca94a146e65e52018d158e0abaeb1c145a0891f266",
+      "bytes": 65760
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/912f15c64bd4c69c6081296e0fe4fdca1804f68027b3ab2f31d3800d8bf953f8/P074.now.en@3x.webp",
+      "sha256": "912f15c64bd4c69c6081296e0fe4fdca1804f68027b3ab2f31d3800d8bf953f8",
+      "bytes": 168948
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/59fb2ea2a0cbcd5e0943fdb6d88dcbf25b6f9afa7f6587f29a72bd9e5f4b3a23/P074.now.ja@3x.webp",
+      "sha256": "59fb2ea2a0cbcd5e0943fdb6d88dcbf25b6f9afa7f6587f29a72bd9e5f4b3a23",
+      "bytes": 173898
+    },
+    "assets/product-ui/assets/simulated/duo-outer-portrait/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/fcb7fb4a6bce19dfc62e6944ac979dbb852390c2a707f67129b16d9e5898d24e/P074.now.zh-Hans@3x.webp",
+      "sha256": "fcb7fb4a6bce19dfc62e6944ac979dbb852390c2a707f67129b16d9e5898d24e",
+      "bytes": 152986
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/9379af089b681443e784d3d93772f8fbcc88b6d754ec186be4cb214abb1e5dda/P029.home.en@3x.webp",
+      "sha256": "9379af089b681443e784d3d93772f8fbcc88b6d754ec186be4cb214abb1e5dda",
+      "bytes": 471106
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/8f448f87f029325c0a273616b3ebb9c6b9b0554041b84c5196a66c6436596c0c/P029.home.ja@3x.webp",
+      "sha256": "8f448f87f029325c0a273616b3ebb9c6b9b0554041b84c5196a66c6436596c0c",
+      "bytes": 517386
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/1b6e1675a118539c69d85c5b65f1dbfe1b1bf3d5d54454ec8473e1d09adf7879/P029.home.zh-Hans@3x.webp",
+      "sha256": "1b6e1675a118539c69d85c5b65f1dbfe1b1bf3d5d54454ec8473e1d09adf7879",
+      "bytes": 421776
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/553484499d206718fc6e1aef1449ba06c1dee9a7cf731f42770ac2e23a7607f3/P037.recording.en@3x.webp",
+      "sha256": "553484499d206718fc6e1aef1449ba06c1dee9a7cf731f42770ac2e23a7607f3",
+      "bytes": 546926
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/fac4caf63755b1a6cf49688b28f8ac1b6fc03c9daf8c00546632d26fc09ecdf1/P037.recording.ja@3x.webp",
+      "sha256": "fac4caf63755b1a6cf49688b28f8ac1b6fc03c9daf8c00546632d26fc09ecdf1",
+      "bytes": 650498
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/8237c72b81e5b929558f2c935350dceb31c8fea226adf87f81f79afc5fddbf9b/P037.recording.zh-Hans@3x.webp",
+      "sha256": "8237c72b81e5b929558f2c935350dceb31c8fea226adf87f81f79afc5fddbf9b",
+      "bytes": 519386
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/84e3d4919a7d374f8c78a44a9e34c7f4dded0522ec68e459bca8b6fdfdbbe48f/P038.translation.en@3x.webp",
+      "sha256": "84e3d4919a7d374f8c78a44a9e34c7f4dded0522ec68e459bca8b6fdfdbbe48f",
+      "bytes": 344578
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/e7e62020b0c789c55504b83a147914f81cfaf58e7fe9209f4f924c49e596b742/P038.translation.ja@3x.webp",
+      "sha256": "e7e62020b0c789c55504b83a147914f81cfaf58e7fe9209f4f924c49e596b742",
+      "bytes": 369046
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/2477738fc213119ce26807d7cdcbc5d77ba50206e286d88290906582daa461ae/P038.translation.zh-Hans@3x.webp",
+      "sha256": "2477738fc213119ce26807d7cdcbc5d77ba50206e286d88290906582daa461ae",
+      "bytes": 301448
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/f0cbedbfc600306891d8cd5a24120ac0542fcb2f71365825362b5488b8e5814e/P043.editor.en@3x.webp",
+      "sha256": "f0cbedbfc600306891d8cd5a24120ac0542fcb2f71365825362b5488b8e5814e",
+      "bytes": 174292
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/5a460a1ab56d054e1f4c3c1df617b73205732a431470d0241c8642f3db05f233/P043.editor.ja@3x.webp",
+      "sha256": "5a460a1ab56d054e1f4c3c1df617b73205732a431470d0241c8642f3db05f233",
+      "bytes": 198114
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/b67e05bad385a2538d6d69c01f300ee64066b0a5eac967f2d1d7b90291de264d/P043.editor.zh-Hans@3x.webp",
+      "sha256": "b67e05bad385a2538d6d69c01f300ee64066b0a5eac967f2d1d7b90291de264d",
+      "bytes": 158762
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/3b4e0f0b398291f45cc38735efee3ddcd0cf43dfd64025e9f95f07e8660242e6/P066.tasks.en@3x.webp",
+      "sha256": "3b4e0f0b398291f45cc38735efee3ddcd0cf43dfd64025e9f95f07e8660242e6",
+      "bytes": 232914
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/f2e53606540bfaadb2e04bbb28014e00ecb55b3b813cf3841d87f4295095bc94/P066.tasks.ja@3x.webp",
+      "sha256": "f2e53606540bfaadb2e04bbb28014e00ecb55b3b813cf3841d87f4295095bc94",
+      "bytes": 268024
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/18db994de7026d3b7b34ac52e2f9e84f06ca005501c1cf826e1d69b845019016/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "18db994de7026d3b7b34ac52e2f9e84f06ca005501c1cf826e1d69b845019016",
+      "bytes": 208266
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/30ef01569a327ef8d5548acde07125bfd299c400fbed42d81f6ccb20ddf77308/P074.now.en@3x.webp",
+      "sha256": "30ef01569a327ef8d5548acde07125bfd299c400fbed42d81f6ccb20ddf77308",
+      "bytes": 503950
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/736c736cd4d6b403c1c918f2cbae1fbb3031c58f47d2d0c8f7819164e4d312f0/P074.now.ja@3x.webp",
+      "sha256": "736c736cd4d6b403c1c918f2cbae1fbb3031c58f47d2d0c8f7819164e4d312f0",
+      "bytes": 515020
+    },
+    "assets/product-ui/assets/simulated/ipad-landscape/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/4f3dd24d5e6af1fe334ee7744ef00d2235d93a4adb6a0139be8196567d70360e/P074.now.zh-Hans@3x.webp",
+      "sha256": "4f3dd24d5e6af1fe334ee7744ef00d2235d93a4adb6a0139be8196567d70360e",
+      "bytes": 461452
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/60d8ce593ceb980cd0803d7c45b6bb618869919cf737e746c8086f870bf088f3/P029.home.en@3x.webp",
+      "sha256": "60d8ce593ceb980cd0803d7c45b6bb618869919cf737e746c8086f870bf088f3",
+      "bytes": 461448
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/a98c2f5ad19e08fbc24b93e9cdade674ee003f85f0f9b5ec94b2fce7e4f7a84f/P029.home.ja@3x.webp",
+      "sha256": "a98c2f5ad19e08fbc24b93e9cdade674ee003f85f0f9b5ec94b2fce7e4f7a84f",
+      "bytes": 489120
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/f0027922bad8d33b079e0a05c226a85c892b60d94f2abe78d2c614ac26189699/P029.home.zh-Hans@3x.webp",
+      "sha256": "f0027922bad8d33b079e0a05c226a85c892b60d94f2abe78d2c614ac26189699",
+      "bytes": 395486
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/2b6ef96ac478ed945f90bb8d9b9cae43a2176699d42de96ac18880cae77fa88e/P037.recording.en@3x.webp",
+      "sha256": "2b6ef96ac478ed945f90bb8d9b9cae43a2176699d42de96ac18880cae77fa88e",
+      "bytes": 195740
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/40e73f7f7c73b38bf789107c90cd8acb46450064e8b927e81dd2f171263afd36/P037.recording.ja@3x.webp",
+      "sha256": "40e73f7f7c73b38bf789107c90cd8acb46450064e8b927e81dd2f171263afd36",
+      "bytes": 260782
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/a033c1bfc5cf3f631d8d648ee6492356c8dac55d69d6694a98487b886c0ca5ab/P037.recording.zh-Hans@3x.webp",
+      "sha256": "a033c1bfc5cf3f631d8d648ee6492356c8dac55d69d6694a98487b886c0ca5ab",
+      "bytes": 202196
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/b62ba91743c261bf0cbe94eae607e2dd0f3c0e8fe65e5c23450d6734bfe44c55/P038.translation.en@3x.webp",
+      "sha256": "b62ba91743c261bf0cbe94eae607e2dd0f3c0e8fe65e5c23450d6734bfe44c55",
+      "bytes": 300756
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/bb8f7666970acbedaad0dc27782ee167b99486ddb4a3e5cd6b7a7e24106285ea/P038.translation.ja@3x.webp",
+      "sha256": "bb8f7666970acbedaad0dc27782ee167b99486ddb4a3e5cd6b7a7e24106285ea",
+      "bytes": 317304
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/2dcfcfde18dd8f834cf90976466cf557305366d74563b06424c62aaf07407b75/P038.translation.zh-Hans@3x.webp",
+      "sha256": "2dcfcfde18dd8f834cf90976466cf557305366d74563b06424c62aaf07407b75",
+      "bytes": 261608
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/25769c629f2e582863354b98e7fefb15f80d72708ee5927ae11f145028d9a8ce/P043.editor.en@3x.webp",
+      "sha256": "25769c629f2e582863354b98e7fefb15f80d72708ee5927ae11f145028d9a8ce",
+      "bytes": 151540
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c3944b5ac0d9fd034f9d7d0ee2ad3bb41fb68970417448640ee4a1155a4c934d/P043.editor.ja@3x.webp",
+      "sha256": "c3944b5ac0d9fd034f9d7d0ee2ad3bb41fb68970417448640ee4a1155a4c934d",
+      "bytes": 171042
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/bce5787417c4060596f2965c6c7f457cd153970ea3997d34f5224c480c59357d/P043.editor.zh-Hans@3x.webp",
+      "sha256": "bce5787417c4060596f2965c6c7f457cd153970ea3997d34f5224c480c59357d",
+      "bytes": 142716
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/f140d6f2f90e8838c8f7a422dc021896ff0b71a3707988c61286b57d9d6036c2/P066.tasks.en@3x.webp",
+      "sha256": "f140d6f2f90e8838c8f7a422dc021896ff0b71a3707988c61286b57d9d6036c2",
+      "bytes": 133200
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/ddaf12007c3cc276326af58772542b3e9a0cc1af0b77daf383e74f6b37e6cf6e/P066.tasks.ja@3x.webp",
+      "sha256": "ddaf12007c3cc276326af58772542b3e9a0cc1af0b77daf383e74f6b37e6cf6e",
+      "bytes": 139012
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/b70c3000989a7c859a0f3f0ad02dd5a356bd4717ab1703d686d10dbc0f64d9f2/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "b70c3000989a7c859a0f3f0ad02dd5a356bd4717ab1703d686d10dbc0f64d9f2",
+      "bytes": 114446
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/9ccb2d17fda78b72a3f36c2f1e039fc598e5ebb77776b4482d28e9f28b4f4985/P074.now.en@3x.webp",
+      "sha256": "9ccb2d17fda78b72a3f36c2f1e039fc598e5ebb77776b4482d28e9f28b4f4985",
+      "bytes": 485554
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/addb2ba9ee8ee4d96a75fd69f76bda8be55e829e866c47e24d2267a314b16641/P074.now.ja@3x.webp",
+      "sha256": "addb2ba9ee8ee4d96a75fd69f76bda8be55e829e866c47e24d2267a314b16641",
+      "bytes": 496868
+    },
+    "assets/product-ui/assets/simulated/ipad-portrait/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/635b4f50a0e43cc5f9820459bb97e0029aa7b03b1becbbb8f12a5a7f6bc7d0b2/P074.now.zh-Hans@3x.webp",
+      "sha256": "635b4f50a0e43cc5f9820459bb97e0029aa7b03b1becbbb8f12a5a7f6bc7d0b2",
+      "bytes": 448212
+    },
+    "assets/product-ui/assets/simulated/macbook/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/a49eacaabe710e9150d0c9c7c4459e38c7b7051a7f320de5ba46b34b7c589ee6/P029.home.en@3x.webp",
+      "sha256": "a49eacaabe710e9150d0c9c7c4459e38c7b7051a7f320de5ba46b34b7c589ee6",
+      "bytes": 496870
+    },
+    "assets/product-ui/assets/simulated/macbook/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c98d6f38f780b8290df3dd1bd18787ef244cdaa4c9d509180d370e3fb14521d1/P029.home.ja@3x.webp",
+      "sha256": "c98d6f38f780b8290df3dd1bd18787ef244cdaa4c9d509180d370e3fb14521d1",
+      "bytes": 536512
+    },
+    "assets/product-ui/assets/simulated/macbook/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/861388ab003d2e1b6f0d0b915a2c36d6d2df4fe16c5f11e935c0c1a615343539/P029.home.zh-Hans@3x.webp",
+      "sha256": "861388ab003d2e1b6f0d0b915a2c36d6d2df4fe16c5f11e935c0c1a615343539",
+      "bytes": 437950
+    },
+    "assets/product-ui/assets/simulated/macbook/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/8f1c5e03293061d1693206cd5a4f3f1cf5af1dce86bbacec5aeb66a6b56b6050/P037.recording.en@3x.webp",
+      "sha256": "8f1c5e03293061d1693206cd5a4f3f1cf5af1dce86bbacec5aeb66a6b56b6050",
+      "bytes": 569188
+    },
+    "assets/product-ui/assets/simulated/macbook/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/4e24a2c189c95522f9e39b1ba7735ec493c7d85e8ffd45fda2aaeb09cf9f96b9/P037.recording.ja@3x.webp",
+      "sha256": "4e24a2c189c95522f9e39b1ba7735ec493c7d85e8ffd45fda2aaeb09cf9f96b9",
+      "bytes": 661346
+    },
+    "assets/product-ui/assets/simulated/macbook/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/08a1724c7fba62c41f47351ba51978f5ad6cfaec398aebb618322dc4227f314a/P037.recording.zh-Hans@3x.webp",
+      "sha256": "08a1724c7fba62c41f47351ba51978f5ad6cfaec398aebb618322dc4227f314a",
+      "bytes": 523674
+    },
+    "assets/product-ui/assets/simulated/macbook/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/5407b9de64a99d75467dff6dacdb132085d8ac14001ecbab0f76de0bc915bb11/P038.translation.en@3x.webp",
+      "sha256": "5407b9de64a99d75467dff6dacdb132085d8ac14001ecbab0f76de0bc915bb11",
+      "bytes": 354354
+    },
+    "assets/product-ui/assets/simulated/macbook/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/fd52b1673106d8bec3d050d6c4d06ddda9760daa5d3a42ceed16c95b433c8ca8/P038.translation.ja@3x.webp",
+      "sha256": "fd52b1673106d8bec3d050d6c4d06ddda9760daa5d3a42ceed16c95b433c8ca8",
+      "bytes": 375674
+    },
+    "assets/product-ui/assets/simulated/macbook/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/74b47744eb50c331a54b10be0e8c304e30ee2c821eaa38c12f72b83dcb82dbb5/P038.translation.zh-Hans@3x.webp",
+      "sha256": "74b47744eb50c331a54b10be0e8c304e30ee2c821eaa38c12f72b83dcb82dbb5",
+      "bytes": 312226
+    },
+    "assets/product-ui/assets/simulated/macbook/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/99697ffc182912fe4baeff35a2910bc08a829e6cf0eaeaf1ff197d3a95463544/P043.editor.en@3x.webp",
+      "sha256": "99697ffc182912fe4baeff35a2910bc08a829e6cf0eaeaf1ff197d3a95463544",
+      "bytes": 179034
+    },
+    "assets/product-ui/assets/simulated/macbook/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/e33475226973088163dff1bc5197a22971b994db30967efbb4fc36cfd8a95665/P043.editor.ja@3x.webp",
+      "sha256": "e33475226973088163dff1bc5197a22971b994db30967efbb4fc36cfd8a95665",
+      "bytes": 202932
+    },
+    "assets/product-ui/assets/simulated/macbook/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/945005e59deb39b16f53763b8629710e6e1d55e9d2d3598925b8bd81a71dab87/P043.editor.zh-Hans@3x.webp",
+      "sha256": "945005e59deb39b16f53763b8629710e6e1d55e9d2d3598925b8bd81a71dab87",
+      "bytes": 164728
+    },
+    "assets/product-ui/assets/simulated/macbook/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/9159c4d9a5ca8e3784bb4aaf72313c7348c87de6b1637a63e5f6ddcb598cf3e8/P066.tasks.en@3x.webp",
+      "sha256": "9159c4d9a5ca8e3784bb4aaf72313c7348c87de6b1637a63e5f6ddcb598cf3e8",
+      "bytes": 236988
+    },
+    "assets/product-ui/assets/simulated/macbook/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/10aa21eb66ee5840af89b7cef5cf3547f8edda710aa87e8875ba9b97e5518ccf/P066.tasks.ja@3x.webp",
+      "sha256": "10aa21eb66ee5840af89b7cef5cf3547f8edda710aa87e8875ba9b97e5518ccf",
+      "bytes": 275044
+    },
+    "assets/product-ui/assets/simulated/macbook/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/5bccb4178d89dce6dbcaa5a052594ae53382da8af977e8653c35d74c0c1d8084/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "5bccb4178d89dce6dbcaa5a052594ae53382da8af977e8653c35d74c0c1d8084",
+      "bytes": 216362
+    },
+    "assets/product-ui/assets/simulated/macbook/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/458e14b5aaccb3147cea59e2840eb96de0d8d48f96a89aa78cfd9c03e6c0322a/P074.now.en@3x.webp",
+      "sha256": "458e14b5aaccb3147cea59e2840eb96de0d8d48f96a89aa78cfd9c03e6c0322a",
+      "bytes": 514510
+    },
+    "assets/product-ui/assets/simulated/macbook/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/4bf63f1cad0f940ee9b1578b30685a45baf3abb76097ff9d744867b413b9d29a/P074.now.ja@3x.webp",
+      "sha256": "4bf63f1cad0f940ee9b1578b30685a45baf3abb76097ff9d744867b413b9d29a",
+      "bytes": 531734
+    },
+    "assets/product-ui/assets/simulated/macbook/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/b62b38b522f06b6969d5d307cd1d7a3884b86a052eefe804e1487c16f8868a37/P074.now.zh-Hans@3x.webp",
+      "sha256": "b62b38b522f06b6969d5d307cd1d7a3884b86a052eefe804e1487c16f8868a37",
+      "bytes": 478674
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/148f4d99d71d5a3ffab6b01990fe2d1b211da525482dff0ad927dfc1c23e82f7/P029.home.en@3x.webp",
+      "sha256": "148f4d99d71d5a3ffab6b01990fe2d1b211da525482dff0ad927dfc1c23e82f7",
+      "bytes": 148566
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/00306e73b10e1a9cab7ea723382965b007e794260e55baef6e418b49bc3d84f9/P029.home.ja@3x.webp",
+      "sha256": "00306e73b10e1a9cab7ea723382965b007e794260e55baef6e418b49bc3d84f9",
+      "bytes": 153366
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/87ed2451fa74a41b912c0bb0d554fa5ccd179da703fb07c8533a79927b0554f8/P029.home.zh-Hans@3x.webp",
+      "sha256": "87ed2451fa74a41b912c0bb0d554fa5ccd179da703fb07c8533a79927b0554f8",
+      "bytes": 134762
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/d0fdb2238b4d5a3b74719bcf1edce360125deceaa76ff4905a00de6df41d19d2/P037.recording.en@3x.webp",
+      "sha256": "d0fdb2238b4d5a3b74719bcf1edce360125deceaa76ff4905a00de6df41d19d2",
+      "bytes": 81660
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/9a607cc6579d6c4a55d54852536f10bffa39a517c7a7327c95b3814022189265/P037.recording.ja@3x.webp",
+      "sha256": "9a607cc6579d6c4a55d54852536f10bffa39a517c7a7327c95b3814022189265",
+      "bytes": 107496
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/e4e7b81b2bb1eb51be1220e4ab7a6f3ed81e1bde596d932f092c249f4d4baeb8/P037.recording.zh-Hans@3x.webp",
+      "sha256": "e4e7b81b2bb1eb51be1220e4ab7a6f3ed81e1bde596d932f092c249f4d4baeb8",
+      "bytes": 85906
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/6d1d025082d8f074c39598022a601043a6752e84f9dc2dc0f61a7851b4a0585f/P038.translation.en@3x.webp",
+      "sha256": "6d1d025082d8f074c39598022a601043a6752e84f9dc2dc0f61a7851b4a0585f",
+      "bytes": 118712
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/65742709817f8333f27e6b07c9ebae9c63ef9034746ebcc9ef44895e202700a7/P038.translation.ja@3x.webp",
+      "sha256": "65742709817f8333f27e6b07c9ebae9c63ef9034746ebcc9ef44895e202700a7",
+      "bytes": 120636
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/311f982f4f64fc921869626933f54e4f2d8422fc38fd2b0a7771633144d8bf2a/P038.translation.zh-Hans@3x.webp",
+      "sha256": "311f982f4f64fc921869626933f54e4f2d8422fc38fd2b0a7771633144d8bf2a",
+      "bytes": 102366
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c4023b3ae1495538a542a62f85c51c7f95ca776d1fa1589674fe59d14a2827db/P043.editor.en@3x.webp",
+      "sha256": "c4023b3ae1495538a542a62f85c51c7f95ca776d1fa1589674fe59d14a2827db",
+      "bytes": 52748
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c8f772a10a4dc81ddb8d3f61dbdbaa50aa20a57ac82c34e9004ae84f6ec10031/P043.editor.ja@3x.webp",
+      "sha256": "c8f772a10a4dc81ddb8d3f61dbdbaa50aa20a57ac82c34e9004ae84f6ec10031",
+      "bytes": 58350
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/64afd38ad86faad552709c25200a8b445298fd1822b17c562af0ba212592686f/P043.editor.zh-Hans@3x.webp",
+      "sha256": "64afd38ad86faad552709c25200a8b445298fd1822b17c562af0ba212592686f",
+      "bytes": 49766
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/124b79648f2485d821320b995322e30ffccf57fe84bddf9b59a5563907db9708/P066.tasks.en@3x.webp",
+      "sha256": "124b79648f2485d821320b995322e30ffccf57fe84bddf9b59a5563907db9708",
+      "bytes": 71352
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/86c1d1cdd6e7af49b6729bd81448c24110f4dcdd770014cf50ecd7c3c7915d5d/P066.tasks.ja@3x.webp",
+      "sha256": "86c1d1cdd6e7af49b6729bd81448c24110f4dcdd770014cf50ecd7c3c7915d5d",
+      "bytes": 79104
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/24bbb13de823e0473a326ff9e4862862daefc1f3c08a2e76de9eccab77ef14a1/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "24bbb13de823e0473a326ff9e4862862daefc1f3c08a2e76de9eccab77ef14a1",
+      "bytes": 66542
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/b784e2bff538d579b5bb99706894099c2995de4847662b7fc9f62a5043892a97/P074.now.en@3x.webp",
+      "sha256": "b784e2bff538d579b5bb99706894099c2995de4847662b7fc9f62a5043892a97",
+      "bytes": 148304
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/917f2341ea900d6747454a8ca7edac0bdd5e34a75ed78128f245a3e73e929c58/P074.now.ja@3x.webp",
+      "sha256": "917f2341ea900d6747454a8ca7edac0bdd5e34a75ed78128f245a3e73e929c58",
+      "bytes": 150386
+    },
+    "assets/product-ui/assets/simulated/phone-landscape/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/f85088336f639285b1dfbb57b4feea5b82eab5db41758362c3ab8a1d9dab7356/P074.now.zh-Hans@3x.webp",
+      "sha256": "f85088336f639285b1dfbb57b4feea5b82eab5db41758362c3ab8a1d9dab7356",
+      "bytes": 132188
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/d7f0fc27b09669c137868fd7fe205373523859d55a94f54b991af56fcdb384bf/P029.home.en@3x.webp",
+      "sha256": "d7f0fc27b09669c137868fd7fe205373523859d55a94f54b991af56fcdb384bf",
+      "bytes": 153358
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/d58c775d54723f8ce1bb547b34da6346a99fea33693e9817e4f929170c4821c3/P029.home.ja@3x.webp",
+      "sha256": "d58c775d54723f8ce1bb547b34da6346a99fea33693e9817e4f929170c4821c3",
+      "bytes": 156044
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/46a97d1eea40e833007dee478fcbbd362f43cc468ab86c7b10faef667f51147f/P029.home.zh-Hans@3x.webp",
+      "sha256": "46a97d1eea40e833007dee478fcbbd362f43cc468ab86c7b10faef667f51147f",
+      "bytes": 137968
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/43e81997bf3b351c35ebb1a9f16c3d12386fc2c7f84adc60679ba5d1cbe12f1b/P037.recording.en@3x.webp",
+      "sha256": "43e81997bf3b351c35ebb1a9f16c3d12386fc2c7f84adc60679ba5d1cbe12f1b",
+      "bytes": 80134
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/541f4429c9e6a964861a12c70be33a33287a858c4186b5a611878d3d438fb079/P037.recording.ja@3x.webp",
+      "sha256": "541f4429c9e6a964861a12c70be33a33287a858c4186b5a611878d3d438fb079",
+      "bytes": 107408
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/de0f8b9618487abee12791d6c1cb0a44a15e7e7c9faba9997ee7ff9b085b123c/P037.recording.zh-Hans@3x.webp",
+      "sha256": "de0f8b9618487abee12791d6c1cb0a44a15e7e7c9faba9997ee7ff9b085b123c",
+      "bytes": 86004
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/fb5fbfc1812b5c785026929f1285feda905bc3de4cd1727975e8babcec4e78a8/P038.translation.en@3x.webp",
+      "sha256": "fb5fbfc1812b5c785026929f1285feda905bc3de4cd1727975e8babcec4e78a8",
+      "bytes": 120740
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/5cea795f8af678af52f1c093183c8ddbcda5c09c3b1b29a8b151a393f58e8fd5/P038.translation.ja@3x.webp",
+      "sha256": "5cea795f8af678af52f1c093183c8ddbcda5c09c3b1b29a8b151a393f58e8fd5",
+      "bytes": 122482
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c85e7c044e1ccdaac30261ba30baaab5cbf5dfb8d644dce1eb0ca2020927e7ec/P038.translation.zh-Hans@3x.webp",
+      "sha256": "c85e7c044e1ccdaac30261ba30baaab5cbf5dfb8d644dce1eb0ca2020927e7ec",
+      "bytes": 105426
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/60e4556230847c679881136eb3c6ff789eb7a4a0b5239b55d9840166a9444618/P043.editor.en@3x.webp",
+      "sha256": "60e4556230847c679881136eb3c6ff789eb7a4a0b5239b55d9840166a9444618",
+      "bytes": 53020
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/dfc3ef4877a3accc651f8097dd7ee794e842511d373ac9da387f93659919de9b/P043.editor.ja@3x.webp",
+      "sha256": "dfc3ef4877a3accc651f8097dd7ee794e842511d373ac9da387f93659919de9b",
+      "bytes": 58784
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/18e6beba76d0ab45217589bfc81a64b873ff60fa0b99cd28d36629c5188bab41/P043.editor.zh-Hans@3x.webp",
+      "sha256": "18e6beba76d0ab45217589bfc81a64b873ff60fa0b99cd28d36629c5188bab41",
+      "bytes": 49976
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/b11486f44682633ad4776d798ce65084b07d2f51c0070bc69a9c1145e034e088/P066.tasks.en@3x.webp",
+      "sha256": "b11486f44682633ad4776d798ce65084b07d2f51c0070bc69a9c1145e034e088",
+      "bytes": 72864
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/7a4daef17c2f34039511ef79bda9895d9d38c74db23c07250fc5bf3fdf9c6d93/P066.tasks.ja@3x.webp",
+      "sha256": "7a4daef17c2f34039511ef79bda9895d9d38c74db23c07250fc5bf3fdf9c6d93",
+      "bytes": 80180
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/a08fcfd42e02f807de27a4c153938f355504212686e09c9c9b228fb8b6a5829c/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "a08fcfd42e02f807de27a4c153938f355504212686e09c9c9b228fb8b6a5829c",
+      "bytes": 66562
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/de439d5291a94c4aff8a9340ea401c8ca31c00d697ee2dff0447b697784874ea/P074.now.en@3x.webp",
+      "sha256": "de439d5291a94c4aff8a9340ea401c8ca31c00d697ee2dff0447b697784874ea",
+      "bytes": 157654
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/caab1c88adad88246bd0221359b405073e65c25b6ad920b407bd1c354f001421/P074.now.ja@3x.webp",
+      "sha256": "caab1c88adad88246bd0221359b405073e65c25b6ad920b407bd1c354f001421",
+      "bytes": 163760
+    },
+    "assets/product-ui/assets/simulated/pixel-10-landscape/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/e4f260e97b7840c975f7b5671cd16c55651962f181c58548b181e4cea60c6b9c/P074.now.zh-Hans@3x.webp",
+      "sha256": "e4f260e97b7840c975f7b5671cd16c55651962f181c58548b181e4cea60c6b9c",
+      "bytes": 142706
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P029.home.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/71b5835d85b413f1e24ae3727d98c63f87ef7a15b93c4a7c8c2dce74c6264b95/P029.home.en@3x.webp",
+      "sha256": "71b5835d85b413f1e24ae3727d98c63f87ef7a15b93c4a7c8c2dce74c6264b95",
+      "bytes": 228042
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P029.home.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/6f0559be3fc8919d4b1be7012ea9d80d90b9bd814bded335a7d9f85a5aab9d4c/P029.home.ja@3x.webp",
+      "sha256": "6f0559be3fc8919d4b1be7012ea9d80d90b9bd814bded335a7d9f85a5aab9d4c",
+      "bytes": 243224
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P029.home.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/25e0c0c28d25331ea73071d5571516a093e900431fdca6fc03aa992a8939da4f/P029.home.zh-Hans@3x.webp",
+      "sha256": "25e0c0c28d25331ea73071d5571516a093e900431fdca6fc03aa992a8939da4f",
+      "bytes": 204446
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P037.recording.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/612fc252a521fe8366c7b7433dee76e92329a9e9068957a246334aaa04173ed6/P037.recording.en@3x.webp",
+      "sha256": "612fc252a521fe8366c7b7433dee76e92329a9e9068957a246334aaa04173ed6",
+      "bytes": 119844
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P037.recording.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/2a5c93c98edc085cbb8db8bd7645f39f1882a7f96b2ee1066f8cd372a84914d6/P037.recording.ja@3x.webp",
+      "sha256": "2a5c93c98edc085cbb8db8bd7645f39f1882a7f96b2ee1066f8cd372a84914d6",
+      "bytes": 151146
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P037.recording.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/6220e4db5a020f779b6e0a364364d583985de87aab140f816ed779dacbb4baf3/P037.recording.zh-Hans@3x.webp",
+      "sha256": "6220e4db5a020f779b6e0a364364d583985de87aab140f816ed779dacbb4baf3",
+      "bytes": 118958
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P038.translation.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/3f2e93fe3826352158427062eaa73cfe562c48d3ed3116c101a8f14c9e1c58f2/P038.translation.en@3x.webp",
+      "sha256": "3f2e93fe3826352158427062eaa73cfe562c48d3ed3116c101a8f14c9e1c58f2",
+      "bytes": 162914
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P038.translation.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/0769fd47ec062818dd78a95ef438a85660d1c4e2a7c3f82737ecba56c9110b78/P038.translation.ja@3x.webp",
+      "sha256": "0769fd47ec062818dd78a95ef438a85660d1c4e2a7c3f82737ecba56c9110b78",
+      "bytes": 168842
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P038.translation.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/1d4312f857e5b7cc6948af3cb7ef698d7fc1f313b85ef7abb7c5413a272b5b78/P038.translation.zh-Hans@3x.webp",
+      "sha256": "1d4312f857e5b7cc6948af3cb7ef698d7fc1f313b85ef7abb7c5413a272b5b78",
+      "bytes": 141500
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P043.editor.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c24cc7aab6e379b6f980a26b4db990eba40df5ab27203d0a2cca4a7c5b275c73/P043.editor.en@3x.webp",
+      "sha256": "c24cc7aab6e379b6f980a26b4db990eba40df5ab27203d0a2cca4a7c5b275c73",
+      "bytes": 88298
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P043.editor.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/7c59f3c395e086b0f1429fefe8cdaacc6b5fca1b921ec77b60c28eea27454a6f/P043.editor.ja@3x.webp",
+      "sha256": "7c59f3c395e086b0f1429fefe8cdaacc6b5fca1b921ec77b60c28eea27454a6f",
+      "bytes": 100836
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P043.editor.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/ebf32561266736d2afe630971b676a5785982586ed7c58ba396e5d74b6874643/P043.editor.zh-Hans@3x.webp",
+      "sha256": "ebf32561266736d2afe630971b676a5785982586ed7c58ba396e5d74b6874643",
+      "bytes": 79424
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P066.tasks.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/631b73bc670e61a71228714978dc7107b4df8f7af0a3606617e986b35be85f47/P066.tasks.en@3x.webp",
+      "sha256": "631b73bc670e61a71228714978dc7107b4df8f7af0a3606617e986b35be85f47",
+      "bytes": 82842
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P066.tasks.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/c2644c2725b0edb477a14a873492741201d470c08a517dd1a681631eb10d9d8d/P066.tasks.ja@3x.webp",
+      "sha256": "c2644c2725b0edb477a14a873492741201d470c08a517dd1a681631eb10d9d8d",
+      "bytes": 83086
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P066.tasks.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/1f20d20587635f918e9d7880097532d0cc8e889271454b97bfeeba9a5b23ccd0/P066.tasks.zh-Hans@3x.webp",
+      "sha256": "1f20d20587635f918e9d7880097532d0cc8e889271454b97bfeeba9a5b23ccd0",
+      "bytes": 70306
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P074.now.en@3x.webp": {
+      "key": "design-tools/product-ui/simulated/1479285ff1c15c52cdf4ea40c218fadf1f2ef2a6c971e108a2fe40e4ebce1003/P074.now.en@3x.webp",
+      "sha256": "1479285ff1c15c52cdf4ea40c218fadf1f2ef2a6c971e108a2fe40e4ebce1003",
+      "bytes": 231904
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P074.now.ja@3x.webp": {
+      "key": "design-tools/product-ui/simulated/1a9402dcf0ee1a5942a0e4ae9f80d73fe971f89d449922b404f089c0fb8874fd/P074.now.ja@3x.webp",
+      "sha256": "1a9402dcf0ee1a5942a0e4ae9f80d73fe971f89d449922b404f089c0fb8874fd",
+      "bytes": 236532
+    },
+    "assets/product-ui/assets/simulated/pixel-10-portrait/P074.now.zh-Hans@3x.webp": {
+      "key": "design-tools/product-ui/simulated/26252d060105453702a7de8dfc36bca37c7a904721357cc28ffb2e7f9c18c1f9/P074.now.zh-Hans@3x.webp",
+      "sha256": "26252d060105453702a7de8dfc36bca37c7a904721357cc28ffb2e7f9c18c1f9",
+      "bytes": 214674
+    },
+    "review/product-ui/views/air-landscape.jpg": {
+      "key": "design-tools/product-ui/thumbnails/493e807fbbafc961fdacb78833fe107f2f38aa902b26181bc7320f5ae8884ddc/air-landscape.jpg",
+      "sha256": "493e807fbbafc961fdacb78833fe107f2f38aa902b26181bc7320f5ae8884ddc",
+      "bytes": 374744
+    },
+    "review/product-ui/views/air-portrait.jpg": {
+      "key": "design-tools/product-ui/thumbnails/61859b7d2824372bc30eb229e927d0f7de1d60ff86de4c1c22db90f5340cf185/air-portrait.jpg",
+      "sha256": "61859b7d2824372bc30eb229e927d0f7de1d60ff86de4c1c22db90f5340cf185",
+      "bytes": 541287
+    },
+    "review/product-ui/views/duo-night-inner-landscape.jpg": {
+      "key": "design-tools/product-ui/thumbnails/c2e641671f0ee1f2da927ba32e3920c4123cc533759f3e0b7b50ea1f855c56c8/duo-night-inner-landscape.jpg",
+      "sha256": "c2e641671f0ee1f2da927ba32e3920c4123cc533759f3e0b7b50ea1f855c56c8",
+      "bytes": 517792
+    },
+    "review/product-ui/views/duo-night-inner-portrait.jpg": {
+      "key": "design-tools/product-ui/thumbnails/16a1ca2fbbfa685279148ebbf9edcf8ad6dda52193c853e67229b394f1b7cf86/duo-night-inner-portrait.jpg",
+      "sha256": "16a1ca2fbbfa685279148ebbf9edcf8ad6dda52193c853e67229b394f1b7cf86",
+      "bytes": 500476
+    },
+    "review/product-ui/views/duo-night-outer-landscape.jpg": {
+      "key": "design-tools/product-ui/thumbnails/4522798d1f99caf24a40777334c9e4e230271c71cb9b1a45f77526d777c8803b/duo-night-outer-landscape.jpg",
+      "sha256": "4522798d1f99caf24a40777334c9e4e230271c71cb9b1a45f77526d777c8803b",
+      "bytes": 397279
+    },
+    "review/product-ui/views/duo-night-outer-open.jpg": {
+      "key": "design-tools/product-ui/thumbnails/9225dae3a7d5196a821403cd6ab71434d5da12defb6c63034bd8163bf0b9fbcd/duo-night-outer-open.jpg",
+      "sha256": "9225dae3a7d5196a821403cd6ab71434d5da12defb6c63034bd8163bf0b9fbcd",
+      "bytes": 509013
+    },
+    "review/product-ui/views/duo-night-outer-portrait.jpg": {
+      "key": "design-tools/product-ui/thumbnails/0b371ee6ce67343f757e186234da8951af6a8003f88a280c423171aac301e1b4/duo-night-outer-portrait.jpg",
+      "sha256": "0b371ee6ce67343f757e186234da8951af6a8003f88a280c423171aac301e1b4",
+      "bytes": 437405
+    },
+    "review/product-ui/views/duo-white-inner-landscape.jpg": {
+      "key": "design-tools/product-ui/thumbnails/e2639faad824930625456f2006b73a1287c764080aa2b2f52d5e37079df805e4/duo-white-inner-landscape.jpg",
+      "sha256": "e2639faad824930625456f2006b73a1287c764080aa2b2f52d5e37079df805e4",
+      "bytes": 515510
+    },
+    "review/product-ui/views/duo-white-inner-portrait.jpg": {
+      "key": "design-tools/product-ui/thumbnails/364da90e355430ec293296d228707598532543dbe3a42cb48ea13f1164e0e5e2/duo-white-inner-portrait.jpg",
+      "sha256": "364da90e355430ec293296d228707598532543dbe3a42cb48ea13f1164e0e5e2",
+      "bytes": 497127
+    },
+    "review/product-ui/views/duo-white-outer-landscape.jpg": {
+      "key": "design-tools/product-ui/thumbnails/0fd6f5d87961452fd135b58f65b5960c8ec77558ed6f2998d739417d42731b00/duo-white-outer-landscape.jpg",
+      "sha256": "0fd6f5d87961452fd135b58f65b5960c8ec77558ed6f2998d739417d42731b00",
+      "bytes": 398789
+    },
+    "review/product-ui/views/duo-white-outer-open.jpg": {
+      "key": "design-tools/product-ui/thumbnails/2982e2ca966a051bc101b357c686424c4cf97c3b114f5b504ad8b104b67b6cc6/duo-white-outer-open.jpg",
+      "sha256": "2982e2ca966a051bc101b357c686424c4cf97c3b114f5b504ad8b104b67b6cc6",
+      "bytes": 479198
+    },
+    "review/product-ui/views/duo-white-outer-portrait.jpg": {
+      "key": "design-tools/product-ui/thumbnails/3ddb862eb855086dfea05086a67b908f5eed6b0b469bf2642254b20cfff7c003/duo-white-outer-portrait.jpg",
+      "sha256": "3ddb862eb855086dfea05086a67b908f5eed6b0b469bf2642254b20cfff7c003",
+      "bytes": 439281
+    },
+    "review/product-ui/views/ipad-landscape.jpg": {
+      "key": "design-tools/product-ui/thumbnails/337d0ef41258ddc144ee7664829896f61ac5f51071e6d71eb47c50e0b93d1ee2/ipad-landscape.jpg",
+      "sha256": "337d0ef41258ddc144ee7664829896f61ac5f51071e6d71eb47c50e0b93d1ee2",
+      "bytes": 536740
+    },
+    "review/product-ui/views/ipad-portrait.jpg": {
+      "key": "design-tools/product-ui/thumbnails/cfb799f5e60734d23509f64e31be9a662fd07372b5b3a6ec2a99b123a1433078/ipad-portrait.jpg",
+      "sha256": "cfb799f5e60734d23509f64e31be9a662fd07372b5b3a6ec2a99b123a1433078",
+      "bytes": 463542
+    },
+    "review/product-ui/views/macbook.jpg": {
+      "key": "design-tools/product-ui/thumbnails/ccb7bd76f6bd8ca381749a774826863400fde691f76ddb3d0591d34119fa5fc4/macbook.jpg",
+      "sha256": "ccb7bd76f6bd8ca381749a774826863400fde691f76ddb3d0591d34119fa5fc4",
+      "bytes": 474363
+    },
+    "review/product-ui/views/pixel-10-landscape.jpg": {
+      "key": "design-tools/product-ui/thumbnails/21c1136114ce719b3bd2f4a31343a50010e2bc9b406dd3e0da5ad90566084895/pixel-10-landscape.jpg",
+      "sha256": "21c1136114ce719b3bd2f4a31343a50010e2bc9b406dd3e0da5ad90566084895",
+      "bytes": 372042
+    },
+    "review/product-ui/views/pixel-10-portrait.jpg": {
+      "key": "design-tools/product-ui/thumbnails/303b77cc7ce0aa0452dee5a54ee6da10d6dd8f106205410f08d2b66a980a8550/pixel-10-portrait.jpg",
+      "sha256": "303b77cc7ce0aa0452dee5a54ee6da10d6dd8f106205410f08d2b66a980a8550",
+      "bytes": 486627
+    }
+  }
+}

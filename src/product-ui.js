@@ -731,7 +731,6 @@ IconSite.pages['product-ui'] = function initProductUI(){
       if(!next.items?.length||!next.mockupVariants?.length)throw new Error();
       data=next;local=IconSite.productUploads(data);engine=IconSite.productExporter(data,catalogURL,local.items);
       gallery=IconSite.productGallery(data,engine);thumbs=IconSite.productThumbnails(thumbnailSource);
-      $('pack').href=data.figmaUrl;
       for(const id of screens)if(!data.items.some(item=>item.id===id))screens.delete(id);
       mount();if(active)restore();
     }catch{
