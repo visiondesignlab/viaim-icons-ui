@@ -8,11 +8,15 @@ IconSite.pages['product-ui'] = function initProductUI(){
   const selections={builtin:new Set(),local:new Set(),savedBuiltin:new Set(),savedLocal:new Set()};
   let savedOnly=false;
   let selected, local, lastBuiltin, lastUpload, importing=false;
-  let records,groups;
+  let records,groups,completeTask,intent=0;
+  const embedded=body.querySelector('#product-bootstrap')?.textContent;
+  const broadURL=()=>[...new URLSearchParams(location.search).keys()].some(k=>['q','group','category','browse','filters'].includes(k)||k.startsWith('filter-'));
+  const partialGroups=()=>data?.partial&&!uploading()&&!isFiltered()&&grouped&&!savedOnly;
+  const rowCount=()=>partialGroups()?data.stats.groups:rows.length;
   let pageNumber=0,groupId='',grouped=true,totalRecords=0;
   let data,engine,viewer,dialog,opener,menu,active=true,busy=false,loading=false;
-  let previewToken=0,previewURL,readyKey,previewTask,previewController,filterObserver,openIntent=0;
-  const defaultMode='raw';
+  let previewToken=0,previewURL,readyKey,previewTask,previewController,filterObserver,previewObserver,openIntent=0;
+  const defaultMode='clean';
   let query='',current,variantId,locale,mode=defaultMode,scale=3,background='checker';
   const variant=()=>engine.variant(variantId);
   const uploading=()=>local?.items.has(current);
@@ -254,7 +258,8 @@ IconSite.pages['product-ui'] = function initProductUI(){
   function button(action,label,glyph,extra='round-control'){
     return `<button data-act="${action}" aria-label="${label}" title="${label}" class="${extra}">${ui(glyph)}</button>`;
   }
-  function showCollection(on){
+  async function showCollection(on){
+    if(on&&data?.partial&&!await ensureComplete())return;
     if(!data){
       const url=new URL(location.href);
       if(on)url.searchParams.set('category','saved');else url.searchParams.delete('category');
@@ -379,10 +384,13 @@ IconSite.pages['product-ui'] = function initProductUI(){
     filterObserver?.disconnect();
     filterObserver=new ResizeObserver(([entry])=>root.style.setProperty('--filter-height',(entry.borderBoxSize?.[0]?.blockSize||entry.target.getBoundingClientRect().height)+'px'));
     filterObserver.observe(root.querySelector('.shot-filter'));
+    previewObserver?.disconnect();
+    previewObserver=new IntersectionObserver(entries=>{if(active&&data&&current&&entries.some(e=>e.isIntersecting))preview()});
+    previewObserver.observe($('shot-preview'));
     dialog=$('shot-dialog');
     dialog.addEventListener('cancel',e=>{e.preventDefault();closeDialog()});
     dialog.addEventListener('click',e=>{if(e.target===dialog)closeDialog()});
-    $('query').oninput=e=>{query=e.target.value;filterCards();syncURL()};
+    $('query').oninput=async e=>{const ticket=++intent;query=e.target.value;if(!await ensureComplete()||ticket!==intent||!active)return;filterCards();syncURL()};
     $('query').onkeydown=e=>{if(e.key==='Escape')clearQuery()};
     $('shot-files').onchange=e=>{
       const files=Array.from(e.target.files);
@@ -434,13 +442,14 @@ IconSite.pages['product-ui'] = function initProductUI(){
     }
     grid.append(...cards);
     $('shot-more').hidden=true;more.disconnect();
-    const pages=Math.max(1,Math.ceil(rows.length/24));
+    const pages=Math.max(1,Math.ceil(rowCount()/24));
     $('page-count').textContent=(pageNumber+1)+' / '+pages;
     root.querySelector('[data-act=previous-page]').disabled=pageNumber===0;
     root.querySelector('[data-act=next-page]').disabled=pageNumber+1>=pages;
     if(!initial){selection();thumbs.reset(cards,true)}
   }
   function clearQuery(){
+    ++intent;
     $('query').value=query='';filterCards();syncURL();$('query').focus();
   }
   function filterCards(reload=false){
@@ -483,7 +492,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     const count=selected.size;
     $('tag-language').hidden=!uploading()||!count;
     $('tag-language').setAttribute('aria-label','批量标注语言，已选 '+count+' 张');
-    $('shot-count').textContent=rows.length+(uploading()||!grouped||groupId||savedOnly?' 张截图':' 个页面组')+(!uploading()?' · '+totalRecords.toLocaleString()+' 条来源记录':'')+(count?' · 已选 '+count:'');
+    $('shot-count').textContent=rowCount()+(uploading()||!grouped||groupId||savedOnly?' 张截图':' 个页面组')+(!uploading()?' · '+(partialGroups()?data.stats.records:totalRecords).toLocaleString()+' 条来源记录':'')+(count?' · 已选 '+count:'');
     $('shot-all').textContent=visibleRows().length&&visibleRows().every(r=>selected.has(r.id))?'取消本页选择':'选择本页';
     $('shot-all').disabled=!rows.length;
     root.querySelector('[data-act=none]').hidden=!count;
@@ -561,7 +570,10 @@ IconSite.pages['product-ui'] = function initProductUI(){
     const width=Math.max(r.width,trigger.dataset.filter==='view'?350:trigger.dataset.filter?260:205);
     IconSite.placePopover(trigger,list,width,'left');
   }
-  function openMenu(trigger){
+  async function openMenu(trigger){
+    const ticket=++intent;
+    if(trigger.dataset.filter&&data.partial){if(!await ensureComplete()||ticket!==intent||!active)return;filterCards()}
+    if(!trigger.isConnected)return;
     if(menu?.trigger===trigger){closeMenu(true);return}
     closeMenu();
     const {field:key,filter,tag}=trigger.dataset;
@@ -612,6 +624,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     if(menu&&!menu.trigger.contains(e.target)&&!menu.list.contains(e.target))closeMenu();
   },true);
   body.addEventListener('keydown',e=>{
+    if(e.key==='Escape')++intent;
     if(menu&&e.key==='Escape'){e.preventDefault();e.stopPropagation();closeMenu(true);return}
     const field=e.target.closest('.shot-choice');
     if(field&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();openMenu(field);return}
@@ -640,7 +653,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     return engine.render(id,settings);
   }
   function thumbnails(){
-    thumbs.reset(all('.shot-card'),rows.length>6);
+    thumbs.reset(all('.shot-card'),true);
     // Cards are replaced on each page; the DOM stays bounded.
   }
   function showReader(){
@@ -658,7 +671,9 @@ IconSite.pages['product-ui'] = function initProductUI(){
     img.onerror=()=>{if(viewer===view)view.status.innerHTML='<button class="raised" data-act="retry">加载失败，重试</button>'};
     img.src=previewURL;
   }
-  function preview(){
+  function preview(force=false){
+    const box=$('shot-preview').getBoundingClientRect();
+    if(!force&&!dialog.open&&(box.bottom<=0||box.top>=innerHeight))return Promise.resolve(false);
     const key=[current,variantId,locale,mode,scale,dialog?.open].join('|');
     if(key===readyKey)return Promise.resolve(true);
     previewController?.abort();
@@ -672,7 +687,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
       let url;
       try{
         if(data.library&&!uploading()&&mode==='raw'&&!dialog.open)url=libraryThumbnail(id);
-        else {const blob=await engine.render(id,settings);
+        else {const blob=await engine.render(id,{...settings,preview:!dialog.open,signal:controller.signal});
         if(!active||token!==previewToken)return false;
         url=URL.createObjectURL(blob);}
         const img=await IconSite.productImage(url,{signal:controller.signal,alt:find(id).name});
@@ -706,7 +721,7 @@ IconSite.pages['product-ui'] = function initProductUI(){
     const ticket=++openIntent;
     if(id&&current!==id){activate(id);updateControls();syncURL()}
     if(trigger.closest('.shot-card')?.querySelector('.shot-stage[aria-busy=false]:not(:has(img))'))thumbnails();
-    const ok=await preview();
+    const [ok]=await Promise.all([preview(true),IconSite.loadScript('src/product-viewer.js')]).catch(()=>[false]);
     if(!active||ticket!==openIntent||dialog.open)return;
     if(!ok){status('图片加载失败，请重试。',true);return}
     opener=trigger;closeMenu();
@@ -741,11 +756,12 @@ IconSite.pages['product-ui'] = function initProductUI(){
     }catch(e){status(e.message||'下载失败，请重试。',true)}
     finally{busy=false;selection()}
   }
-  root.addEventListener('click',e=>{
+  root.addEventListener('click',async e=>{
     const b=e.target.closest('button');
     if(!b||b.disabled)return;
     if(b.classList.contains('shot-choice')){openMenu(b);return}
     if(b.dataset.bg){background=b.dataset.bg;syncBackground();return}
+    if(['next-page','ungrouped'].includes(b.dataset.act)&&data.partial){const ticket=++intent;if(!await ensureComplete()||ticket!==intent||!active)return;filterCards()}
     const id=b.closest('[data-id]')?.dataset.id;
     switch(b.dataset.act){
       case 'upload':$('shot-files').click();break;
@@ -784,31 +800,63 @@ IconSite.pages['product-ui'] = function initProductUI(){
       case 'reload':load();break;
     }
   });
-  function restore(){
+  async function restore(){
+    if(data.partial&&broadURL()&&!await ensureComplete())return;
     closeDialog();
     savedOnly=new URLSearchParams(location.search).get('category')==='saved';
     if(!uploading())readURL();
     $('query').value=query;filterCards(true);
   }
-  async function load(){
-    if(loading)return;
-    loading=true;
-    try{
-      if(location.protocol==='file:')throw new Error();
-      const next=await IconSite.productCatalog(catalogURL,attempt=>{
-        const wait=root.querySelector('.shot-wait');
-        if(wait)wait.textContent='连接中断，正在重新加载界面…（'+attempt+'/3）';
-      });
-      data=next;records=new Map(data.items.map(i=>[i.id,i]));groups=new Map();
-      for(const item of data.items){if(!groups.has(item.groupId))groups.set(item.groupId,[]);groups.get(item.groupId).push(item)}
-      local=IconSite.productUploads(data);engine=IconSite.productExporter(data,catalogURL,local.items);
-      gallery=IconSite.productGallery(data,engine);thumbs=IconSite.productThumbnails(thumbnailSource);
+  function installCatalog(next){
+    data=IconSite.expandProductCatalog(next);records=new Map(data.items.map(i=>[i.id,i]));groups=new Map();
+    root.dataset.partial=!!data.partial;
+    for(const item of data.items){if(!groups.has(item.groupId))groups.set(item.groupId,[]);groups.get(item.groupId).push(item)}
+    local ||= IconSite.productUploads(data);
+    engine=IconSite.productExporter(data,catalogURL,local.items);
+    gallery=IconSite.productGallery(data,engine);thumbs ||= IconSite.productThumbnails(thumbnailSource);
+    if(!data.partial){
       for(const id of [...screens])if(!records.has(id)){
         const matches=data.items.filter(i=>i.name===id);
         const replacement=matches.find(i=>i.language==='zh-Hans'&&i.deviceId==='iphone-air')||matches[0];
         screens.delete(id);if(replacement)screens.add(replacement.id);
       }
       try{localStorage.setItem('viaim:screen-bookmarks',JSON.stringify([...screens]))}catch{}
+    }
+  }
+  function ensureComplete(){
+    if(!data.partial||uploading())return Promise.resolve(true);
+    if(completeTask)return completeTask;
+    const bar=$('shot-count');
+    bar.textContent='正在加载完整图库…';bar.setAttribute('aria-busy','true');
+    completeTask=(async()=>{
+      try{installCatalog(await IconSite.productCatalog(new URL('catalog-index.json',catalogURL)));return true}
+      catch{bar.textContent='完整图库加载失败，请重试搜索、筛选或翻页。';return false}
+      finally{completeTask=null;bar.setAttribute('aria-busy','false')}
+    })();return completeTask;
+  }
+  async function load(){
+    if(loading)return;
+    loading=true;
+    try{
+      if(location.protocol==='file:')throw new Error();
+      let next;
+      if(embedded){
+        next=IconSite.expandProductCatalog(JSON.parse(embedded));
+        if(broadURL())next=await IconSite.productCatalog(new URL('catalog-index.json',catalogURL));
+        else {
+          const shot=new URLSearchParams(location.search).get('shot');
+          if(shot&&!next.items.some(i=>i.id===shot||i.name===shot)){
+            const index=await IconSite.productCatalog(new URL('entry-index.json',catalogURL),undefined,d=>d.ids&&d.names);
+            const pages=Object.hasOwn(index.ids,shot)?[index.ids[shot]]:Array.isArray(index.names[shot])?index.names[shot]:[];
+            for(const page of pages){
+              if(!Number.isInteger(page)||page<0||page>=Math.ceil(next.stats.groups/24))continue;
+              const part=IconSite.expandProductCatalog(await IconSite.productCatalog(new URL('catalog-pages/'+page+'.json',catalogURL),undefined,d=>d.items?.length&&d.compactAssets));
+              next.items=[...new Map([...next.items,...part.items].map(i=>[i.id,i])).values()];
+            }
+          }
+        }
+      }else next=await IconSite.productCatalog(catalogURL);
+      installCatalog(next);
       mount();if(active)restore();
     }catch{
       data=null;

@@ -75,13 +75,13 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
     }
     return `viaim_${id}_${data.library?records.get(id).language:locale}${suffix(variantId,mode)}_${style}@${scale}x.png`;
   }
-  async function render(id,{locale,mode,scale,variantId=data.defaultVariantId}) {
+  async function render(id,{locale,mode,scale,variantId=data.defaultVariantId,preview=false,signal}) {
     variantId=variantFor(id,variantId)?.id||variantId;
     const v=variant(variantId),shot=screenshot(id,locale,variantId);
     if(!v||!shot||!['raw','shadow','clean'].includes(mode)||![1,2,3].includes(scale))
       throw new Error('请选择有效的截图与导出设置。');
     const custom=uploads.has(id);
-    if(!custom&&mode==='raw'&&(data.library?scale===shot.nativeScale:!v.simulated&&scale===3)){
+    if(!preview&&!custom&&mode==='raw'&&(data.library?scale===shot.nativeScale:!v.simulated&&scale===3)){
       return cached(sources,shot.src,4,async()=>{
         const response=await fetch(resolve(shot.src));
         if(!response.ok)throw new Error('原图载入失败，请重试。');
@@ -89,9 +89,11 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
       });
     }
     const {size,inset}=data.library&&!custom&&mode==='raw'?{size:[shot.width/shot.nativeScale,shot.height/shot.nativeScale],inset:[0,0]}:geometry(mode,variantId);
-    return cached(renders,[id,locale,mode,scale,variantId].join('|'),12,async()=>{
+    const paint=async()=>{
+      if(preview)scale=Math.min(1,512/Math.max(...size));
+      const quick=(asset)=>IconSite.productImage([asset.previewSrc,asset.src].filter(Boolean).map(resolve),{signal,crossOrigin:true});
       const [source,frame,shadow]=await Promise.all([
-        image(shot.src),mode==='raw'?null:image(v.frame.src),mode==='shadow'?image(v.shadow.src):null
+        preview&&!custom?quick(shot.thumbnail):image(shot.src),mode==='raw'?null:preview?quick(v.frame):image(v.frame.src),mode==='shadow'?(preview?quick(v.shadow):image(v.shadow.src)):null
       ]);
       const canvas=document.createElement('canvas');
       canvas.width=Math.round(size[0]*scale);canvas.height=Math.round(size[1]*scale);
@@ -123,11 +125,13 @@ IconSite.productExporter = function createScreenshotExporter(data, catalogURL, u
             ctx.drawImage(frame,-h/2,-w/2,h,w);
           }else ctx.drawImage(frame,x,y,w,h);
         }
-        return await new Promise((ok,fail)=>canvas.toBlob(blob=>blob?ok(blob):fail(new Error('PNG 导出失败，请重试。')),'image/png'));
+        return await new Promise((ok,fail)=>canvas.toBlob(blob=>blob?ok(blob):fail(new Error('PNG 导出失败，请重试。')),preview?'image/webp':'image/png',preview?.85:undefined));
       }finally{canvas.width=canvas.height=0}
-    });
+    };
+    return preview?paint():cached(renders,[id,locale,mode,scale,variantId].join('|'),12,paint);
   }
   async function archive(ids,config,progress) {
+    if(!globalThis.fflate)await IconSite.loadScript('vendor/fflate/index.js');
     if(ids.length>24)throw new Error('每次最多打包 24 张截图，请分批下载。');
     const files={},v=variant(config.variantId),local=uploads.has(ids[0]);
     // Snapshot all per-image choices before the first async render.

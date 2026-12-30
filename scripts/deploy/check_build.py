@@ -73,3 +73,30 @@ assert len(cache) == 10010
 assert count > 200
 assert not errors, '\n'.join(errors)
 print(f'Production links and {count} screenshot references verified')
+
+# Runtime data must reconstruct the complete published catalog without loss.
+from catalog_runtime import encode
+runtime = json.loads((OUTPUT / 'assets/product-ui/catalog-index.json').read_text())
+assert runtime == encode(catalog)
+entry = json.loads((OUTPUT / 'assets/product-ui/entry-index.json').read_text())
+page_items = []
+for number in range(63):
+    page = json.loads((OUTPUT / f'assets/product-ui/catalog-pages/{number}.json').read_text())
+    assert len({i['groupId'] for i in page['items']}) <= 24
+    for item in page['items']:
+        assert entry['ids'][item['id']] == number
+        assert number in entry['names'][item['name']]
+    page_items.extend(page['items'])
+assert sorted(page_items, key=lambda x: x['id']) == sorted(runtime['items'], key=lambda x: x['id'])
+import re
+boot = json.loads(re.search(r'<script id="product-bootstrap" type="application/json">(.*?)</script>', (OUTPUT / 'product-ui.html').read_text()).group(1))
+assert boot['partial'] and len(boot['items']) == 84
+assert len({i['groupId'] for i in boot['items']}) == 24
+assert boot['items'] == json.loads((OUTPUT / 'assets/product-ui/catalog-pages/0.json').read_text())['items']
+for variant in catalog['mockupVariants']:
+    for key in ('frame', 'shadow'):
+        if not variant.get(key):
+            continue
+        path = OUTPUT / 'assets/product-ui' / variant[key]['previewSrc']
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == path.stem
+print('Embedded bootstrap, compact index, 63 pages, lookup and preview overlays verified')

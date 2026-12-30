@@ -258,3 +258,7 @@ html:has(#shot-dialog[open]){overflow:hidden}
   .shot-filter .shot-filters .shot-choice{flex:1 1 76px;max-width:none;min-width:0}
   .shot-filter .shot-heading .mini{font-size:11px}
 }
+
+/* Library thumbnails fill their own native-ratio stage, without a height cap. */
+#shots:not([data-local=true]) #shot-grid .shot-stage{padding:0;max-height:none;aspect-ratio:var(--shot-ratio);overflow:hidden}
+#shots:not([data-local=true]) #shot-grid .shot-stage img{display:block;width:100%;height:100%;object-fit:contain}

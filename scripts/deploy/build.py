@@ -8,7 +8,9 @@ import subprocess
 import sys
 
 from storage import CONFIG, ROOT, url, verified_manifest
+from frame_previews import install as install_frames
 from thumbnail_cache import install as install_thumbnails
+from catalog_runtime import install as install_catalog_runtime
 
 OUTPUT = ROOT / 'dist'
 PAGES = ('index.html', 'studio.html', 'docs.html', 'corner-lab.html', 'product-ui.html')
@@ -31,7 +33,7 @@ def main():
     allowed += [ROOT / 'review/viaim-dev320-24px.zip',
                 ROOT / 'design/dev320/映射清单.csv']
     catalog_bytes = (ROOT / 'assets/product-ui/catalog.json').read_bytes()
-    revision = hashlib.sha256(b''.join(p.read_bytes() for p in sorted(allowed)) + catalog_bytes +
+    revision = hashlib.sha256(b''.join(p.read_bytes() for p in sorted(allowed + list((ROOT / 'scripts/deploy').glob('*.py')))) + catalog_bytes +
                               CONFIG['siteUrl'].encode() + json.dumps(assets, sort_keys=True).encode()).hexdigest()[:16]
     for source in allowed:
         target = OUTPUT / source.relative_to(ROOT)
@@ -60,7 +62,9 @@ def main():
     install_thumbnails(catalog, target.parent / 'thumb-cache')
     for item in published['items']:
         item['thumbnail']['previewSrc'] = 'thumb-cache/' + item['thumbnail']['sha256'] + '.webp'
+    install_frames(catalog, published, target.parent)
     target.write_text(json.dumps(published, ensure_ascii=False, separators=(',', ':')) + '\n')
+    print(install_catalog_runtime(published, target.parent, OUTPUT / 'product-ui.html'))
     (OUTPUT / '.nojekyll').touch()
     commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
     (OUTPUT / 'release.json').write_text(json.dumps({'version': revision, 'revision': revision, 'basePath': '/tools/', 'sourceCommit': commit,

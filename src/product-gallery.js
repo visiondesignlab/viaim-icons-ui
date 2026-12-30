@@ -1,6 +1,6 @@
 // Recover from interrupted transfers of the complete catalog before asking for
 // manual intervention. The timeout includes reading and parsing the body.
-IconSite.productCatalog=async function loadProductCatalog(url,onRetry=()=>{}){
+IconSite.productCatalog=async function loadProductCatalog(url,onRetry=()=>{},valid=data=>data.items?.length&&data.mockupVariants?.length){
   for(let attempt=0;attempt<3;attempt++){
     if(attempt){onRetry(attempt+1);await new Promise(resolve=>setTimeout(resolve,attempt*300))}
     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
@@ -8,11 +8,23 @@ IconSite.productCatalog=async function loadProductCatalog(url,onRetry=()=>{}){
       const response=await fetch(url,{cache:'no-cache',signal:controller.signal});
       if(!response.ok)throw new Error('Catalog request failed');
       const data=await response.json();
-      if(!data.items?.length||!data.mockupVariants?.length)throw new Error('Incomplete screenshot catalog');
+      if(!valid(data))throw new Error('Incomplete screenshot catalog');
       return data;
     }catch(error){if(attempt===2)throw error}
     finally{clearTimeout(timer)}
   }
+};
+
+// Expand deterministic asset paths only after the requested metadata arrives.
+IconSite.expandProductCatalog=function expandProductCatalog(data){
+  if(!data.compactAssets)return data;
+  for(const item of data.items){
+    item.src=data.compactAssets+'originals/'+item.sha256+'/'+item.sha256+'.png';
+    const t=item.thumbnail;
+    t.src=data.compactAssets+'thumbnails/'+t.sha256+'/'+t.sha256+'.webp';
+    t.previewSrc='thumb-cache/'+t.sha256+'.webp';
+  }
+  delete data.compactAssets;return data;
 };
 
 // A bundled page can be rendered with several screens. Each imported file
@@ -77,7 +89,7 @@ IconSite.productGallery=function createGallery(data,engine){
 
 // Every network image has a deadline and can be cancelled when its card leaves.
 // A slow storage connection must never hold the entire gallery's queue forever.
-IconSite.productImage=async function loadProductImage(source,{signal,alt='',timeout=8000}={}){
+IconSite.productImage=async function loadProductImage(source,{signal,alt='',timeout=8000,priority='high',crossOrigin=false}={}){
   const abortError=()=>new DOMException('Image request cancelled','AbortError');
   function bounded(task){
     return new Promise((resolve,reject)=>{
@@ -106,10 +118,11 @@ IconSite.productImage=async function loadProductImage(source,{signal,alt='',time
         const abort=()=>finish(abortError());
         if(signal?.aborted){abort();return}
         signal?.addEventListener('abort',abort,{once:true});
-        image.alt=alt;image.decoding='async';
+        image.alt=alt;image.decoding='async';image.fetchPriority=priority;
         image.onload=()=>finish();image.onerror=()=>finish(new Error('Image request failed'));
         timer=setTimeout(()=>finish(new Error('Image request timed out')),timeout);
         owned=typeof candidate!=='string';url=owned?URL.createObjectURL(candidate):candidate;
+        if(crossOrigin&&new URL(url,location.href).origin!==location.origin)image.crossOrigin='anonymous';
         image.src=url;
       });
     }catch(error){if(signal?.aborted||n===candidates.length-1)throw error}
@@ -147,7 +160,7 @@ IconSite.productThumbnails=function createThumbnails(source){
   }
   function drain(){
     while(running<6&&pending.size){
-      const card=pending.values().next().value;
+      const card=[...pending].sort((a,b)=>a.querySelector('.shot-stage').getBoundingClientRect().top-b.querySelector('.shot-stage').getBoundingClientRect().top)[0];
       pending.delete(card);
       running++;
       draw(card,visible.get(card)).finally(()=>{running--;drain()});
@@ -156,7 +169,7 @@ IconSite.productThumbnails=function createThumbnails(source){
   function enqueue(card){
     if(visible.has(card))return;
     visible.set(card,{stage:card.querySelector('.shot-stage'),controller:new AbortController()});
-    pending.add(card);drain();
+    pending.add(card);
   }
   function stop(){
     observer?.disconnect();observer=null;
@@ -165,19 +178,22 @@ IconSite.productThumbnails=function createThumbnails(source){
   function watch(cards){
     for(const card of cards){
       card.querySelector('.shot-stage').setAttribute('aria-busy','true');
-      if(observer)observer.observe(card);else enqueue(card);
+      if(observer)observer.observe(card.querySelector('.shot-stage'));else enqueue(card);
     }
+    drain();
   }
   function reset(cards,lazy){
     stop();
     if(lazy)observer=new IntersectionObserver((entries,self)=>{
       if(observer!==self)return;
       for(const {target,isIntersecting} of entries){
-        if(isIntersecting)enqueue(target);else discard(target);
+        const card=target.closest('.shot-card');
+        if(isIntersecting)enqueue(card);else discard(card);
       }
-    },{rootMargin:'520px 0px'});
+      drain();
+    },{rootMargin:'0px'});
     watch(cards);
   }
-  function retry(card){discard(card);enqueue(card)}
+  function retry(card){discard(card);enqueue(card);drain()}
   return {reset,watch,stop,retry};
 };

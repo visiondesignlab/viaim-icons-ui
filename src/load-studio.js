@@ -14,7 +14,7 @@
     docs:[artwork,'src/docs.js'],
     studio:[artwork,'src/studio.js'],
     'corner-lab':['src/corner-lab.js'],
-    'product-ui':['vendor/fflate/index.js','src/product-export.js','src/product-uploads.js','src/product-gallery.js','src/product-viewer.js','src/product-ui.js']
+    'product-ui':['src/product-export.js','src/product-uploads.js','src/product-gallery.js','src/product-ui.js']
   };
   const scripts=new Map(),views=new Map(),pending=new Map();
   let current,serial=0;
@@ -24,7 +24,7 @@
       tag.async=false;
       tag.src=file+revision;
       tag.onload=resolve;
-      tag.onerror=()=>reject(new Error(file));
+      tag.onerror=()=>{scripts.delete(file);tag.remove();reject(new Error(file))};
       document.head.append(tag);
     }));
     return scripts.get(file);
@@ -41,7 +41,7 @@
     if((doc.body.dataset.page||'icons')!==name||!doc.querySelector('main'))throw new Error('Invalid view');
     const entry=doc.querySelector('script[src^="src/load-studio.js"]');
     if(!entry||new URL(entry.getAttribute('src'),location.href).search!==revision)throw new Error('Version changed');
-    doc.querySelectorAll('script').forEach(tag=>tag.remove());
+    doc.querySelectorAll('script:not([type="application/json"])').forEach(tag=>tag.remove());
     const view=makeView(name,doc);
     await Promise.all(view.styles.map(link=>new Promise((resolve,reject)=>{
       link.media='not all';
@@ -192,6 +192,7 @@
     document.getElementById('top').innerHTML=IconSite.navigation(initial);
   });
   Promise.all([header,...files[initial].map(load)]).then(()=>{
+    IconSite.loadScript=load;
     current=first;views.set(initial,first);
     root.removeAttribute('data-starting');
     IconSite.replaceURL=url=>{history.replaceState(history.state,'',url);current.url=location.href};
@@ -207,8 +208,7 @@
       if(event.target.closest('#top .links [aria-current=true]'))serial++;
     },true);
     document.addEventListener('click',navigate);
-    const warm=()=>Object.keys(urls).forEach(name=>{if(!views.has(name))prepare(name).catch(()=>{})});
-    if('requestIdleCallback' in window)requestIdleCallback(warm,{timeout:500});
-    else setTimeout(warm,60);
+    // Other tools load when their tab is opened. Idle time while the catalog is
+    // in flight must not be mistaken for spare bandwidth on the first screen.
   }).catch(fail);
 })();
